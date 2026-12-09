@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>المحاضرة الخامسة عشرة: المراجعة الشاملة وخطة الدوام</title>
   
-  <!-- Google Fonts: Alexandria & Playpen Sans Arabic -->
+  <!-- Google Fonts: Alexandria (headings) & IBM Plex Sans Arabic (body) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700;800;900&family=Playpen+Sans+Arabic:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
   
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -19,7 +19,7 @@
         extend: {
           fontFamily: {
             alexandria: ['Alexandria', 'sans-serif'],
-            playpen: ['Playpen Sans Arabic', 'cursive', 'sans-serif'],
+            playpen: ['Alexandria', 'sans-serif'],
           },
           colors: {
             brand: {
@@ -42,6 +42,8 @@
   <!-- Canvas Confetti -->
   <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
   <link rel="stylesheet" href="style.css">
+  <script src="theme.js"></script>
+  <script src="auth.js"></script>
 </head>
 <body class="bg-slate-50 text-slate-800 font-alexandria antialiased selection:bg-pink-500 selection:text-white min-h-screen flex flex-col">
 
@@ -50,11 +52,11 @@
     <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between">
       <div class="flex items-center gap-3">
         <a href="index.html" class="p-2 rounded-xl bg-slate-100 hover:bg-pink-50 text-slate-600 hover:text-pink-700 transition flex items-center justify-center" title="العودة للرئيسية">
-          <span class="text-lg">🏠</span>
+          <span class="text-lg"><svg aria-hidden="true" class="mm-icon lucide lucide-house" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" /><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /></svg></span>
         </a>
         <div class="h-6 w-px bg-slate-200"></div>
         <div>
-          <span class="text-xs text-pink-600 font-bold block">المحاضرة 15 (الموسوعة الشاملة) 🌟</span>
+          <span class="text-xs text-pink-600 font-bold block">المحاضرة 15 (الموسوعة الشاملة)</span>
           <h1 class="text-sm sm:text-base font-black text-slate-900 font-playpen leading-tight">المحاضرة الخامسة عشرة: المراجعة الشاملة وخطة الدوام</h1>
         </div>
       </div>
@@ -63,7 +65,7 @@
           ← السابقة (14: الذاكرة السمعية)
         </a>
         <a href="index.html" class="px-3 py-1.5 rounded-lg text-xs font-black bg-gradient-to-r from-pink-600 to-purple-600 text-white shadow-sm">
-          فهرس الكورس 🏆
+          فهرس الكورس
         </a>
       </div>
     </div>
@@ -76,7 +78,7 @@
 
     <div class="max-w-4xl mx-auto relative z-10 text-center space-y-4">
       <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-xs sm:text-sm font-bold text-pink-200">
-        <span>📖 دليل المراجعة العملي الشامل والمفصل لكل مهارات الكورس</span>
+        <span>دليل المراجعة العملي الشامل والمفصل لكل مهارات الكورس</span>
       </div>
       <h2 class="text-2xl sm:text-4xl lg:text-5xl font-black font-playpen leading-tight">
         المحاضرة الخامسة عشرة: المراجعة الشاملة وخطة الدوام
@@ -88,19 +90,19 @@
       <!-- Quick Highlights -->
       <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-4 text-xs font-bold max-w-3xl mx-auto">
         <div class="bg-white/10 backdrop-blur-md p-3 rounded-2xl border border-white/10">
-          <span class="block text-xl mb-1">📚🔍</span>
+          <span class="block text-xl mb-1"><svg aria-hidden="true" class="mm-icon lucide lucide-library" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="m16 6 4 14" /><path d="M12 6v14" /><path d="M8 8v12" /><path d="M4 4v16" /></svg></span>
           ملخص تفصيلي لـ 14 محاضرة
         </div>
         <div class="bg-white/10 backdrop-blur-md p-3 rounded-2xl border border-white/10">
-          <span class="block text-xl mb-1">🔄📅</span>
+          <span class="block text-xl mb-1"><svg aria-hidden="true" class="mm-icon lucide lucide-refresh-cw" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" /><path d="M21 3v5h-5" /><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" /><path d="M8 16H3v5" /></svg></span>
           خطة الدوام والروتين الذهبي
         </div>
         <div class="bg-white/10 backdrop-blur-md p-3 rounded-2xl border border-white/10">
-          <span class="block text-xl mb-1">🧠✨</span>
+          <span class="block text-xl mb-1"><svg aria-hidden="true" class="mm-icon lucide lucide-brain" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 18V5" /><path d="M15 13a4.17 4.17 0 0 1-3-4 4.17 4.17 0 0 1-3 4" /><path d="M17.707 6.294A3 3 0 1 0 12 5a3 3 0 1 0-5.707 1.294" /><path d="M17.996 5.125a4 4 0 0 1 2.526 5.77" /><path d="M18 18a4 4 0 0 0 2-7.465" /><path d="M19.967 17.482a4 4 0 1 1-7.967.517 4 4 0 1 1-7.967-.517" /><path d="M6 18a4 4 0 0 1-2-7.465" /><path d="M6.004 5.125a4 4 0 0 0-2.526 5.77" /></svg></span>
           العادات الـ 5 لصيانة الدماغ
         </div>
         <div class="bg-white/10 backdrop-blur-md p-3 rounded-2xl border border-white/10">
-          <span class="block text-xl mb-1">🎓🏆</span>
+          <span class="block text-xl mb-1"><svg aria-hidden="true" class="mm-icon lucide lucide-graduation-cap" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" /><path d="M22 10v6" /><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" /></svg></span>
           تتويج التخرج والإنجاز
         </div>
       </div>
@@ -121,7 +123,7 @@
           </div>
         </div>
         <span class="text-xs font-bold px-3 py-1 bg-pink-50 text-pink-700 rounded-full border border-pink-200">
-          مرجع تطبيقي كامل 📖
+          مرجع تطبيقي كامل
         </span>
       </div>
 
@@ -330,11 +332,11 @@
             <div class="p-3.5 bg-white rounded-xl border border-slate-200 space-y-1.5">
               <strong class="text-emerald-900 font-black block">1. خطوات التليين الخمس الذهبية:</strong>
               <p class="text-slate-600 leading-relaxed">
-                1️⃣ القراءة الاستكشافية السريعة للصفحة كاملة.<br>
-                2️⃣ فهم المعنى الإجمالي والموضوع العام.<br>
-                3️⃣ تقسيم الصفحة لمقاطع ومجموعات آيات.<br>
-                4️⃣ استخراج وتحديد الكلمات المفتاحية والروابط اللفظية.<br>
-                5️⃣ التلاوة بنغمة صوتية واحدة متزنة لتثبيت الإيقاع.
+                1 القراءة الاستكشافية السريعة للصفحة كاملة.<br>
+                2 فهم المعنى الإجمالي والموضوع العام.<br>
+                3 تقسيم الصفحة لمقاطع ومجموعات آيات.<br>
+                4 استخراج وتحديد الكلمات المفتاحية والروابط اللفظية.<br>
+                5 التلاوة بنغمة صوتية واحدة متزنة لتثبيت الإيقاع.
               </p>
             </div>
 
@@ -583,7 +585,7 @@
             <div class="p-3.5 bg-white rounded-xl border border-slate-200 space-y-1.5">
               <strong class="text-purple-900 font-black block">3. الشواهد التطبيقية:</strong>
               <p class="text-slate-600 leading-relaxed">
-                • <strong>صفحة 29 (سورة البقرة):</strong> فروع الصيام (فانوس)، الأموال (❌)، الأهلة (❓)، والقتال (سيف أحمر دلالي).<br>
+                • <strong>صفحة 29 (سورة البقرة):</strong> فروع الصيام (فانوس)، الأموال، الأهلة، والقتال (سيف أحمر دلالي).<br>
                 • <strong>ربع ليس البر:</strong> دمج الخريطة مع الروابط الموضوعية للبر والقصاص والوصية والصيام.
               </p>
             </div>
@@ -647,7 +649,7 @@
       <div class="p-5 rounded-2xl bg-gradient-to-br from-purple-50 via-pink-50 to-white border-2 border-purple-200 space-y-4">
         <div class="flex items-center justify-between flex-wrap gap-2">
           <span class="font-black text-purple-950 text-base font-playpen flex items-center gap-2">
-            <span>☀️🌙</span>
+            <span><svg aria-hidden="true" class="mm-icon lucide lucide-sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="12" r="4" /><path d="M12 2v2" /><path d="M12 20v2" /><path d="m4.93 4.93 1.41 1.41" /><path d="m17.66 17.66 1.41 1.41" /><path d="M2 12h2" /><path d="M20 12h2" /><path d="m6.34 17.66-1.41 1.41" /><path d="m19.07 4.93-1.41 1.41" /></svg></span>
             <span>الروتين اليومي الذهبي (20 دقيقة موزعة على مدار اليوم):</span>
           </span>
           <span class="text-xs bg-purple-600 text-white font-bold px-3 py-1 rounded-full">سهل وممتع</span>
@@ -657,8 +659,8 @@
           <!-- صباحاً -->
           <div class="p-3.5 bg-white rounded-xl border border-purple-100 space-y-1">
             <div class="flex items-center justify-between font-black text-purple-900">
-              <span>🌅 صباحاً (5 دقائق):</span>
-              <span>💧🫁</span>
+              <span>صباحاً (5 دقائق):</span>
+              <span><svg aria-hidden="true" class="mm-icon lucide lucide-droplets" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05" /><path d="M12.56 6.6A11 11 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97" /></svg></span>
             </div>
             <p class="text-slate-600 leading-relaxed">
               كوب ماء كبير على الريق + تمرين تنفس عميق (4-2-4) + تمرين بسيط للأصابع لتنشيط نصفي الدماغ وضبط كهرباء المخ.
@@ -668,8 +670,8 @@
           <!-- قبل الحفظ -->
           <div class="p-3.5 bg-white rounded-xl border border-purple-100 space-y-1">
             <div class="flex items-center justify-between font-black text-purple-900">
-              <span>📖 قبل الحفظ (5 دقائق):</span>
-              <span>🔍🔗</span>
+              <span>قبل الحفظ (5 دقائق):</span>
+              <span><svg aria-hidden="true" class="mm-icon lucide lucide-search" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="m21 21-4.34-4.34" /><circle cx="11" cy="11" r="8" /></svg></span>
             </div>
             <p class="text-slate-600 leading-relaxed">
               خطوات التليين الخمس: مسح فوتوغرافي سريع بالعين + فهم الرابط الموضوعي للآيات + التقاط الروابط اللفظية ومفاتيح البدايات.
@@ -679,8 +681,8 @@
           <!-- أثناء الحفظ -->
           <div class="p-3.5 bg-white rounded-xl border border-purple-100 space-y-1">
             <div class="flex items-center justify-between font-black text-purple-900">
-              <span>🧠 أثناء الحفظ (5 دقائق):</span>
-              <span>🗺️🌳</span>
+              <span>أثناء الحفظ (5 دقائق):</span>
+              <span><svg aria-hidden="true" class="mm-icon lucide lucide-map" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z" /><path d="M15 5.764v15" /><path d="M9 3.236v15" /></svg></span>
             </div>
             <p class="text-slate-600 leading-relaxed">
               تطبيق التقنية المناسبة لطبيعة الصفحة: خريطة ذهنية سريعة، أو قصة مشوقة للتسلسل، أو بدائل الشجرة للمتشابهات والأرقام.
@@ -690,8 +692,8 @@
           <!-- مساءً -->
           <div class="p-3.5 bg-white rounded-xl border border-purple-100 space-y-1">
             <div class="flex items-center justify-between font-black text-purple-900">
-              <span>🌙 مساءً (5 دقائق):</span>
-              <span>🙈👂</span>
+              <span>مساءً (5 دقائق):</span>
+              <span><svg aria-hidden="true" class="mm-icon lucide lucide-eye-off" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1 0 .696 10.8 10.8 0 0 1-1.444 2.49" /><path d="M14.084 14.158a3 3 0 0 1-4.242-4.242" /><path d="M17.479 17.499a10.75 10.75 0 0 1-15.417-5.151 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.446-5.143" /><path d="m2 2 20 20" /></svg></span>
             </div>
             <p class="text-slate-600 leading-relaxed">
               تمرين الاستغناء عن البصر لتنشيط السمع الصافي، أو كتابة وتلوين باليد اليسرى لترويض الفص الأيمن الإبداعي قبل النوم.
@@ -703,7 +705,7 @@
       <!-- الجدول الأسبوعي الدائري -->
       <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
         <h4 class="font-black text-slate-900 text-sm font-playpen flex items-center gap-2">
-          <span>📅</span>
+          <span><svg aria-hidden="true" class="mm-icon lucide lucide-calendar" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M8 2v3" /><path d="M16 2v3" /><rect x="3" y="3" width="18" height="18" rx="2" /><path d="M3 9h18" /></svg></span>
           <span>توزيع خطة الدوام الأسبوعية (جدول الـ 7 أيام):</span>
         </h4>
 
@@ -734,7 +736,7 @@
           </div>
           <div class="p-3 rounded-xl bg-emerald-100 border border-emerald-300 font-black text-emerald-900">
             <span class="block mb-1">الجمعة</span>
-            <span class="text-[11px] block">المراجعة الأسبوعية الشاملة 🌟</span>
+            <span class="text-[11px] block">المراجعة الأسبوعية الشاملة</span>
           </div>
         </div>
       </div>
@@ -756,7 +758,7 @@
         <div class="p-4 rounded-2xl bg-blue-50/70 border border-blue-200 space-y-2">
           <div class="flex items-center justify-between">
             <strong class="text-blue-950 font-black text-sm">1. الماء هو حياة الدماغ</strong>
-            <span class="text-xl">💧</span>
+            <span class="text-xl"><svg aria-hidden="true" class="mm-icon lucide lucide-droplets" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05" /><path d="M12.56 6.6A11 11 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97" /></svg></span>
           </div>
           <p class="text-slate-600 leading-relaxed">
             لا تنتظر حتى تعطش؛ لأن العطش يعني جفاف الخلايا بنسبة 2% مما يقلل التركيز بنسبة 20%. اجعل الماء رفيقك الدائم قبل وأثناء الحفظ.
@@ -767,7 +769,7 @@
         <div class="p-4 rounded-2xl bg-purple-50/70 border border-purple-200 space-y-2">
           <div class="flex items-center justify-between">
             <strong class="text-purple-950 font-black text-sm">2. التنفس العميق المنتظم</strong>
-            <span class="text-xl">🫁</span>
+            <span class="text-xl"><svg aria-hidden="true" class="mm-icon lucide lucide-wind" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M12.8 19.6A2 2 0 1 0 14 16H2" /><path d="M17.5 8a2.5 2.5 0 1 1 2 4H2" /><path d="M9.8 4.4A2 2 0 1 1 11 8H2" /></svg></span>
           </div>
           <p class="text-slate-600 leading-relaxed">
             الدماغ يستهلك 20% من أكسجين الجسم. 3 تنفسات عميقة بطيئة قبل فتح المصحف تعيد ضبط كهرباء الدماغ وتفرغ القلق وتطرد التشتت فوراً.
@@ -778,7 +780,7 @@
         <div class="p-4 rounded-2xl bg-pink-50/70 border border-pink-200 space-y-2">
           <div class="flex items-center justify-between">
             <strong class="text-pink-950 font-black text-sm">3. كسر الروتين باليد غير المعتادة</strong>
-            <span class="text-xl">🎨</span>
+            <span class="text-xl"><svg aria-hidden="true" class="mm-icon lucide lucide-palette" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z" /><circle cx="13.5" cy="6.5" r=".5" fill="currentColor" /><circle cx="17.5" cy="10.5" r=".5" fill="currentColor" /><circle cx="6.5" cy="12.5" r=".5" fill="currentColor" /><circle cx="8.5" cy="7.5" r=".5" fill="currentColor" /></svg></span>
           </div>
           <p class="text-slate-600 leading-relaxed">
             اكتب أو لوّن أو افتح الباب بيدك اليسرى بين الحين والآخر؛ هذا الإجراء البسيط يجبر فصي الدماغ على بناء مسارات تشابكية عصبية جديدة كل يوم.
@@ -789,7 +791,7 @@
         <div class="p-4 rounded-2xl bg-amber-50/70 border border-amber-200 space-y-2">
           <div class="flex items-center justify-between">
             <strong class="text-amber-950 font-black text-sm">4. قاعدة المراجعات الست</strong>
-            <span class="text-xl">📈</span>
+            <span class="text-xl"><svg aria-hidden="true" class="mm-icon lucide lucide-trending-up" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M16 7h6v6" /><path d="m22 7-8.5 8.5-5-5L2 17" /></svg></span>
           </div>
           <p class="text-slate-600 leading-relaxed">
             اهزم منحنى النسيان بالمراجعة المتباعدة: (بعد ساعة، بعد يوم، بعد أسبوع، بعد شهر). خمس دقائق مراجعة في الوقت المناسب توفر ساعات من إعادة الحفظ.
@@ -800,7 +802,7 @@
         <div class="p-4 rounded-2xl bg-emerald-50/70 border border-emerald-200 space-y-2 sm:col-span-2 lg:col-span-2">
           <div class="flex items-center justify-between">
             <strong class="text-emerald-950 font-black text-sm">5. الإخلاص وحسن الظن برب العالمين</strong>
-            <span class="text-xl">🤲</span>
+            <span class="text-xl"><svg aria-hidden="true" class="mm-icon lucide lucide-hand-heart" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M11 14h2a2 2 0 0 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 16" /><path d="m14.45 13.39 5.05-4.694C20.196 8 21 6.85 21 5.75a2.75 2.75 0 0 0-4.797-1.837.276.276 0 0 1-.406 0A2.75 2.75 0 0 0 11 5.75c0 1.2.802 2.248 1.5 2.946L16 11.95" /><path d="m2 15 6 6" /><path d="m7 20 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a1 1 0 0 0-2.75-2.91" /></svg></span>
           </div>
           <p class="text-slate-600 leading-relaxed">
             أعظم محفز للطاقة الذهنية هو النية الصادقة واليقين بأن الله يسّر القرآن للذكر ﴿وَلَقَدْ يَسَّرْنَا الْقُرْآنَ لِلذِّكْرِ فَهَلْ مِن مُّدَّكِرٍ﴾. استعن بالله ولا تعجز، وتذكر أن كل حرف تتلوه وتحفظه لك به حسنة والحسنة بعشر أمثالها.
@@ -816,7 +818,7 @@
       <div class="absolute -bottom-16 -right-16 w-64 h-64 bg-purple-500/20 rounded-full blur-3xl pointer-events-none"></div>
 
       <div class="relative z-10 space-y-4 max-w-2xl mx-auto">
-        <div class="text-6xl animate-bounce">🎓🌟🏆</div>
+        <div class="text-6xl animate-bounce"><svg aria-hidden="true" class="mm-icon lucide lucide-graduation-cap" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" /><path d="M22 10v6" /><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" /></svg></div>
         
         <h3 class="text-2xl sm:text-4xl font-black font-playpen leading-tight">
           مبارك من القلب إتمام كورس الذاكرة الخارقة كاملاً!
@@ -827,15 +829,15 @@
         </p>
 
         <div class="p-4 rounded-2xl bg-white/10 backdrop-blur-md border border-white/20 text-xs sm:text-sm text-pink-200">
-          ✨ <strong>وسام الإنجاز:</strong> أتممت 15 محاضرة تفاعلية كاملة بنجاح واستحقاق!
+          <svg aria-hidden="true" class="mm-icon lucide lucide-sparkles" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /><path d="M20 2v4" /><path d="M22 4h-4" /><circle cx="4" cy="20" r="2" /></svg> <strong>وسام الإنجاز:</strong> أتممت 15 محاضرة تفاعلية كاملة بنجاح واستحقاق!
         </div>
 
         <div class="pt-4 flex flex-col sm:flex-row items-center justify-center gap-3">
           <button onclick="launchGrandCelebration()" class="w-full sm:w-auto px-8 py-3.5 rounded-2xl bg-white text-purple-950 font-black text-sm shadow-xl hover:bg-pink-50 hover:scale-105 active:scale-95 transition-all flex items-center justify-center gap-2">
-            <span>🎉 انقر للاحتفال الكبير وإطلاق الألعاب النارية</span>
+            <span>انقر للاحتفال الكبير وإطلاق الألعاب النارية</span>
           </button>
           <a href="index.html" class="w-full sm:w-auto px-6 py-3.5 rounded-2xl bg-white/15 hover:bg-white/25 border border-white/20 text-white font-bold text-sm transition">
-            العودة للرئيسية 🏠
+            العودة للرئيسية
           </a>
         </div>
       </div>
@@ -848,11 +850,11 @@
       </a>
 
       <a href="index.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-pink-600 to-purple-600 text-white font-black hover:opacity-90 transition shadow-md">
-        <span>فهرس الكورس الرئيسي 📚</span>
+        <span>فهرس الكورس الرئيسي</span>
       </a>
 
       <div class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-emerald-100 text-emerald-800 font-black text-sm border border-emerald-200">
-        <span>أتممت الكورس بنجاح 100%! 🏆✨</span>
+        <span>أتممت الكورس بنجاح 100%!</span>
       </div>
     </div>
 

@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>المحاضرة الأولى: التعرف على الذاكرة، تمارين، طرق الحفظ السريعة</title>
   
-  <!-- Google Fonts: Alexandria & Playpen Sans Arabic -->
+  <!-- Google Fonts: Alexandria (headings) & IBM Plex Sans Arabic (body) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700;800;900&family=Playpen+Sans+Arabic:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
   
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -19,9 +19,9 @@
         extend: {
           fontFamily: {
             alexandria: ['Alexandria', 'sans-serif'],
-            playpen: ['Playpen Sans Arabic', 'cursive', 'sans-serif'],
-            cairo: ['Alexandria', 'sans-serif'],
-            amiri: ['Playpen Sans Arabic', 'cursive', 'sans-serif'],
+            playpen: ['Alexandria', 'sans-serif'],
+            cairo: ['IBM Plex Sans Arabic', 'Alexandria', 'sans-serif'],
+            amiri: ['Alexandria', 'sans-serif'],
           },
           colors: {
             brand: {
@@ -59,6 +59,8 @@
   <!-- Canvas Confetti -->
   <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
   <link rel="stylesheet" href="style.css">
+  <script src="theme.js"></script>
+  <script src="auth.js"></script>
 </head>
 <body class="bg-[#F8FAFC] text-slate-800 font-cairo antialiased selection:bg-purple-200 selection:text-purple-900 pb-24">
 
@@ -82,11 +84,11 @@
       <!-- Quick Navigation Shortcuts -->
       <div class="flex items-center gap-2 sm:gap-3">
         <a href="#tasks-section" class="px-3 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-black bg-emerald-50 text-emerald-800 border border-emerald-200 hover:bg-emerald-100 transition flex items-center gap-1.5">
-          <span>📖</span>
+          <span><svg aria-hidden="true" class="mm-icon lucide lucide-book-open" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 5v16" /><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" /></svg></span>
           <span>مهمة القرآن</span>
         </a>
         <button onclick="window.scrollTo({top: document.getElementById('quiz-section').offsetTop - 80, behavior: 'smooth'})" class="px-3 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-black bg-purple-600 hover:bg-purple-700 text-white shadow-md shadow-purple-500/20 active:scale-95 transition flex items-center gap-1">
-          <span>🎯</span>
+          <span><svg aria-hidden="true" class="mm-icon lucide lucide-target" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="12" r="10" /><circle cx="12" cy="12" r="6" /><circle cx="12" cy="12" r="2" /></svg></span>
           <span>اختبر فهمك</span>
         </button>
       </div>
@@ -102,7 +104,7 @@
       <div class="absolute -top-10 -right-10 w-64 h-64 bg-pink-500/20 rounded-full blur-3xl pointer-events-none"></div>
       <div class="relative z-10 space-y-4">
         <div class="inline-flex items-center gap-2 px-3.5 py-1 bg-white/20 backdrop-blur-md rounded-full text-xs font-black">
-          <span>🌟 المحاضرة الأولى</span>
+          <span>المحاضرة الأولى</span>
           <span>•</span>
           <span>محاور المحاضرة الأساسية الـ 5</span>
         </div>
@@ -117,7 +119,7 @@
     <section class="bg-white rounded-3xl p-6 sm:p-8 border-2 border-purple-100 shadow-sm">
       <div class="flex items-center gap-3 mb-6">
         <div class="w-10 h-10 rounded-xl bg-purple-100 text-purple-700 flex items-center justify-center text-xl font-bold">
-          📋
+          <svg aria-hidden="true" class="mm-icon lucide lucide-clipboard-list" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><rect width="8" height="4" x="8" y="2" rx="1" ry="1" /><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" /><path d="M12 11h4" /><path d="M12 16h4" /><path d="M8 11h.01" /><path d="M8 16h.01" /></svg>
         </div>
         <div>
           <h3 class="text-xl font-black text-slate-900">المحاور الرئيسية للمحاضرة الأولى</h3>
@@ -128,7 +130,7 @@
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
         
         <div class="p-4 rounded-2xl bg-purple-50/80 border border-purple-100 flex items-start gap-3">
-          <span class="text-2xl">1️⃣</span>
+          <span class="text-2xl">1</span>
           <div>
             <h4 class="font-black text-slate-800 text-sm mb-1">الذاكرة والنسيان</h4>
             <p class="text-slate-600 text-xs leading-relaxed">مفهوم الذاكرة، الأنواع الثلاثة، وأسباب النسيان بالأمثلة.</p>
@@ -136,7 +138,7 @@
         </div>
 
         <div class="p-4 rounded-2xl bg-emerald-50/80 border border-emerald-100 flex items-start gap-3">
-          <span class="text-2xl">2️⃣</span>
+          <span class="text-2xl">2</span>
           <div>
             <h4 class="font-black text-slate-800 text-sm mb-1">غذاء الدماغ</h4>
             <p class="text-slate-600 text-xs leading-relaxed">الأطعمة الصحية والمكملات الطبيعية وشرب الماء لتنشيط العقل.</p>
@@ -144,7 +146,7 @@
         </div>
 
         <div class="p-4 rounded-2xl bg-pink-50/80 border border-pink-100 flex items-start gap-3">
-          <span class="text-2xl">3️⃣</span>
+          <span class="text-2xl">3</span>
           <div>
             <h4 class="font-black text-slate-800 text-sm mb-1">قدرات الدماغ</h4>
             <p class="text-slate-600 text-xs leading-relaxed">الـ 10 مليار خلية عصبية، فصوص المخ، ونسب الاستخدام حسب السن.</p>
@@ -152,7 +154,7 @@
         </div>
 
         <div class="p-4 rounded-2xl bg-amber-50/80 border border-amber-100 flex items-start gap-3">
-          <span class="text-2xl">4️⃣</span>
+          <span class="text-2xl">4</span>
           <div>
             <h4 class="font-black text-slate-800 text-sm mb-1">تمارين التنفس</h4>
             <p class="text-slate-600 text-xs leading-relaxed">التنفس الصحيح (شهيق - كتم - زفير) وربطه بالصلوات لتصفية الذهن.</p>
@@ -160,7 +162,7 @@
         </div>
 
         <div class="p-4 rounded-2xl bg-cyan-50/80 border border-cyan-100 flex items-start gap-3 sm:col-span-2 lg:col-span-1">
-          <span class="text-2xl">5️⃣</span>
+          <span class="text-2xl">5</span>
           <div>
             <h4 class="font-black text-slate-800 text-sm mb-1">الرسم والتلوين</h4>
             <p class="text-slate-600 text-xs leading-relaxed">تمارين الرسم باليدين والتلوين بلا فراغات لتنشيط الفص الأيمن الإبداعي.</p>
@@ -170,7 +172,7 @@
       </div>
     </section>
 
-    <!-- 1️⃣ المحور الأول: الذاكرة والنسيان -->
+    <!-- 1 المحور الأول: الذاكرة والنسيان -->
     <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-8">
       
       <div class="flex items-center gap-3 border-b border-slate-100 pb-4">
@@ -184,7 +186,7 @@
       <!-- تعريف الذاكرة -->
       <div class="p-5 sm:p-6 rounded-2xl bg-gradient-to-r from-purple-50 via-indigo-50 to-purple-50 border-2 border-purple-200">
         <div class="flex items-start gap-3">
-          <span class="text-3xl">💡</span>
+          <span class="text-3xl"><svg aria-hidden="true" class="mm-icon lucide lucide-lightbulb" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" /><path d="M9 18h6" /><path d="M10 22h4" /></svg></span>
           <div>
             <span class="text-xs font-black text-purple-700 uppercase tracking-wider">التعريف الأساسي للذاكرة:</span>
             <p class="text-lg sm:text-xl font-black text-purple-950 mt-1 leading-relaxed">
@@ -197,7 +199,7 @@
       <!-- أنواع الذاكرة الثلاثة -->
       <div class="space-y-4">
         <h4 class="text-lg font-black text-slate-900 flex items-center gap-2">
-          <span>📦</span>
+          <span><svg aria-hidden="true" class="mm-icon lucide lucide-package" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z" /><path d="M12 22V12" /><polyline points="3.29 7 12 12 20.71 7" /><path d="m7.5 4.27 9 5.15" /></svg></span>
           <span>ما هي أنواع الذاكرة؟ (3 أنواع رئيسية)</span>
         </h4>
 
@@ -208,7 +210,7 @@
             <div>
               <div class="flex items-center justify-between mb-2">
                 <span class="px-2.5 py-1 bg-blue-200 text-blue-900 rounded-lg text-xs font-black">النوع الأول</span>
-                <span class="text-2xl">👁️👂👃</span>
+                <span class="text-2xl"><svg aria-hidden="true" class="mm-icon lucide lucide-eye" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0" /><circle cx="12" cy="12" r="3" /></svg></span>
               </div>
               <h5 class="text-base font-black text-slate-900 mb-2">الذاكرة الحسية</h5>
               <p class="text-slate-600 text-xs sm:text-sm leading-relaxed mb-3">
@@ -217,14 +219,14 @@
               
               <!-- User Example: Apple and Orange smell -->
               <div class="p-3.5 bg-blue-100/60 rounded-xl text-xs text-blue-950 font-semibold border border-blue-200 space-y-1">
-                <span class="font-black text-blue-900 block">🍎🍊 مثال التفاحة والبرتقالة:</span>
+                <span class="font-black text-blue-900 block">مثال التفاحة والبرتقالة:</span>
                 <p>
                   "لو معايا تفاحة وبرتقانة، ومش شرط أكون مفتحة عينيا.. بس من ريحتهم هعرف على طول إن دي تفاحة أو دي برتقانة، لأني فاكرة ومخزنة الرائحة دي في ذاكرتي الحسية!"
                 </p>
               </div>
             </div>
             <div class="text-[11px] text-blue-700 font-bold bg-white p-2 rounded-lg border border-blue-100">
-              ⚡ تلتقط المعلومة في جزء من الثانية عبر الحواس.
+تلتقط المعلومة في جزء من الثانية عبر الحواس.
             </div>
           </div>
 
@@ -233,7 +235,7 @@
             <div>
               <div class="flex items-center justify-between mb-2">
                 <span class="px-2.5 py-1 bg-amber-200 text-amber-900 rounded-lg text-xs font-black">النوع الثاني</span>
-                <span class="text-2xl">⏳📱</span>
+                <span class="text-2xl"><svg aria-hidden="true" class="mm-icon lucide lucide-hourglass" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M5 22h14" /><path d="M5 2h14" /><path d="M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22" /><path d="M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2" /></svg></span>
               </div>
               <h5 class="text-base font-black text-slate-900 mb-2">الذاكرة قصيرة المدى</h5>
               <p class="text-slate-600 text-xs sm:text-sm leading-relaxed mb-3">
@@ -242,14 +244,14 @@
 
               <!-- Example -->
               <div class="p-3.5 bg-amber-100/60 rounded-xl text-xs text-amber-950 font-semibold border border-amber-200 space-y-1">
-                <span class="font-black text-amber-900 block">📞 مثال رقم الهاتف المؤقت:</span>
+                <span class="font-black text-amber-900 block">مثال رقم الهاتف المؤقت:</span>
                 <p>
                   عندما يملي عليك شخص رقم هاتف أو كود تحقق OTP، تحتفظ به في ذهنك لدقائق حتى تطلبه أو تكتبه، ثم تنساه مباشرة لأنك لم تكن بحاجة لتثبيته للأبد.
                 </p>
               </div>
             </div>
             <div class="text-[11px] text-amber-800 font-bold bg-white p-2 rounded-lg border border-amber-100">
-              ⏳ سعتها مؤقتة وتتسع لعدد محدود من العناصر.
+سعتها مؤقتة وتتسع لعدد محدود من العناصر.
             </div>
           </div>
 
@@ -258,7 +260,7 @@
             <div>
               <div class="flex items-center justify-between mb-2">
                 <span class="px-2.5 py-1 bg-purple-200 text-purple-900 rounded-lg text-xs font-black">النوع الثالث</span>
-                <span class="text-2xl">🏛️📖</span>
+                <span class="text-2xl"><svg aria-hidden="true" class="mm-icon lucide lucide-landmark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M10 18v-7" /><path d="M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z" /><path d="M14 18v-7" /><path d="M18 18v-7" /><path d="M3 22h18" /><path d="M6 18v-7" /></svg></span>
               </div>
               <h5 class="text-base font-black text-slate-900 mb-2">الذاكرة طويلة المدى</h5>
               <p class="text-slate-600 text-xs sm:text-sm leading-relaxed mb-3">
@@ -267,14 +269,14 @@
 
               <!-- Example -->
               <div class="p-3.5 bg-purple-100/60 rounded-xl text-xs text-purple-950 font-semibold border border-purple-200 space-y-1">
-                <span class="font-black text-purple-900 block">💎 مثال الأسماء والقرآن المحفوظ:</span>
+                <span class="font-black text-purple-900 block">مثال الأسماء والقرآن المحفوظ:</span>
                 <p>
                   مثل أسماء أفراد عائلتك وأصدقائك المقربين، ذكريات طفولتك الأولى، والآيات والسور القرآنية التي رسخت في صدرك وتكررها يومياً في الصلاة بلا تردد.
                 </p>
               </div>
             </div>
             <div class="text-[11px] text-purple-800 font-bold bg-white p-2 rounded-lg border border-purple-100">
-              🌟 سعة تخزين دائمة وغير محدودة بفضل التكرار والربط.
+سعة تخزين دائمة وغير محدودة بفضل التكرار والربط.
             </div>
           </div>
 
@@ -285,7 +287,7 @@
       <div class="pt-6 border-t border-slate-200 space-y-5">
         <div>
           <h4 class="text-lg font-black text-slate-900 flex items-center gap-2">
-            <span>🤔</span>
+            <span><svg aria-hidden="true" class="mm-icon lucide lucide-circle-help" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="12" r="10" /><path d="M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5" /><path d="M12 17h.01" /></svg></span>
             <span>ما هو النسيان وما هي أسبابه الحقيقية؟</span>
           </h4>
           <p class="text-xs sm:text-sm text-slate-600 mt-1">
@@ -299,7 +301,7 @@
           <!-- Cause 1: الزهايمر -->
           <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2 hover:border-purple-300 transition">
             <div class="flex items-center gap-2 text-purple-700 font-black text-sm">
-              <span>🩺 1. الزهايمر (مرض عصبي)</span>
+              <span>1. الزهايمر (مرض عصبي)</span>
             </div>
             <p class="text-xs text-slate-600 leading-relaxed">
               الإصابة بالمرض تؤثر على التشابكات، <strong>ولكن تنبيه هام جداً:</strong> ليس كل شخص ينسى يكون مصاباً بالزهايمر! فالنسيان اليومي العادي له أسباب أخرى تماماً.
@@ -309,7 +311,7 @@
           <!-- Cause 2: الخوف والتوتر -->
           <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2 hover:border-purple-300 transition">
             <div class="flex items-center gap-2 text-rose-700 font-black text-sm">
-              <span>😨 2. الخوف والتوتر</span>
+              <span>2. الخوف والتوتر</span>
             </div>
             <p class="text-xs text-slate-600 leading-relaxed">
               عندما تخاف من شيء أو تصاب بقلق الامتحان، يفرز الدماغ هرمونات توتر تُعطل مسارات استرجاع المعلومات، فيحدث "البلوك" الذهني المؤقت رغم أن المعلومة موجودة!
@@ -319,7 +321,7 @@
           <!-- Cause 3: الإهمال وعدم التنظيم (مثال المفتاح) -->
           <div class="p-4 rounded-2xl bg-amber-50/80 border border-amber-200 space-y-2 hover:border-amber-400 transition sm:col-span-2 lg:col-span-1">
             <div class="flex items-center gap-2 text-amber-800 font-black text-sm">
-              <span>🔑 3. الإهمال وعدم التنظيم</span>
+              <span>3. الإهمال وعدم التنظيم</span>
             </div>
             <p class="text-xs text-slate-700 leading-relaxed">
               <strong>مثال المفتاح:</strong> "أول ما دخلت باب الشقة رحت حاطة المفتاح في أي حتة بسرعة عشان أجري أعمل حاجة، بعد كده عايزة أفتكر فين المفتاح؟ ده مش نسيان حقيقي، ده إهمال وعدم تنظيم! لو كنت حطيته أو علقته في مكانه المخصص كنت هفتكره فوراً!"
@@ -329,7 +331,7 @@
           <!-- Cause 4: الإدخال الخاطئ -->
           <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2 hover:border-purple-300 transition">
             <div class="flex items-center gap-2 text-indigo-700 font-black text-sm">
-              <span>❌ 4. الإدخال الخاطئ للمعلومة</span>
+              <span>4. الإدخال الخاطئ للمعلومة</span>
             </div>
             <p class="text-xs text-slate-600 leading-relaxed">
               أن تقرأ أو تحفظ الكلمة أو رقم الهاتف أو تشكيل الآية القرآنية بشكل غير صحيح من البداية. الدماغ خزنها مشوهة، فعندما تبحث عن الأصل لا تجده!
@@ -339,7 +341,7 @@
           <!-- Cause 5: قلة الاهتمام -->
           <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2 hover:border-purple-300 transition">
             <div class="flex items-center gap-2 text-blue-700 font-black text-sm">
-              <span>🥱 5. قلة الاهتمام</span>
+              <span>5. قلة الاهتمام</span>
             </div>
             <p class="text-xs text-slate-600 leading-relaxed">
               الدماغ ذكي جداً في توفير الطاقة؛ إذا استمعت لمعلومة لا تراها مهمة أو لا تعنيك شخصياً، يقوم الدماغ بمسحها تلقائياً لعدم وجود دافع نفسي لحفظها.
@@ -349,7 +351,7 @@
           <!-- Cause 6: قلة التركيز -->
           <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2 hover:border-purple-300 transition">
             <div class="flex items-center gap-2 text-emerald-700 font-black text-sm">
-              <span>🎯 6. قلة التركيز وتشتت الانتباه</span>
+              <span>6. قلة التركيز وتشتت الانتباه</span>
             </div>
             <p class="text-xs text-slate-600 leading-relaxed">
               أن تكون تذاكر أو تحفظ وعقلك شارد في موضوع آخر أو عينك على الهاتف. المعلومة لم تدخل أصلاً إلى الذاكرة الحسية أو المؤقتة، فلا يمكن استرجاع ما لم يدخل!
@@ -361,7 +363,7 @@
 
     </section>
 
-    <!-- 2️⃣ المحور الثاني: قدرات الدماغ والنسب العمرية -->
+    <!-- 2 المحور الثاني: قدرات الدماغ والنسب العمرية -->
     <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-8">
       
       <div class="flex items-center gap-3 border-b border-slate-100 pb-4">
@@ -376,7 +378,7 @@
       <div class="p-6 rounded-2xl bg-gradient-to-r from-purple-900 via-indigo-900 to-pink-900 text-white flex flex-col sm:flex-row items-center justify-between gap-6 shadow-xl">
         <div class="space-y-2 text-center sm:text-right">
           <div class="inline-block px-3 py-1 bg-white/20 rounded-full text-xs font-black">
-            معجزة السعة اللانهائية 🌌
+            معجزة السعة اللانهائية
           </div>
           <h4 class="text-xl sm:text-3xl font-black">
             العقل يتكون من <span class="text-pink-400 underline decoration-wavy">10 مليار خلية عصبية</span>!
@@ -386,7 +388,7 @@
           </p>
         </div>
         <div class="text-6xl animate-pulse select-none">
-          🧠⚡
+          <svg aria-hidden="true" class="mm-icon lucide lucide-brain" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 18V5" /><path d="M15 13a4.17 4.17 0 0 1-3-4 4.17 4.17 0 0 1-3 4" /><path d="M17.707 6.294A3 3 0 1 0 12 5a3 3 0 1 0-5.707 1.294" /><path d="M17.996 5.125a4 4 0 0 1 2.526 5.77" /><path d="M18 18a4 4 0 0 0 2-7.465" /><path d="M19.967 17.482a4 4 0 1 1-7.967.517 4 4 0 1 1-7.967-.517" /><path d="M6 18a4 4 0 0 1-2-7.465" /><path d="M6.004 5.125a4 4 0 0 0-2.526 5.77" /></svg>
         </div>
       </div>
 
@@ -394,7 +396,7 @@
       <div class="space-y-4">
         <div>
           <h4 class="font-black text-lg text-slate-900">
-            📊 استخدام الدماغ الفعلي طبقاً للسن:
+استخدام الدماغ الفعلي طبقاً للسن:
           </h4>
           <p class="text-xs text-slate-500 mt-1">
             انظر كيف تتغير نسبة الاستخدام الفعلي من كامل الطاقة الاستيعابية للدماغ عبر المراحل العمرية:
@@ -406,7 +408,7 @@
           <!-- Age 1: Less than 20 -->
           <div class="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 space-y-2">
             <div class="flex items-center justify-between text-sm font-black">
-              <span class="text-emerald-900">🔹 تحت سن 20 سنة</span>
+              <span class="text-emerald-900">تحت سن 20 سنة</span>
               <span class="text-emerald-700 bg-emerald-200/90 px-3 py-0.5 rounded-full text-xs font-black">من 7% إلى 10% فقط</span>
             </div>
             <div class="w-full bg-emerald-200/60 rounded-full h-3.5 overflow-hidden">
@@ -418,7 +420,7 @@
           <!-- Age 2: 20 - 40 -->
           <div class="p-4 rounded-2xl bg-blue-50 border border-blue-200 space-y-2">
             <div class="flex items-center justify-between text-sm font-black">
-              <span class="text-blue-900">🔹 بين 20 و40 سنة</span>
+              <span class="text-blue-900">بين 20 و40 سنة</span>
               <span class="text-blue-700 bg-blue-200/90 px-3 py-0.5 rounded-full text-xs font-black">من 5% إلى 7% فقط</span>
             </div>
             <div class="w-full bg-blue-200/60 rounded-full h-3.5 overflow-hidden">
@@ -430,7 +432,7 @@
           <!-- Age 3: 40 - 60 -->
           <div class="p-4 rounded-2xl bg-amber-50 border border-amber-200 space-y-2">
             <div class="flex items-center justify-between text-sm font-black">
-              <span class="text-amber-900">🔹 بين 40 و60 سنة</span>
+              <span class="text-amber-900">بين 40 و60 سنة</span>
               <span class="text-amber-700 bg-amber-200/90 px-3 py-0.5 rounded-full text-xs font-black">من 3% إلى 5% فقط</span>
             </div>
             <div class="w-full bg-amber-200/60 rounded-full h-3.5 overflow-hidden">
@@ -442,7 +444,7 @@
           <!-- Age 4: Over 60 -->
           <div class="p-4 rounded-2xl bg-pink-50 border border-pink-200 space-y-2">
             <div class="flex items-center justify-between text-sm font-black">
-              <span class="text-pink-900">🔹 فوق سن 60 سنة</span>
+              <span class="text-pink-900">فوق سن 60 سنة</span>
               <span class="text-pink-700 bg-pink-200/90 px-3 py-0.5 rounded-full text-xs font-black">من 1% إلى 3% فقط</span>
             </div>
             <div class="w-full bg-pink-200/60 rounded-full h-3.5 overflow-hidden">
@@ -455,7 +457,7 @@
 
         <!-- توضيح مشجع -->
         <div class="p-4 rounded-2xl bg-purple-50 border border-purple-200 text-purple-900 text-xs sm:text-sm font-semibold flex items-center gap-3">
-          <span class="text-2xl">🌱</span>
+          <span class="text-2xl"><svg aria-hidden="true" class="mm-icon lucide lucide-sprout" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M14 9.536V7a4 4 0 0 1 4-4h1.5a.5.5 0 0 1 .5.5V5a4 4 0 0 1-4 4 4 4 0 0 0-4 4c0 2 1 3 1 5a5 5 0 0 1-1 3" /><path d="M4 9a5 5 0 0 1 8 4 5 5 0 0 1-8-4" /><path d="M5 21h14" /></svg></span>
           <p>
             <strong>رسالة أمل وعلم:</strong> الدماغ لا يشيخ في قدرته الأصلية، وإنما يقل استخدامه! كل تمرين تنفذه وكل آية تحفظها تعيد تنشيط تلك النسب وتفتح مسارات عصبية جديدة فوراً مهما كان سنك.
           </p>
@@ -465,13 +467,13 @@
 
     </section>
 
-    <!-- 3️⃣ المحور الثالث: غذاء الدماغ (Brain Food) -->
+    <!-- 3 المحور الثالث: غذاء الدماغ (Brain Food) -->
     <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-8">
       
       <div class="flex items-center gap-3 border-b border-slate-100 pb-4">
         <span class="w-10 h-10 rounded-2xl bg-emerald-600 text-white flex items-center justify-center font-black text-lg shadow-md shadow-emerald-500/20">3</span>
         <div>
-          <h3 class="text-2xl font-black text-slate-900">غذاء الدماغ (Brain Food) 🥗</h3>
+          <h3 class="text-2xl font-black text-slate-900">غذاء الدماغ (Brain Food)</h3>
           <p class="text-xs text-slate-500 font-semibold">العناصر الغذائية الحقيقية التي يحتاجها عقلك ليعمل بأعلى كفاءة وسرعة</p>
         </div>
       </div>
@@ -481,7 +483,7 @@
         <!-- 1. شرب 2 لتر مياه -->
         <div class="p-5 rounded-2xl bg-gradient-to-b from-cyan-50 to-white border-2 border-cyan-200 space-y-3">
           <div class="w-12 h-12 rounded-xl bg-cyan-100 text-cyan-700 flex items-center justify-center text-2xl font-black">
-            💧
+            <svg aria-hidden="true" class="mm-icon lucide lucide-droplets" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05" /><path d="M12.56 6.6A11 11 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97" /></svg>
           </div>
           <h4 class="font-black text-slate-900 text-base">1. شرب 2 لتر ماء يومياً</h4>
           <p class="text-slate-600 text-xs leading-relaxed">
@@ -495,21 +497,21 @@
         <!-- 2. التنفس الصحيح -->
         <div class="p-5 rounded-2xl bg-gradient-to-b from-indigo-50 to-white border-2 border-indigo-200 space-y-3">
           <div class="w-12 h-12 rounded-xl bg-indigo-100 text-indigo-700 flex items-center justify-center text-2xl font-black">
-            🌬️
+            <svg aria-hidden="true" class="mm-icon lucide lucide-wind" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M12.8 19.6A2 2 0 1 0 14 16H2" /><path d="M17.5 8a2.5 2.5 0 1 1 2 4H2" /><path d="M9.8 4.4A2 2 0 1 1 11 8H2" /></svg>
           </div>
           <h4 class="font-black text-slate-900 text-base">2. التنفس بطريقة صحيحة</h4>
           <p class="text-slate-600 text-xs leading-relaxed">
             أخذ <strong>نَفَس كبير من الأنف يملأ كل الرئتين</strong>، ثم <strong>إخراجه بهدوء وبشويش من الفم</strong>. يضخ الأكسجين النقي للدماغ مباشرة ويصفي الذهن قبل الحفظ.
           </p>
           <div class="text-[11px] text-indigo-800 font-bold bg-indigo-100/50 p-2 rounded-lg">
-            شهيق عميق من الأنف ⬅️ زفير بطيء وهادئ من الفم.
+            شهيق عميق من الأنف ← زفير بطيء وهادئ من الفم.
           </div>
         </div>
 
         <!-- 3. زيت الزيتون وزيت السمسم -->
         <div class="p-5 rounded-2xl bg-gradient-to-b from-emerald-50 to-white border-2 border-emerald-200 space-y-3">
           <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-2xl font-black">
-            🫒
+            <svg aria-hidden="true" class="mm-icon lucide lucide-leaf" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M11 20a10 10 0 0 0 10-10 25.9 25.9 0 0 0-1.04-7.281 1 1 0 0 0-1.755-.325C15.833 5.5 13 5.5 9.8 6.1A7 7 0 0 0 11 20" /><path d="M2 21a5 5 0 0 1 2.911-4.544C7.613 15.212 8.351 15.24 11 13" /></svg>
           </div>
           <h4 class="font-black text-slate-900 text-base">3. ملعقة زيت زيتون أو سمسم</h4>
           <p class="text-slate-600 text-xs leading-relaxed">
@@ -523,7 +525,7 @@
         <!-- 4. سكريات طبيعية غير ضارة -->
         <div class="p-5 rounded-2xl bg-gradient-to-b from-amber-50 to-white border-2 border-amber-200 space-y-3">
           <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center text-2xl font-black">
-            🍯🍇
+            <svg aria-hidden="true" class="mm-icon lucide lucide-droplet" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5S5 13 5 15a7 7 0 0 0 7 7" /></svg>
           </div>
           <h4 class="font-black text-slate-900 text-base">4. سكريات طبيعية نافعة</h4>
           <p class="text-slate-600 text-xs leading-relaxed">
@@ -537,21 +539,21 @@
         <!-- 5. بروتين السمك (تحديدي) -->
         <div class="p-5 rounded-2xl bg-gradient-to-b from-blue-50 to-white border-2 border-blue-300 space-y-3 sm:col-span-2 lg:col-span-1 shadow-sm">
           <div class="w-12 h-12 rounded-xl bg-blue-100 text-blue-700 flex items-center justify-center text-2xl font-black">
-            🐟
+            <svg aria-hidden="true" class="mm-icon lucide lucide-fish" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M6.5 12c.94-3.46 4.94-6 8.5-6s6.06 2.54 7 6c-.94 3.47-3.44 6-7 6s-7.56-2.53-8.5-6" /><path d="M18 12v.5" /><path d="M16 17.93a9.77 9.77 0 0 1 0-11.86" /><path d="M7 10.67C7 8 5.58 5.97 2.73 5.5c-1 1.5-1 5 .23 6.5-1.24 1.5-1.24 5-.23 6.5C5.58 18.03 7 16 7 13.33" /><path d="M10.46 7.26C10.2 5.88 9.17 4.24 8 3h5.8a2 2 0 0 1 1.98 1.67l.23 1.4" /><path d="m16.01 17.93-.23 1.4A2 2 0 0 1 13.8 21H9.5a5.96 5.96 0 0 0 1.49-3.98" /></svg>
           </div>
           <h4 class="font-black text-slate-900 text-base">5. بروتين السمك (تحديداً!)</h4>
           <p class="text-slate-600 text-xs leading-relaxed">
             مهم جداً: ليس أي بروتين عامة، بل <strong>بروتين السمك بشكل تحديدي</strong>، لأنه غني بالأحماض الدهنية الأساسية (أوميجا 3) ومادة الـ DHA المسؤولة عن بناء وتنشيط الذاكرة!
           </p>
           <div class="text-[11px] text-blue-800 font-black bg-blue-100 p-2 rounded-lg">
-            ⭐ الغذاء رقم 1 المباشر لتنشيط الذاكرة.
+الغذاء رقم 1 المباشر لتنشيط الذاكرة.
           </div>
         </div>
 
         <!-- 6. المكسرات وعين الجمل والسوداني -->
         <div class="p-5 rounded-2xl bg-gradient-to-b from-orange-50 to-white border-2 border-orange-200 space-y-3 sm:col-span-2 lg:col-span-1">
           <div class="w-12 h-12 rounded-xl bg-orange-100 text-orange-700 flex items-center justify-center text-2xl font-black">
-            🥜
+            <svg aria-hidden="true" class="mm-icon lucide lucide-nut" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M16.847 5.847 20 9a7.23 7.23 0 0 1 1.551 7.516C21.241 17.352 21 17.932 21 19v1a1 1 0 0 1-1 1h-1c-1.069 0-1.648.242-2.485.552A7.2 7.2 0 0 1 9.002 20l-3.155-3.153" /><path d="M18.21 5.43c-1.71.69-5.07 1.07-6.71 1.07.46 1.38.91 2.74.61 4.88a.88.88 0 0 1-.73.74c-1.78.28-3.54-.17-4.88-.62 0 1.64-.38 5-1.07 6.71-.21.52-.82.55-1.17.12A10 10 0 0 1 18.33 4.26c.43.35.4.97-.12 1.17" /><path d="M4.93 4.93 3 3a.7.7 0 0 1 0-1" /></svg>
           </div>
           <h4 class="font-black text-slate-900 text-base">6. المكسرات وعين الجمل والسوداني</h4>
           <p class="text-slate-600 text-xs leading-relaxed">
@@ -566,13 +568,13 @@
 
     </section>
 
-    <!-- 4️⃣ المحور الرابع: فصا الدماغ والتحكم العصبي المتقاطع -->
+    <!-- 4 المحور الرابع: فصا الدماغ والتحكم العصبي المتقاطع -->
     <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-8">
       
       <div class="flex items-center gap-3 border-b border-slate-100 pb-4">
         <span class="w-10 h-10 rounded-2xl bg-indigo-600 text-white flex items-center justify-center font-black text-lg shadow-md shadow-indigo-500/20">4</span>
         <div>
-          <h3 class="text-2xl font-black text-slate-900">فصا الدماغ والتحكم العصبي المتقاطع 🧠🔀</h3>
+          <h3 class="text-2xl font-black text-slate-900">فصا الدماغ والتحكم العصبي المتقاطع</h3>
           <p class="text-xs text-slate-500 font-semibold">كيف يتحكم كل نصف في الجانب العكسي من جسم الإنسان؟</p>
         </div>
       </div>
@@ -594,7 +596,7 @@
           <div>
             <div class="flex items-center justify-between mb-3">
               <span class="px-3 py-1 bg-indigo-200 text-indigo-900 rounded-full text-xs font-black">النصف الأيسر من الدماغ</span>
-              <span class="text-3xl">🔢📐</span>
+              <span class="text-3xl"><svg aria-hidden="true" class="mm-icon lucide lucide-calculator" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><rect width="16" height="20" x="4" y="2" rx="2" /><line x1="8" x2="16" y1="6" y2="6" /><line x1="16" x2="16" y1="14" y2="18" /><path d="M16 10h.01" /><path d="M12 10h.01" /><path d="M8 10h.01" /><path d="M12 14h.01" /><path d="M8 14h.01" /><path d="M12 18h.01" /><path d="M8 18h.01" /></svg></span>
             </div>
             <h5 class="text-lg font-black text-indigo-950 mb-2">الدماغ الأيسر (المنطق واللغة)</h5>
             <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
@@ -604,7 +606,7 @@
 
           <!-- The Cross Rule -->
           <div class="p-4 rounded-2xl bg-indigo-600 text-white text-center space-y-1 shadow-md">
-            <span class="text-xs font-bold text-indigo-200 block">🔀 التحكم الحركي المتقاطع:</span>
+            <span class="text-xs font-bold text-indigo-200 block">التحكم الحركي المتقاطع:</span>
             <span class="text-sm sm:text-base font-black block">
               يتحكم الجانب الأيسر من الدماغ في أعضاء الجانب الأيمن من الجسم!
             </span>
@@ -617,7 +619,7 @@
           <div>
             <div class="flex items-center justify-between mb-3">
               <span class="px-3 py-1 bg-purple-200 text-purple-900 rounded-full text-xs font-black">النصف الأيمن من الدماغ</span>
-              <span class="text-3xl">🎨✨</span>
+              <span class="text-3xl"><svg aria-hidden="true" class="mm-icon lucide lucide-palette" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z" /><circle cx="13.5" cy="6.5" r=".5" fill="currentColor" /><circle cx="17.5" cy="10.5" r=".5" fill="currentColor" /><circle cx="6.5" cy="12.5" r=".5" fill="currentColor" /><circle cx="8.5" cy="7.5" r=".5" fill="currentColor" /></svg></span>
             </div>
             <h5 class="text-lg font-black text-purple-950 mb-2">الدماغ الأيمن (الإبداع والخيال)</h5>
             <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
@@ -627,7 +629,7 @@
 
           <!-- The Cross Rule -->
           <div class="p-4 rounded-2xl bg-purple-600 text-white text-center space-y-1 shadow-md">
-            <span class="text-xs font-bold text-purple-200 block">🔀 التحكم الحركي المتقاطع:</span>
+            <span class="text-xs font-bold text-purple-200 block">التحكم الحركي المتقاطع:</span>
             <span class="text-sm sm:text-base font-black block">
               يتحكم الجانب الأيمن من الدماغ في أعضاء الجانب الأيسر من الجسم!
             </span>
@@ -638,18 +640,18 @@
       </div>
 
       <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 text-center text-xs sm:text-sm font-bold text-slate-700">
-        💡 <strong>السر التدريبي:</strong> عندما تدرب يدك الشمال، فأنت تُوقظ فصك الأيمن الإبداعي! وعندما تدرب يدك اليمين فأنت تنشط فصك الأيسر! وتشغيلهما معاً هو سر العبقرية.
+        <svg aria-hidden="true" class="mm-icon lucide lucide-lightbulb" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" /><path d="M9 18h6" /><path d="M10 22h4" /></svg> <strong>السر التدريبي:</strong> عندما تدرب يدك الشمال، فأنت تُوقظ فصك الأيمن الإبداعي! وعندما تدرب يدك اليمين فأنت تنشط فصك الأيسر! وتشغيلهما معاً هو سر العبقرية.
       </div>
 
     </section>
 
-    <!-- 5️⃣ المحور الخامس: تمارين التنفس والعادات اليومية المرتبطة بالصلاة -->
+    <!-- 5 المحور الخامس: تمارين التنفس والعادات اليومية المرتبطة بالصلاة -->
     <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-8">
       
       <div class="flex items-center gap-3 border-b border-slate-100 pb-4">
         <span class="w-10 h-10 rounded-2xl bg-amber-500 text-white flex items-center justify-center font-black text-lg shadow-md shadow-amber-500/20">5</span>
         <div>
-          <h3 class="text-2xl font-black text-slate-900">تمارين التنفس والعادات اليومية (ربطها بالصلوات الخمس) 🌬️🕌</h3>
+          <h3 class="text-2xl font-black text-slate-900">تمارين التنفس والعادات اليومية (ربطها بالصلوات الخمس)</h3>
           <p class="text-xs text-slate-500 font-semibold">استراتيجية ذكية لعدم النسيان: ربط التنفس الصحيح وشرب الماء بمواعيد الصلاة</p>
         </div>
       </div>
@@ -660,17 +662,17 @@
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div class="space-y-1">
             <div class="inline-flex items-center gap-1.5 px-3 py-1 bg-white/20 rounded-full text-xs font-black">
-              <span>🌬️ تمرين التنفس التفاعلي</span>
+              <span>تمرين التنفس التفاعلي</span>
             </div>
             <h4 class="text-xl sm:text-2xl font-black">كيف تتنفس بطريقة صحيحة تملأ خلايا الدماغ بالأكسجين؟</h4>
             <p class="text-purple-200 text-xs sm:text-sm max-w-xl leading-relaxed">
-              1. نأخذ نَفَس كبير وعميق من الأنف يملأ كل الرئتين 👃<br>
-              2. نطلعه بشويش وبهدوء تام من الفم 👄
+              1. نأخذ نَفَس كبير وعميق من الأنف يملأ كل الرئتين<br>
+              2. نطلعه بشويش وبهدوء تام من الفم
             </p>
           </div>
 
           <button onclick="toggleGuidedBreathing()" id="guided-breath-btn" class="px-6 py-3 rounded-2xl bg-purple-500 hover:bg-purple-600 text-white font-black text-sm shadow-xl shadow-purple-500/40 transition active:scale-95 whitespace-nowrap self-start sm:self-auto">
-            ابدأ تمرين التنفس الآن 🧘
+            ابدأ تمرين التنفس الآن
           </button>
         </div>
 
@@ -683,7 +685,7 @@
             
             <!-- Core breathing circle -->
             <div id="guided-circle" class="w-36 h-36 sm:w-44 sm:h-44 rounded-full bg-gradient-to-tr from-purple-500 via-indigo-400 to-cyan-400 flex flex-col items-center justify-center text-white shadow-2xl transition-all duration-1000">
-              <span class="text-3xl mb-1 select-none">🌬️</span>
+              <span class="text-3xl mb-1 select-none"><svg aria-hidden="true" class="mm-icon lucide lucide-wind" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M12.8 19.6A2 2 0 1 0 14 16H2" /><path d="M17.5 8a2.5 2.5 0 1 1 2 4H2" /><path d="M9.8 4.4A2 2 0 1 1 11 8H2" /></svg></span>
               <span id="guided-instruction" class="text-base sm:text-lg font-black">جاهز؟</span>
             </div>
           </div>
@@ -700,7 +702,7 @@
       <div class="p-6 rounded-2xl bg-gradient-to-r from-amber-50 to-orange-50 border-2 border-amber-200 space-y-4">
         
         <div class="flex items-start gap-3">
-          <span class="text-3xl">🕌</span>
+          <span class="text-3xl"><svg aria-hidden="true" class="mm-icon lucide lucide-landmark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M10 18v-7" /><path d="M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z" /><path d="M14 18v-7" /><path d="M18 18v-7" /><path d="M3 22h18" /><path d="M6 18v-7" /></svg></span>
           <div>
             <h4 class="font-black text-slate-900 text-base sm:text-lg">
               فكرة العادات الذهبية: ربط التنفس والماء بالصلوات الخمس!
@@ -715,7 +717,7 @@
           
           <div class="p-4 bg-white rounded-xl border border-amber-200 space-y-2 shadow-sm">
             <span class="font-black text-sm text-purple-900 flex items-center gap-1.5">
-              <span>🌬️</span>
+              <span><svg aria-hidden="true" class="mm-icon lucide lucide-wind" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M12.8 19.6A2 2 0 1 0 14 16H2" /><path d="M17.5 8a2.5 2.5 0 1 1 2 4H2" /><path d="M9.8 4.4A2 2 0 1 1 11 8H2" /></svg></span>
               <span>10 مرات تنفس مع كل فرض:</span>
             </span>
             <p class="text-xs text-slate-600 leading-relaxed">
@@ -726,7 +728,7 @@
 
           <div class="p-4 bg-white rounded-xl border border-amber-200 space-y-2 shadow-sm">
             <span class="font-black text-sm text-cyan-900 flex items-center gap-1.5">
-              <span>💧</span>
+              <span><svg aria-hidden="true" class="mm-icon lucide lucide-droplets" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05" /><path d="M12.56 6.6A11 11 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97" /></svg></span>
               <span>كوب ماء مع كل فرض (2 لتر بسهولة):</span>
             </span>
             <p class="text-xs text-slate-600 leading-relaxed">
@@ -742,24 +744,24 @@
           <span class="text-xs font-black text-slate-800 block mb-2">تتبع عاداتك اليومية مع صلوات اليوم (اضغط عند الإتمام):</span>
           <div class="grid grid-cols-2 sm:grid-cols-5 gap-2 text-center text-xs font-bold">
             <button onclick="togglePrayerCheck(this)" class="prayer-btn p-2.5 rounded-xl bg-white border border-amber-200 text-slate-700 hover:border-emerald-400 transition flex flex-col items-center gap-1">
-              <span>🌅 الفجر</span>
-              <span class="text-[11px] text-slate-400">💧 ماء + 🌬️ تنفس</span>
+              <span>الفجر</span>
+              <span class="text-[11px] text-slate-400">ماء + تنفس</span>
             </button>
             <button onclick="togglePrayerCheck(this)" class="prayer-btn p-2.5 rounded-xl bg-white border border-amber-200 text-slate-700 hover:border-emerald-400 transition flex flex-col items-center gap-1">
-              <span>☀️ الظهر</span>
-              <span class="text-[11px] text-slate-400">💧 ماء + 🌬️ تنفس</span>
+              <span>الظهر</span>
+              <span class="text-[11px] text-slate-400">ماء + تنفس</span>
             </button>
             <button onclick="togglePrayerCheck(this)" class="prayer-btn p-2.5 rounded-xl bg-white border border-amber-200 text-slate-700 hover:border-emerald-400 transition flex flex-col items-center gap-1">
-              <span>🌤️ العصر</span>
-              <span class="text-[11px] text-slate-400">💧 ماء + 🌬️ تنفس</span>
+              <span>العصر</span>
+              <span class="text-[11px] text-slate-400">ماء + تنفس</span>
             </button>
             <button onclick="togglePrayerCheck(this)" class="prayer-btn p-2.5 rounded-xl bg-white border border-amber-200 text-slate-700 hover:border-emerald-400 transition flex flex-col items-center gap-1">
-              <span>🌇 المغرب</span>
-              <span class="text-[11px] text-slate-400">💧 ماء + 🌬️ تنفس</span>
+              <span>المغرب</span>
+              <span class="text-[11px] text-slate-400">ماء + تنفس</span>
             </button>
             <button onclick="togglePrayerCheck(this)" class="prayer-btn p-2.5 rounded-xl bg-white border border-amber-200 text-slate-700 hover:border-emerald-400 transition flex flex-col items-center gap-1 col-span-2 sm:col-span-1">
-              <span>🌙 العشاء</span>
-              <span class="text-[11px] text-slate-400">💧 ماء + 🌬️ تنفس</span>
+              <span>العشاء</span>
+              <span class="text-[11px] text-slate-400">ماء + تنفس</span>
             </button>
           </div>
         </div>
@@ -768,13 +770,13 @@
 
     </section>
 
-    <!-- 6️⃣ المحور السادس: تمرين ومهمة الرسم والتلوين (تحدي اليدين لتنشيط الفصين) -->
+    <!-- 6 المحور السادس: تمرين ومهمة الرسم والتلوين (تحدي اليدين لتنشيط الفصين) -->
     <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-8">
       
       <div class="flex items-center gap-3 border-b border-slate-100 pb-4">
         <span class="w-10 h-10 rounded-2xl bg-cyan-600 text-white flex items-center justify-center font-black text-lg shadow-md shadow-cyan-500/20">6</span>
         <div>
-          <h3 class="text-2xl font-black text-slate-900">مهمة الرسم والتلوين لتنشيط الفصين معاً 🎨✏️</h3>
+          <h3 class="text-2xl font-black text-slate-900">مهمة الرسم والتلوين لتنشيط الفصين معاً</h3>
           <p class="text-xs text-slate-500 font-semibold">تمرين حركي وعصبي فريد باستخدام ألوان خشب وكراسة رسم</p>
         </div>
       </div>
@@ -783,21 +785,21 @@
       <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
         
         <div class="md:col-span-4 p-5 rounded-2xl bg-purple-50 border border-purple-200 space-y-3">
-          <span class="text-xs font-black text-purple-800 uppercase block">الأدوات المطلوبة 🎒:</span>
+          <span class="text-xs font-black text-purple-800 uppercase block">الأدوات المطلوبة:</span>
           <ul class="text-xs font-bold text-slate-700 space-y-2">
             <li class="flex items-center gap-2">
-              <span class="text-purple-600">✔</span> علبة ألوان خشبية متنوعة
+              <span class="text-purple-600">✓</span> علبة ألوان خشبية متنوعة
             </li>
             <li class="flex items-center gap-2">
-              <span class="text-purple-600">✔</span> كراسة رسم بيضاء أو ورق أبيض
+              <span class="text-purple-600">✓</span> كراسة رسم بيضاء أو ورق أبيض
             </li>
             <li class="flex items-center gap-2">
-              <span class="text-purple-600">✔</span> قلمان للرسم في نفس الوقت
+              <span class="text-purple-600">✓</span> قلمان للرسم في نفس الوقت
             </li>
           </ul>
 
           <div class="pt-2 border-t border-purple-200">
-            <span class="text-xs font-black text-purple-900 block mb-1">شروط التلوين الصارمة ⚠️:</span>
+            <span class="text-xs font-black text-purple-900 block mb-1">شروط التلوين الصارمة:</span>
             <ul class="text-[11px] text-slate-600 space-y-1">
               <li>• متبقاش في الرسمة أي جزء مش متظلل نهائياً.</li>
               <li>• مطلعش أي لون برة حدود الرسمة إطلاقاً.</li>
@@ -830,7 +832,7 @@
 
             <div class="p-4 rounded-xl bg-gradient-to-b from-purple-100 to-indigo-100 border-2 border-purple-300 space-y-1 text-center shadow-sm">
               <span class="w-7 h-7 rounded-full bg-pink-600 text-white inline-flex items-center justify-center text-xs font-black">3</span>
-              <h5 class="font-black text-purple-950 text-xs mt-1">التحدي الأكبر 🚀</h5>
+              <h5 class="font-black text-purple-950 text-xs mt-1">التحدي الأكبر</h5>
               <p class="text-[11px] text-purple-900 leading-relaxed font-bold">
                 نرسم الرسمتين <strong>مع بعض في نفس الوقت</strong> بإيدينا الشمال واليمين وعينينا في نص الكراسة!
               </p>
@@ -839,7 +841,7 @@
           </div>
 
           <div class="p-4 rounded-xl bg-blue-50 border border-blue-200 text-xs text-blue-900 font-semibold">
-            👁️ <strong>وضع العينين:</strong> أمسك القلمين باليدين معاً واجعل نظرك وتركيزك في منتصف الصفحة تماماً ودع يديك تتحركان بالتزامن.
+            <svg aria-hidden="true" class="mm-icon lucide lucide-eye" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0" /><circle cx="12" cy="12" r="3" /></svg> <strong>وضع العينين:</strong> أمسك القلمين باليدين معاً واجعل نظرك وتركيزك في منتصف الصفحة تماماً ودع يديك تتحركان بالتزامن.
           </div>
         </div>
 
@@ -848,7 +850,7 @@
       <!-- أشكال ونماذج تدريبية إرشادية للرسم (Squares, Triangles, Circles) -->
       <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 space-y-4">
         <div>
-          <span class="text-xs font-black text-indigo-700 uppercase block">نماذج وأفكار بصرية جاهزة للمحاكاة 📐:</span>
+          <span class="text-xs font-black text-indigo-700 uppercase block">نماذج وأفكار بصرية جاهزة للمحاكاة:</span>
           <h4 class="text-sm sm:text-base font-black text-slate-800 mt-0.5">
             أشكال هندسية يمكنك رسمها وتطبيق التحدي عليها في كراستك:
           </h4>
@@ -903,7 +905,7 @@
       <div class="p-5 rounded-2xl bg-gradient-to-b from-purple-50/50 to-white border-2 border-dashed border-purple-200 space-y-4">
         <div class="flex flex-wrap items-center justify-between gap-3">
           <div>
-            <span class="font-black text-slate-800 text-sm">لوحة تجربة فورية للرسم الرقمي 🖍️</span>
+            <span class="font-black text-slate-800 text-sm">لوحة تجربة فورية للرسم الرقمي</span>
             <p class="text-[11px] text-slate-500">يمكنك تجربة الرسم هنا بالفأرة أو اللمس قبل البدء في كراستك الورقية:</p>
           </div>
 
@@ -915,7 +917,7 @@
             <button onclick="setPenColor('#dc2626')" class="w-6 h-6 rounded-full bg-red-600 focus:outline-none" title="أحمر"></button>
             <button onclick="setPenColor('#d97706')" class="w-6 h-6 rounded-full bg-amber-600 focus:outline-none" title="برتقالي"></button>
             <button onclick="clearCanvas()" class="px-3 py-1 bg-white border border-slate-300 text-slate-700 text-xs font-bold rounded-lg hover:bg-slate-100 transition">
-              مسح اللوحة 🗑️
+              مسح اللوحة
             </button>
           </div>
         </div>
@@ -927,16 +929,16 @@
 
     </section>
 
-    <!-- 7️⃣ المحور السابع: المهمة العملية الكبرى - حفظ صفحة من القرآن وتدوين الوقت -->
+    <!-- 7 المحور السابع: المهمة العملية الكبرى - حفظ صفحة من القرآن وتدوين الوقت -->
     <section id="tasks-section" class="bg-gradient-to-br from-emerald-900 via-teal-900 to-slate-900 text-white rounded-3xl p-6 sm:p-10 shadow-xl space-y-8 relative overflow-hidden">
       <div class="absolute -bottom-10 -left-10 w-64 h-64 bg-emerald-500/15 rounded-full blur-3xl pointer-events-none"></div>
 
       <div class="space-y-3">
         <div class="inline-flex items-center gap-2 px-3.5 py-1 bg-white/20 backdrop-blur-md rounded-full text-xs font-black">
-          <span>📖 المهمة الأساسية لتسريع الحفظ</span>
+          <span>المهمة الأساسية لتسريع الحفظ</span>
         </div>
         <h3 class="text-2xl sm:text-3xl font-black">
-          مهمة حفظ صفحة من القرآن الكريم وتدوين مدة الحفظ ⏱️✨
+          مهمة حفظ صفحة من القرآن الكريم وتدوين مدة الحفظ
         </h3>
         <p class="text-emerald-200 text-xs sm:text-sm max-w-3xl leading-relaxed">
           الهدف الأساسي من هذه المهمة: أن نقوم بحفظ <strong>صفحة واحدة كاملة من القرآن الكريم</strong> الآن، ونسجل <strong>المدة المستغرقة بالدقائق والثواني بدقة</strong>؛ لكي تكون هذه مدتنا المرجعية التي سنقارن بها أداءنا وسرعتنا في نهاية الكورس بعد إتقان تكنيكات الذاكرة الخارقة لنرى النتيجة المذهلة!
@@ -958,24 +960,24 @@
         <!-- Stopwatch Action Buttons -->
         <div class="flex flex-wrap items-center justify-center gap-3">
           <button onclick="startQuranTimer()" id="timer-start-btn" class="px-6 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-black text-sm shadow-lg shadow-emerald-500/30 active:scale-95 transition flex items-center gap-2">
-            <span>▶</span>
+            <span><svg aria-hidden="true" class="mm-icon lucide lucide-play" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span>
             <span>ابدأ الحفظ الآن</span>
           </button>
           
           <button onclick="pauseQuranTimer()" id="timer-pause-btn" class="hidden px-5 py-3 rounded-xl bg-amber-500 hover:bg-amber-600 text-slate-950 font-black text-sm active:scale-95 transition flex items-center gap-1.5">
-            <span>⏸</span>
+            <span><svg aria-hidden="true" class="mm-icon lucide lucide-pause" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><rect x="14" y="3" width="5" height="18" rx="1" /><rect x="5" y="3" width="5" height="18" rx="1" /></svg></span>
             <span>إيقاف مؤقت</span>
           </button>
 
           <button onclick="finishQuranTimer()" id="timer-finish-btn" class="hidden px-6 py-3 rounded-xl bg-white hover:bg-slate-100 text-emerald-950 font-black text-sm shadow-lg active:scale-95 transition flex items-center gap-2">
-            <span>✔</span>
+            <span>✓</span>
             <span>أتممت الحفظ (تسجيل النتيجة)</span>
           </button>
         </div>
 
         <!-- Saved Results Box -->
         <div id="quran-result-box" class="hidden p-4 rounded-xl bg-emerald-500/20 border border-emerald-400 text-sm font-bold text-emerald-100 space-y-2">
-          <div class="text-2xl">🎉 مبارك الحفظ!</div>
+          <div class="text-2xl">مبارك الحفظ!</div>
           <p id="saved-time-text">تم تسجيل مدة حفظك بنجاح.</p>
           <span class="text-xs text-emerald-300 block">احتفظ بهذا الرقم جيداً، سنقارنه في ختام الكورس لنحتفل بمضاعفة سرعتك!</span>
         </div>
@@ -989,10 +991,10 @@
       
       <div class="text-center max-w-xl mx-auto space-y-2">
         <div class="inline-block px-3 py-1 bg-purple-200 text-purple-900 rounded-full text-xs font-black">
-          🎯 التحدي النهائي للمحاضرة
+التحدي النهائي للمحاضرة
         </div>
         <h3 class="text-2xl sm:text-3xl font-black text-slate-900">
-          اختبر استيعابك للمحاضرة الأولى! 🏆
+          اختبر استيعابك للمحاضرة الأولى!
         </h3>
         <p class="text-slate-600 text-xs sm:text-sm font-semibold">
           أجب على الأسئلة السريعة وتأكد من ثبات المعلومات في ذاكرتك
@@ -1008,7 +1010,7 @@
           </div>
           <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
             <button onclick="checkQuiz(1, 'a', this)" class="q1-btn p-3 rounded-xl border border-slate-200 hover:bg-purple-50 text-xs font-bold text-slate-700 text-center transition" data-correct="true">
-              الذاكرة الحسية (حاسة الشم) ✨
+              الذاكرة الحسية (حاسة الشم)
             </button>
             <button onclick="checkQuiz(1, 'b', this)" class="q1-btn p-3 rounded-xl border border-slate-200 hover:bg-purple-50 text-xs font-bold text-slate-700 text-center transition">
               الذاكرة قصيرة المدى فقط
@@ -1029,7 +1031,7 @@
               100 ألف خلية فقط
             </button>
             <button onclick="checkQuiz(2, 'b', this)" class="q2-btn p-3 rounded-xl border border-slate-200 hover:bg-purple-50 text-xs font-bold text-slate-700 text-center transition" data-correct="true">
-              10 مليار خلية عصبية 🧠
+              10 مليار خلية عصبية
             </button>
             <button onclick="checkQuiz(2, 'c', this)" class="q2-btn p-3 rounded-xl border border-slate-200 hover:bg-purple-50 text-xs font-bold text-slate-700 text-center transition">
               1000 خلية عصبية
@@ -1044,7 +1046,7 @@
           </div>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
             <button onclick="checkQuiz(3, 'a', this)" class="q3-btn p-3 rounded-xl border border-slate-200 hover:bg-purple-50 text-xs font-bold text-slate-700 text-center transition" data-correct="true">
-              أعضاء الجانب الأيمن من الجسم (اليد اليمنى) 🔀
+              أعضاء الجانب الأيمن من الجسم (اليد اليمنى)
             </button>
             <button onclick="checkQuiz(3, 'b', this)" class="q3-btn p-3 rounded-xl border border-slate-200 hover:bg-purple-50 text-xs font-bold text-slate-700 text-center transition">
               أعضاء الجانب الأيسر فقط دون تقاطع
@@ -1059,7 +1061,7 @@
           </div>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
             <button onclick="checkQuiz(4, 'a', this)" class="q4-btn p-3 rounded-xl border border-slate-200 hover:bg-purple-50 text-xs font-bold text-slate-700 text-center transition" data-correct="true">
-              بروتين السمك (الغني بأوميجا 3) 🐟
+              بروتين السمك (الغني بأوميجا 3)
             </button>
             <button onclick="checkQuiz(4, 'b', this)" class="q4-btn p-3 rounded-xl border border-slate-200 hover:bg-purple-50 text-xs font-bold text-slate-700 text-center transition">
               البروتينات المصنعة والوجبات السريعة
@@ -1074,7 +1076,7 @@
           </div>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
             <button onclick="checkQuiz(5, 'a', this)" class="q5-btn p-3 rounded-xl border border-slate-200 hover:bg-purple-50 text-xs font-bold text-slate-700 text-center transition" data-correct="true">
-              الإهمال وعدم التنظيم وليس تلف الذاكرة 🔑
+              الإهمال وعدم التنظيم وليس تلف الذاكرة
             </button>
             <button onclick="checkQuiz(5, 'b', this)" class="q5-btn p-3 rounded-xl border border-slate-200 hover:bg-purple-50 text-xs font-bold text-slate-700 text-center transition">
               فقدان دائم للذاكرة لا يمكن علاجه
@@ -1085,7 +1087,7 @@
       </div>
 
       <div id="quiz-congrats" class="hidden text-center p-6 bg-white rounded-2xl border-2 border-emerald-400 max-w-xl mx-auto shadow-md">
-        <div class="text-4xl animate-bounce">🎉🏆</div>
+        <div class="text-4xl animate-bounce"><svg aria-hidden="true" class="mm-icon lucide lucide-party-popper" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M10 2.015a3 3 0 0 1 .836 3.216" /><path d="M14.53 8.849c0-.798.37-1.596 1.755-1.596 1.126 0 1.855-.515 1.855-1.684C18.153 2.948 20.6 2 22 2" /><path d="M15 2h.01" /><path d="M21 16h.01" /><path d="M22 11.764a3 3 0 0 0-4.246.247" /><path d="M22 7h.01" /><path d="M3.828 15.828 8.13 20.13" /><path d="m5.46 11.462 7.001 7" /><path d="M6 3h.01" /><path d="M6.591 8.465a1 1 0 0 1 1.585-.249l7.595 7.454a1 1 0 0 1-.341 1.646l-12.134 4.68A1 1 0 0 1 2 20.713L6.54 8.579z" /></svg></div>
         <h4 class="text-xl font-black text-emerald-800 mt-2">ممتاز جداً! إتقان تام للمحاضرة الأولى (5 من 5)</h4>
         <p class="text-slate-600 text-xs mt-1">لقد أتقنت كافة المفاهيم الأساسية، والآن حان وقت الانتقال للمحاضرة الثانية!</p>
       </div>
@@ -1099,7 +1101,7 @@
       </a>
 
       <a href="lecture2.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-purple-600 to-indigo-600 text-white font-black text-sm shadow-md hover:from-purple-700 hover:to-indigo-700 hover:scale-105 active:scale-95 transition-all">
-        <span>الانتقال إلى المحاضرة الثانية: قوانين العقل الباطن 🚀</span>
+        <span>الانتقال إلى المحاضرة الثانية: قوانين العقل الباطن</span>
       </a>
     </div>
 
@@ -1121,7 +1123,7 @@
       if (isBreathing) {
         clearInterval(breathingInterval);
         isBreathing = false;
-        btn.textContent = 'ابدأ تمرين التنفس الآن 🧘';
+        btn.textContent = 'ابدأ تمرين التنفس الآن ';
         circle.style.transform = 'scale(1)';
         wave.style.transform = 'scale(1)';
         instruction.textContent = 'جاهز؟';
@@ -1130,25 +1132,25 @@
       }
 
       isBreathing = true;
-      btn.textContent = 'إيقاف التمرين ⏸️';
+      btn.textContent = 'إيقاف التمرين ';
       
       let phase = 0; // 0: inhale nose (4s), 1: hold (3s), 2: exhale mouth (5s)
       let sec = 0;
 
       function updatePhase() {
         if (phase === 0) {
-          instruction.textContent = 'شهيق من الأنف 👃';
+          instruction.textContent = 'شهيق من الأنف ';
           circle.style.transform = 'scale(1.35)';
           wave.style.transform = 'scale(1.4)';
           circle.style.backgroundColor = '#8b5cf6';
           timerText.textContent = 'املأ كل رئتيك بالهواء النقي والأكسجين المنشط لدماغك...';
         } else if (phase === 1) {
-          instruction.textContent = 'احبس أنفاسك ⏸️';
+          instruction.textContent = 'احبس أنفاسك ';
           circle.style.transform = 'scale(1.35)';
           circle.style.backgroundColor = '#06b6d4';
           timerText.textContent = 'دع الأكسجين يتشبع في خلايا الدماغ الـ 10 مليار...';
         } else {
-          instruction.textContent = 'زفير هادئ من الفم 👄';
+          instruction.textContent = 'زفير هادئ من الفم ';
           circle.style.transform = 'scale(0.85)';
           wave.style.transform = 'scale(0.9)';
           circle.style.backgroundColor = '#6366f1';
@@ -1283,7 +1285,7 @@
       if (!timerRunning) {
         // Resume
         timerRunning = true;
-        document.getElementById('timer-pause-btn').textContent = '⏸ إيقاف مؤقت';
+        document.getElementById('timer-pause-btn').textContent = ' إيقاف مؤقت';
         quranTimer = setInterval(() => {
           elapsedSeconds++;
           document.getElementById('quran-stopwatch').textContent = formatTime(elapsedSeconds);
@@ -1292,7 +1294,7 @@
         // Pause
         timerRunning = false;
         clearInterval(quranTimer);
-        document.getElementById('timer-pause-btn').textContent = '▶ استئناف';
+        document.getElementById('timer-pause-btn').textContent = ' استئناف';
       }
     }
 
@@ -1304,11 +1306,11 @@
       document.getElementById('timer-pause-btn').classList.add('hidden');
       document.getElementById('timer-finish-btn').classList.add('hidden');
       document.getElementById('timer-start-btn').classList.remove('hidden');
-      document.getElementById('timer-start-btn').textContent = '🔄 إعادة قياس جديد';
+      document.getElementById('timer-start-btn').textContent = ' إعادة قياس جديد';
 
       const resultBox = document.getElementById('quran-result-box');
       resultBox.classList.remove('hidden');
-      document.getElementById('saved-time-text').innerHTML = `⏱️ استغرقت في حفظ الصفحة: <strong class="text-white text-lg">${finalTime}</strong>`;
+      document.getElementById('saved-time-text').innerHTML = ` استغرقت في حفظ الصفحة: <strong class="text-white text-lg">${finalTime}</strong>`;
       
       // Save in localStorage
       try {

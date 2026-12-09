@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>رحلة تنشيط العقل والذاكرة الخارقة 🚀 | كورس تقوية الذاكرة وتسريع الحفظ</title>
-  <!-- Google Fonts: Alexandria & Playpen Sans Arabic -->
+  <title>رحلة تنشيط العقل والذاكرة الخارقة | كورس تقوية الذاكرة وتسريع الحفظ</title>
+  <!-- Google Fonts: Alexandria (headings) & IBM Plex Sans Arabic (body) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700;800;900&family=Playpen+Sans+Arabic:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -17,9 +17,9 @@
         extend: {
           fontFamily: {
             alexandria: ['Alexandria', 'sans-serif'],
-            playpen: ['Playpen Sans Arabic', 'cursive', 'sans-serif'],
-            cairo: ['Alexandria', 'sans-serif'],
-            amiri: ['Playpen Sans Arabic', 'cursive', 'sans-serif'],
+            playpen: ['Alexandria', 'sans-serif'],
+            cairo: ['IBM Plex Sans Arabic', 'Alexandria', 'sans-serif'],
+            amiri: ['Alexandria', 'sans-serif'],
           },
           colors: {
             brand: {
@@ -57,12 +57,14 @@
     }
   </script>
   <link rel="stylesheet" href="style.css">
+  <script src="theme.js"></script>
+  <script src="auth.js"></script>
 </head>
 <body class="bg-gradient-to-b from-[#F8FAFC] via-[#F3F4F6] to-[#EEF2F6] min-h-screen text-slate-800 font-cairo antialiased selection:bg-purple-200 selection:text-purple-900">
 
   <!-- Top Announcement / Cheerful Banner -->
   <div class="bg-gradient-to-r from-purple-600 via-indigo-600 to-pink-500 text-white text-sm py-2 px-4 text-center font-bold tracking-wide shadow-md flex items-center justify-center gap-2">
-    <span class="inline-block animate-spin text-base">✨</span>
+    <span class="inline-block animate-spin text-base"><svg aria-hidden="true" class="mm-icon lucide lucide-sparkles" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /><path d="M20 2v4" /><path d="M22 4h-4" /><circle cx="4" cy="20" r="2" /></svg></span>
     <span>كورس تفاعلي فريد للمذاكرة، حفظ القرآن الكريم، وتنشيط خلايا الدماغ</span>
     <span class="bg-white/20 text-xs px-2 py-0.5 rounded-full">مسار تطبيقي</span>
   </div>
@@ -74,7 +76,7 @@
       <!-- Logo & Brand Title -->
       <a href="index.html" class="flex items-center gap-3 group">
         <div class="w-12 h-12 rounded-2xl bg-gradient-to-tr from-purple-600 to-indigo-500 flex items-center justify-center text-white text-2xl shadow-lg shadow-purple-500/30 group-hover:scale-105 transition-transform">
-          🧠
+          <svg aria-hidden="true" class="mm-icon lucide lucide-brain" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 18V5" /><path d="M15 13a4.17 4.17 0 0 1-3-4 4.17 4.17 0 0 1-3 4" /><path d="M17.707 6.294A3 3 0 1 0 12 5a3 3 0 1 0-5.707 1.294" /><path d="M17.996 5.125a4 4 0 0 1 2.526 5.77" /><path d="M18 18a4 4 0 0 0 2-7.465" /><path d="M19.967 17.482a4 4 0 1 1-7.967.517 4 4 0 1 1-7.967-.517" /><path d="M6 18a4 4 0 0 1-2-7.465" /><path d="M6.004 5.125a4 4 0 0 0-2.526 5.77" /></svg>
         </div>
         <div>
           <div class="text-xl sm:text-2xl font-black bg-gradient-to-r from-purple-700 via-indigo-600 to-pink-600 bg-clip-text text-transparent">
@@ -87,11 +89,11 @@
       <!-- Quick Nav Buttons -->
       <div class="flex items-center gap-3">
         <a href="#lectures" class="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-sm font-bold text-purple-700 hover:bg-purple-50 transition">
-          <span>📚 فهرس المحاضرات</span>
+          <span>فهرس المحاضرات</span>
         </a>
         <a href="lecture1.html" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-black text-white bg-gradient-to-r from-purple-600 to-indigo-600 hover:from-purple-700 hover:to-indigo-700 shadow-md shadow-purple-500/25 hover:shadow-lg hover:scale-[1.02] active:scale-95 transition-all">
           <span>ابدأ الآن</span>
-          <span class="text-base">🚀</span>
+          <span class="text-base"><svg aria-hidden="true" class="mm-icon lucide lucide-arrow-left" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="m12 19-7-7 7-7" /><path d="M19 12H5" /></svg></span>
         </a>
       </div>
     </div>
@@ -109,12 +111,12 @@
         <!-- Left Content (RTL -> Right side in view) -->
         <div class="lg:col-span-7 text-center lg:text-right space-y-6">
           <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-purple-100 text-purple-800 text-sm font-bold shadow-sm border border-purple-200 animate-float">
-            <span>💡 أهلاً بك في البداية الجديدة</span>
+            <span>أهلاً بك في البداية الجديدة</span>
             <span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span>
           </div>
 
           <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black text-slate-900 leading-[1.25]">
-            رحلة تنشيط العقل والذاكرة الخارقة <span class="inline-block animate-bounce-slow">🚀</span>
+            رحلة تنشيط العقل والذاكرة الخارقة 
           </h1>
 
           <!-- 3-Line Punchy Cheerful Intro -->
@@ -130,12 +132,12 @@
           <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-2">
             <a href="lecture1.html" class="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-2xl bg-gradient-to-r from-purple-600 via-indigo-600 to-purple-700 text-white font-extrabold text-lg shadow-xl shadow-purple-500/30 hover:shadow-2xl hover:scale-105 active:scale-95 transition-all">
               <span>ابدأ المحاضرة الأولى الآن</span>
-              <span class="text-2xl">🎯</span>
+              <span class="text-2xl"><svg aria-hidden="true" class="mm-icon lucide lucide-target" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="12" r="10" /><circle cx="12" cy="12" r="6" /><circle cx="12" cy="12" r="2" /></svg></span>
             </a>
 
             <a href="#lectures" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-2xl bg-white hover:bg-slate-50 text-slate-700 font-bold text-base border border-slate-200 shadow-sm hover:shadow hover:scale-105 active:scale-95 transition-all">
               <span>استكشف خطة الكورس (14 محاضرة)</span>
-              <span>📜</span>
+              <span><svg aria-hidden="true" class="mm-icon lucide lucide-scroll" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M19 17V5a2 2 0 0 0-2-2H4" /><path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3" /></svg></span>
             </a>
           </div>
 
@@ -168,7 +170,7 @@
                 
                 <!-- The Brain -->
                 <div class="text-8xl sm:text-9xl filter drop-shadow-2xl animate-bounce-slow select-none">
-                  🧠
+                  <svg aria-hidden="true" class="mm-icon lucide lucide-brain" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 18V5" /><path d="M15 13a4.17 4.17 0 0 1-3-4 4.17 4.17 0 0 1-3 4" /><path d="M17.707 6.294A3 3 0 1 0 12 5a3 3 0 1 0-5.707 1.294" /><path d="M17.996 5.125a4 4 0 0 1 2.526 5.77" /><path d="M18 18a4 4 0 0 0 2-7.465" /><path d="M19.967 17.482a4 4 0 1 1-7.967.517 4 4 0 1 1-7.967-.517" /><path d="M6 18a4 4 0 0 1-2-7.465" /><path d="M6.004 5.125a4 4 0 0 0-2.526 5.77" /></svg>
                 </div>
 
                 <div class="mt-2 text-center">
@@ -183,11 +185,11 @@
               <div class="space-y-3">
                 <div class="p-3.5 rounded-2xl bg-purple-50 border border-purple-100 text-center space-y-1">
                   <div class="text-sm font-black text-purple-900 flex items-center justify-center gap-1.5">
-                    <span>💡 فصوص المخ:</span>
+                    <span>فصوص المخ:</span>
                     <span>يتكون من فصين رئيسيين (الأيمن والأيسر)</span>
                   </div>
                   <p class="text-xs text-slate-600 font-medium">
-                    (فص أيمن إبداعي بصري 🎨 + فص أيسر منطقي تحليلي 🔢 ينقسمان لـ 4 فصوص تخصصية)
+                    (فص أيمن إبداعي بصري + فص أيسر منطقي تحليلي ينقسمان لـ 4 فصوص تخصصية)
                   </p>
                 </div>
 
@@ -221,7 +223,7 @@
           رحلتك المعرفية
         </span>
         <h2 class="text-3xl sm:text-4xl font-black text-slate-900">
-          ماذا ستتعلم في هذا الكورس الشامل؟ 🌟
+          ماذا ستتعلم في هذا الكورس الشامل؟
         </h2>
         <p class="text-slate-600 text-base sm:text-lg font-medium">
           ثلاث ركائز جوهرية صُممت بأسلوب ممتع ومباشر لنقل قدراتك الذهنية لمستوى خارق
@@ -234,7 +236,7 @@
         <!-- Pillar 1 -->
         <div class="group p-8 rounded-3xl bg-gradient-to-br from-purple-50 to-white border-2 border-purple-100 hover:border-purple-300 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
           <div class="w-16 h-16 rounded-2xl bg-purple-600 text-white text-3xl flex items-center justify-center shadow-lg shadow-purple-600/30 mb-6 group-hover:scale-110 transition-transform">
-            🧩
+            <svg aria-hidden="true" class="mm-icon lucide lucide-puzzle" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M15.39 4.39a1 1 0 0 0 1.68-.474 2.5 2.5 0 1 1 3.014 3.015 1 1 0 0 0-.474 1.68l1.683 1.682a2.414 2.414 0 0 1 0 3.414L19.61 15.39a1 1 0 0 1-1.68-.474 2.5 2.5 0 1 0-3.014 3.015 1 1 0 0 1 .474 1.68l-1.683 1.682a2.414 2.414 0 0 1-3.414 0L8.61 19.61a1 1 0 0 0-1.68.474 2.5 2.5 0 1 1-3.014-3.015 1 1 0 0 0 .474-1.68l-1.683-1.682a2.414 2.414 0 0 1 0-3.414L4.39 8.61a1 1 0 0 1 1.68.474 2.5 2.5 0 1 0 3.014-3.015 1 1 0 0 1-.474-1.68l1.683-1.682a2.414 2.414 0 0 1 3.414 0z" /></svg>
           </div>
           <div class="inline-block px-3 py-1 bg-purple-200/60 text-purple-900 rounded-full text-xs font-black mb-3">
             المحور الأول
@@ -250,7 +252,7 @@
         <!-- Pillar 2 -->
         <div class="group p-8 rounded-3xl bg-gradient-to-br from-indigo-50 to-white border-2 border-indigo-100 hover:border-indigo-300 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
           <div class="w-16 h-16 rounded-2xl bg-indigo-600 text-white text-3xl flex items-center justify-center shadow-lg shadow-indigo-600/30 mb-6 group-hover:scale-110 transition-transform">
-            ⚡
+            <svg aria-hidden="true" class="mm-icon lucide lucide-zap" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z" /></svg>
           </div>
           <div class="inline-block px-3 py-1 bg-indigo-200/60 text-indigo-900 rounded-full text-xs font-black mb-3">
             المحور الثاني
@@ -266,7 +268,7 @@
         <!-- Pillar 3 -->
         <div class="group p-8 rounded-3xl bg-gradient-to-br from-pink-50 to-white border-2 border-pink-100 hover:border-pink-300 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
           <div class="w-16 h-16 rounded-2xl bg-pink-600 text-white text-3xl flex items-center justify-center shadow-lg shadow-pink-600/30 mb-6 group-hover:scale-110 transition-transform">
-            🎯
+            <svg aria-hidden="true" class="mm-icon lucide lucide-target" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="12" r="10" /><circle cx="12" cy="12" r="6" /><circle cx="12" cy="12" r="2" /></svg>
           </div>
           <div class="inline-block px-3 py-1 bg-pink-200/60 text-pink-900 rounded-full text-xs font-black mb-3">
             المحور الثالث
@@ -294,7 +296,7 @@
             مسار الكورس المتكامل
           </span>
           <h2 class="text-3xl sm:text-4xl font-black text-slate-900 mt-3">
-            محاضرات الكورس الـ 15 📚✨
+            محاضرات الكورس الـ 15
           </h2>
           <p class="text-slate-600 text-base mt-2">
             تم ترتيب المحاضرات بتسلسل نفسي وعلمي مدروس. جميع المحاضرات الـ 15 متاحة بالكامل للبدء والمراجعة الآن!
@@ -303,7 +305,7 @@
 
         <div class="flex items-center gap-2 text-sm font-bold bg-white px-4 py-2.5 rounded-xl border border-slate-200 shadow-sm self-start md:self-auto">
           <span class="w-3 h-3 rounded-full bg-emerald-500 animate-ping"></span>
-          <span>المحاضرات 1 إلى 15: <strong class="text-emerald-600">الكورس مكتمل بنسبة 100%! 🎓🏆</strong></span>
+          <span>المحاضرات 1 إلى 15: <strong class="text-emerald-600">الكورس مكتمل بنسبة 100%!</strong></span>
           <span class="text-slate-300">|</span>
           <span class="text-indigo-600 font-extrabold">جميع المحاضرات متاحة الآن</span>
         </div>
@@ -338,26 +340,26 @@
             <!-- Quick badges of lecture 1 contents (5 exact topics) -->
             <div class="grid grid-cols-2 sm:grid-cols-3 gap-2 mb-6 text-xs font-bold">
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10">
-                1️⃣ الذاكرة والنسيان
+                1 الذاكرة والنسيان
               </div>
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10">
-                2️⃣ غذاء الدماغ
+                2 غذاء الدماغ
               </div>
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10">
-                3️⃣ قدرات الدماغ
+                3 قدرات الدماغ
               </div>
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10">
-                4️⃣ تمارين التنفس
+                4 تمارين التنفس
               </div>
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10 sm:col-span-2 lg:col-span-1">
-                5️⃣ الرسم والتلوين
+                5 الرسم والتلوين
               </div>
             </div>
           </div>
 
           <div class="flex items-center justify-between pt-4 border-t border-white/20 mt-auto">
             <span class="text-xs text-purple-200 font-semibold flex items-center gap-1">
-              ⏱️ مدة المحاضرة: 25 دقيقة تفاعلية
+مدة المحاضرة: 25 دقيقة تفاعلية
             </span>
             <a href="lecture1.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white text-purple-900 font-black text-sm shadow-lg hover:bg-purple-50 hover:scale-105 active:scale-95 transition-all">
               <span>ادخل المحاضرة الآن</span>
@@ -391,23 +393,23 @@
             <!-- Quick badges of lecture 2 contents (4 exact parts) -->
             <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mb-6 text-xs font-bold">
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10">
-                1️⃣ قوانين العقل الباطن
+                1 قوانين العقل الباطن
               </div>
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10">
-                2️⃣ مداخل الشيطان
+                2 مداخل الشيطان
               </div>
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10">
-                3️⃣ خطوات الحفظ الصحيحة
+                3 خطوات الحفظ الصحيحة
               </div>
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10">
-                4️⃣ التمارين
+                4 التمارين
               </div>
             </div>
           </div>
 
           <div class="flex items-center justify-between pt-4 border-t border-white/20 mt-auto">
             <span class="text-xs text-purple-200 font-semibold flex items-center gap-1">
-              ⏱️ مدة المحاضرة: 20 دقيقة تفاعلية
+مدة المحاضرة: 20 دقيقة تفاعلية
             </span>
             <a href="lecture2.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white text-indigo-950 font-black text-sm shadow-lg hover:bg-purple-50 hover:scale-105 active:scale-95 transition-all">
               <span>ادخل المحاضرة الآن</span>
@@ -441,20 +443,20 @@
             <!-- Quick badges of lecture 3 contents (3 exact pillars) -->
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 mb-6 text-xs font-bold">
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10">
-                1️⃣ التركيز وعوامل التشتت
+                1 التركيز وعوامل التشتت
               </div>
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10">
-                2️⃣ تمارين زيادة التركيز
+                2 تمارين زيادة التركيز
               </div>
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10">
-                3️⃣ خطوات الحفظ الصحيحة
+                3 خطوات الحفظ الصحيحة
               </div>
             </div>
           </div>
 
           <div class="flex items-center justify-between pt-4 border-t border-white/20 mt-auto">
             <span class="text-xs text-teal-200 font-semibold flex items-center gap-1">
-              ⏱️ مدة المحاضرة: 25 دقيقة تفاعلية
+مدة المحاضرة: 25 دقيقة تفاعلية
             </span>
             <a href="lecture3.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white text-teal-950 font-black text-sm shadow-lg hover:bg-teal-50 hover:scale-105 active:scale-95 transition-all">
               <span>ادخل المحاضرة الآن</span>
@@ -488,20 +490,20 @@
             <!-- Quick badges of lecture 4 contents (3 exact pillars) -->
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 mb-6 text-xs font-bold">
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10">
-                1️⃣ التمارين (اليد والأصابع)
+                1 التمارين (اليد والأصابع)
               </div>
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10">
-                2️⃣ أساسيات الحفظ الصحيح
+                2 أساسيات الحفظ الصحيح
               </div>
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10">
-                3️⃣ الرابط الموضوعي
+                3 الرابط الموضوعي
               </div>
             </div>
           </div>
 
           <div class="flex items-center justify-between pt-4 border-t border-white/20 mt-auto">
             <span class="text-xs text-amber-200 font-semibold flex items-center gap-1">
-              ⏱️ مدة المحاضرة: 25 دقيقة تفاعلية
+مدة المحاضرة: 25 دقيقة تفاعلية
             </span>
             <a href="lecture4.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white text-amber-950 font-black text-sm shadow-lg hover:bg-amber-50 hover:scale-105 active:scale-95 transition-all">
               <span>ادخل المحاضرة الآن</span>
@@ -535,23 +537,23 @@
             <!-- Quick badges of lecture 5 contents (4 exact pillars) -->
             <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mb-6 text-xs font-bold">
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10">
-                1️⃣ مراجعة التليين
+                1 مراجعة التليين
               </div>
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10">
-                2️⃣ أساسيات أثناء الحفظ
+                2 أساسيات أثناء الحفظ
               </div>
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10">
-                3️⃣ أساسيات ما بعد الحفظ
+                3 أساسيات ما بعد الحفظ
               </div>
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10">
-                4️⃣ الرابط اللفظي
+                4 الرابط اللفظي
               </div>
             </div>
           </div>
 
           <div class="flex items-center justify-between pt-4 border-t border-white/20 mt-auto">
             <span class="text-xs text-blue-200 font-semibold flex items-center gap-1">
-              ⏱️ مدة المحاضرة: 25 دقيقة تفاعلية
+مدة المحاضرة: 25 دقيقة تفاعلية
             </span>
             <a href="lecture5.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white text-indigo-950 font-black text-sm shadow-lg hover:bg-purple-50 hover:scale-105 active:scale-95 transition-all">
               <span>ادخل المحاضرة الآن</span>
@@ -585,17 +587,17 @@
             <!-- Quick badges of lecture 6 contents (2 exact pillars) -->
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 mb-6 text-xs font-bold">
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10">
-                1️⃣ مراجعة التليين وأساسيات الحفظ
+                1 مراجعة التليين وأساسيات الحفظ
               </div>
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10">
-                2️⃣ دمج الرابط اللفظي والموضوعي
+                2 دمج الرابط اللفظي والموضوعي
               </div>
             </div>
           </div>
 
           <div class="flex items-center justify-between pt-4 border-t border-white/20 mt-auto">
             <span class="text-xs text-teal-200 font-semibold flex items-center gap-1">
-              ⏱️ مدة المحاضرة: 25 دقيقة تفاعلية
+مدة المحاضرة: 25 دقيقة تفاعلية
             </span>
             <a href="lecture6.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white text-teal-950 font-black text-sm shadow-lg hover:bg-teal-50 hover:scale-105 active:scale-95 transition-all">
               <span>ادخل المحاضرة الآن</span>
@@ -629,23 +631,23 @@
             <!-- Quick badges of lecture 7 contents (4 exact parts) -->
             <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mb-6 text-xs font-bold">
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10">
-                1️⃣ عناصر القصة الثلاثة
+                1 عناصر القصة الثلاثة
               </div>
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10">
-                2️⃣ تمرين الكلمات الـ 7
+                2 تمرين الكلمات الـ 7
               </div>
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10">
-                3️⃣ تمرين الأرقام الكبيرة
+                3 تمرين الأرقام الكبيرة
               </div>
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10">
-                4️⃣ سورة آل عمران (54 و 55)
+                4 سورة آل عمران (54 و 55)
               </div>
             </div>
           </div>
 
           <div class="flex items-center justify-between pt-4 border-t border-white/20 mt-auto">
             <span class="text-xs text-purple-200 font-semibold flex items-center gap-1">
-              ⏱️ مدة المحاضرة: 30 دقيقة تفاعلية
+مدة المحاضرة: 30 دقيقة تفاعلية
             </span>
             <a href="lecture7.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white text-purple-950 font-black text-sm shadow-lg hover:bg-purple-50 hover:scale-105 active:scale-95 transition-all">
               <span>ادخل المحاضرة الآن</span>
@@ -679,23 +681,23 @@
             <!-- Quick badges of lecture 8 contents (4 exact parts) -->
             <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mb-6 text-xs font-bold">
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10">
-                1️⃣ مجال الرؤية وتمارينه
+                1 مجال الرؤية وتمارينه
               </div>
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10">
-                2️⃣ التبويب والتصنيف
+                2 التبويب والتصنيف
               </div>
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10">
-                3️⃣ لعبة فرز الكلمات
+                3 لعبة فرز الكلمات
               </div>
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10">
-                4️⃣ الدمج وأوائل الأرباع
+                4 الدمج وأوائل الأرباع
               </div>
             </div>
           </div>
 
           <div class="flex items-center justify-between pt-4 border-t border-white/20 mt-auto">
             <span class="text-xs text-teal-200 font-semibold flex items-center gap-1">
-              ⏱️ مدة المحاضرة: 30 دقيقة تفاعلية
+مدة المحاضرة: 30 دقيقة تفاعلية
             </span>
             <a href="lecture8.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white text-indigo-950 font-black text-sm shadow-lg hover:bg-purple-50 hover:scale-105 active:scale-95 transition-all">
               <span>ادخل المحاضرة الآن</span>
@@ -729,23 +731,23 @@
             <!-- Quick badges of lecture 9 contents (4 exact parts) -->
             <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mb-6 text-xs font-bold">
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10">
-                1️⃣ متن الرحبية
+                1 متن الرحبية
               </div>
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10">
-                2️⃣ صفحات الأحكام
+                2 صفحات الأحكام
               </div>
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10">
-                3️⃣ الأيمان والطلاق
+                3 الأيمان والطلاق
               </div>
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10">
-                4️⃣ الترميز (التكوير 586)
+                4 الترميز (التكوير 586)
               </div>
             </div>
           </div>
 
           <div class="flex items-center justify-between pt-4 border-t border-white/20 mt-auto">
             <span class="text-xs text-purple-200 font-semibold flex items-center gap-1">
-              ⏱️ مدة المحاضرة: 30 دقيقة تفاعلية
+مدة المحاضرة: 30 دقيقة تفاعلية
             </span>
             <a href="lecture9.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white text-purple-950 font-black text-sm shadow-lg hover:bg-purple-50 hover:scale-105 active:scale-95 transition-all">
               <span>ادخل المحاضرة الآن</span>
@@ -779,23 +781,23 @@
             <!-- Quick badges of lecture 10 contents (4 exact parts) -->
             <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mb-6 text-xs font-bold">
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10">
-                1️⃣ مراجعة أساسيات الحفظ
+                1 مراجعة أساسيات الحفظ
               </div>
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10">
-                2️⃣ الترميز الذهني (ص 455)
+                2 الترميز الذهني (ص 455)
               </div>
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10">
-                3️⃣ قصة سليمان والعطايا
+                3 قصة سليمان والعطايا
               </div>
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10">
-                4️⃣ قصة أيوب والشفاء
+                4 قصة أيوب والشفاء
               </div>
             </div>
           </div>
 
           <div class="flex items-center justify-between pt-4 border-t border-white/20 mt-auto">
             <span class="text-xs text-teal-200 font-semibold flex items-center gap-1">
-              ⏱️ مدة المحاضرة: 30 دقيقة تفاعلية
+مدة المحاضرة: 30 دقيقة تفاعلية
             </span>
             <a href="lecture10.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white text-indigo-950 font-black text-sm shadow-lg hover:bg-purple-50 hover:scale-105 active:scale-95 transition-all">
               <span>ادخل المحاضرة الآن</span>
@@ -829,20 +831,20 @@
             <!-- Quick badges of lecture 11 contents (3 exact parts) -->
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 mb-6 text-xs font-bold">
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10">
-                1️⃣ القراءة السريعة
+                1 القراءة السريعة
               </div>
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10">
-                2️⃣ القراءة التصويرية
+                2 القراءة التصويرية
               </div>
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10">
-                3️⃣ جدول الحفظ الأسبوعي
+                3 جدول الحفظ الأسبوعي
               </div>
             </div>
           </div>
 
           <div class="flex items-center justify-between pt-4 border-t border-white/20 mt-auto">
             <span class="text-xs text-blue-200 font-semibold flex items-center gap-1">
-              ⏱️ مدة المحاضرة: 30 دقيقة تفاعلية
+مدة المحاضرة: 30 دقيقة تفاعلية
             </span>
             <a href="lecture11.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white text-indigo-950 font-black text-sm shadow-lg hover:bg-purple-50 hover:scale-105 active:scale-95 transition-all">
               <span>ادخل المحاضرة الآن</span>
@@ -876,20 +878,20 @@
             <!-- Quick badges of lecture 12 contents -->
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 mb-6 text-xs font-bold">
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10">
-                1️⃣ مفهوم طريقة الشجرة
+                1 مفهوم طريقة الشجرة
               </div>
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10">
-                2️⃣ جدول البدائل (1 - 20)
+                2 جدول البدائل (1 - 20)
               </div>
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10">
-                3️⃣ تطبيق سورة المرسلات
+                3 تطبيق سورة المرسلات
               </div>
             </div>
           </div>
 
           <div class="flex items-center justify-between pt-4 border-t border-white/20 mt-auto">
             <span class="text-xs text-emerald-200 font-semibold flex items-center gap-1">
-              ⏱️ مدة المحاضرة: 30 دقيقة تفاعلية
+مدة المحاضرة: 30 دقيقة تفاعلية
             </span>
             <a href="lecture12.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white text-emerald-950 font-black text-sm shadow-lg hover:bg-emerald-50 hover:scale-105 active:scale-95 transition-all">
               <span>ادخل المحاضرة الآن</span>
@@ -923,20 +925,20 @@
             <!-- Quick badges of lecture 13 contents -->
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 mb-6 text-xs font-bold">
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10">
-                1️⃣ أنواع الذاكرة الـ 3
+                1 أنواع الذاكرة الـ 3
               </div>
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10">
-                2️⃣ قواعد الخريطة والدوران
+                2 قواعد الخريطة والدوران
               </div>
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10">
-                3️⃣ تطبيق صفحة 29 وربع ليس البر
+                3 تطبيق صفحة 29 وربع ليس البر
               </div>
             </div>
           </div>
 
           <div class="flex items-center justify-between pt-4 border-t border-white/20 mt-auto">
             <span class="text-xs text-purple-200 font-semibold flex items-center gap-1">
-              ⏱️ مدة المحاضرة: 30 دقيقة تفاعلية
+مدة المحاضرة: 30 دقيقة تفاعلية
             </span>
             <a href="lecture13.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white text-purple-950 font-black text-sm shadow-lg hover:bg-purple-50 hover:scale-105 active:scale-95 transition-all">
               <span>ادخل المحاضرة الآن</span>
@@ -954,7 +956,7 @@
             <div class="flex items-center justify-between gap-2 mb-4">
               <span class="px-3.5 py-1.5 bg-emerald-400 text-slate-950 rounded-full text-xs font-black shadow-md flex items-center gap-1.5">
                 <span class="w-2 h-2 rounded-full bg-slate-950 animate-pulse"></span>
-                مفتوحة ومكتملة الآن (الختامية) 🎓
+                مفتوحة ومكتملة الآن (الختامية)
               </span>
               <span class="text-white/80 font-mono font-bold text-sm bg-white/10 px-3 py-1 rounded-lg">المحاضرة 14</span>
             </div>
@@ -970,20 +972,20 @@
             <!-- Quick badges of lecture 14 contents -->
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 mb-6 text-xs font-bold">
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10">
-                1️⃣ الاسترجاع العكسي (L1-L7)
+                1 الاسترجاع العكسي (L1-L7)
               </div>
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10">
-                2️⃣ 5 دقائق بدون بصر
+                2 5 دقائق بدون بصر
               </div>
               <div class="bg-white/15 backdrop-blur-sm p-2.5 rounded-xl text-center border border-white/10">
-                3️⃣ حفظ الحديث وخطة الدوام
+                3 حفظ الحديث وخطة الدوام
               </div>
             </div>
           </div>
 
           <div class="flex items-center justify-between pt-4 border-t border-white/20 mt-auto">
             <span class="text-xs text-indigo-200 font-semibold flex items-center gap-1">
-              ⏱️ مدة المحاضرة: 30 دقيقة تفاعلية
+مدة المحاضرة: 30 دقيقة تفاعلية
             </span>
             <a href="lecture14.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white text-indigo-950 font-black text-sm shadow-lg hover:bg-indigo-50 hover:scale-105 active:scale-95 transition-all">
               <span>ادخل المحاضرة الآن</span>
@@ -1002,7 +1004,7 @@
             <div class="flex items-center justify-between gap-2 mb-4">
               <span class="px-4 py-1.5 bg-gradient-to-r from-pink-400 to-amber-300 text-slate-950 rounded-full text-xs font-black shadow-lg flex items-center gap-1.5">
                 <span class="w-2 h-2 rounded-full bg-slate-950 animate-pulse"></span>
-                🌟 مسك الختام والكبسولة الشاملة
+مسك الختام والكبسولة الشاملة
               </span>
               <span class="text-white font-mono font-bold text-sm bg-white/10 px-3 py-1 rounded-lg">المحاضرة 15</span>
             </div>
@@ -1018,23 +1020,23 @@
             <!-- Quick badges of lecture 15 contents -->
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-6 text-xs font-bold">
               <div class="bg-white/15 backdrop-blur-sm p-3 rounded-xl text-center border border-white/15">
-                1️⃣ كبسولة المحاضرات الـ 14
+                1 كبسولة المحاضرات الـ 14
               </div>
               <div class="bg-white/15 backdrop-blur-sm p-3 rounded-xl text-center border border-white/15">
-                2️⃣ خطة الدوام اليومية والأسبوعية
+                2 خطة الدوام اليومية والأسبوعية
               </div>
               <div class="bg-white/15 backdrop-blur-sm p-3 rounded-xl text-center border border-white/15">
-                3️⃣ عادات صيانة الدماغ مدى الحياة
+                3 عادات صيانة الدماغ مدى الحياة
               </div>
             </div>
           </div>
 
           <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-5 border-t border-white/20 mt-auto">
             <span class="text-xs text-pink-200 font-semibold flex items-center gap-1">
-              ⏱️ مدة المحاضرة: 35 دقيقة تلخيصية وتطبيقية
+مدة المحاضرة: 35 دقيقة تلخيصية وتطبيقية
             </span>
             <a href="lecture15.html" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-2xl bg-white text-purple-950 font-black text-sm shadow-xl hover:bg-pink-50 hover:scale-105 active:scale-95 transition-all">
-              <span>ادخل المحاضرة الختامية الآن 🌟</span>
+              <span>ادخل المحاضرة الختامية الآن</span>
               <span>←</span>
             </a>
           </div>
@@ -1048,7 +1050,7 @@
   <!-- Cheerful Motivational Banner -->
   <section class="py-16 bg-gradient-to-r from-purple-600 via-indigo-600 to-pink-600 text-white relative overflow-hidden">
     <div class="max-w-5xl mx-auto px-4 text-center space-y-6 relative z-10">
-      <div class="text-5xl animate-bounce">🌟</div>
+      <div class="text-5xl animate-bounce"><svg aria-hidden="true" class="mm-icon lucide lucide-star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg></div>
       <h2 class="text-3xl sm:text-4xl font-black">
         جاهز لتبدأ مغامرة إطلاق قدرات عقلك الخارقة؟
       </h2>
@@ -1058,7 +1060,7 @@
       <div class="pt-4">
         <a href="lecture1.html" class="inline-flex items-center gap-3 px-10 py-4 rounded-2xl bg-white text-purple-900 font-black text-lg shadow-2xl hover:bg-purple-50 hover:scale-105 active:scale-95 transition-all">
           <span>ابدأ المحاضرة الأولى الآن</span>
-          <span>🚀</span>
+          <span><svg aria-hidden="true" class="mm-icon lucide lucide-arrow-left" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="m12 19-7-7 7-7" /><path d="M19 12H5" /></svg></span>
         </a>
       </div>
     </div>
@@ -1068,14 +1070,14 @@
   <footer class="bg-slate-900 text-slate-400 py-12 border-t border-slate-800 text-sm">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
       <div class="flex items-center gap-3">
-        <span class="text-3xl">🧠</span>
+        <span class="text-3xl"><svg aria-hidden="true" class="mm-icon lucide lucide-brain" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 18V5" /><path d="M15 13a4.17 4.17 0 0 1-3-4 4.17 4.17 0 0 1-3 4" /><path d="M17.707 6.294A3 3 0 1 0 12 5a3 3 0 1 0-5.707 1.294" /><path d="M17.996 5.125a4 4 0 0 1 2.526 5.77" /><path d="M18 18a4 4 0 0 0 2-7.465" /><path d="M19.967 17.482a4 4 0 1 1-7.967.517 4 4 0 1 1-7.967-.517" /><path d="M6 18a4 4 0 0 1-2-7.465" /><path d="M6.004 5.125a4 4 0 0 0-2.526 5.77" /></svg></span>
         <div>
           <div class="text-white font-black text-base">كورس تقوية الذاكرة وتسريع الحفظ</div>
           <div class="text-xs text-slate-500">للمذاكرة، حفظ القرآن، وتنشيط خلايا الدماغ</div>
         </div>
       </div>
       <div class="text-center sm:text-left text-xs font-medium text-slate-500">
-        تم التصميم بحب لتنشيط العقول العربية ✨ | جميع الحقوق محفوظة 2026
+        تم التصميم بحب لتنشيط العقول العربية | جميع الحقوق محفوظة 2026
       </div>
     </div>
   </footer>

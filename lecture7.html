@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>المحاضرة السابعة: طريقة القصة</title>
   
-  <!-- Google Fonts: Alexandria & Playpen Sans Arabic -->
+  <!-- Google Fonts: Alexandria (headings) & IBM Plex Sans Arabic (body) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700;800;900&family=Playpen+Sans+Arabic:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
   
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -19,9 +19,9 @@
         extend: {
           fontFamily: {
             alexandria: ['Alexandria', 'sans-serif'],
-            playpen: ['Playpen Sans Arabic', 'cursive', 'sans-serif'],
-            cairo: ['Alexandria', 'sans-serif'],
-            amiri: ['Playpen Sans Arabic', 'cursive', 'sans-serif'],
+            playpen: ['Alexandria', 'sans-serif'],
+            cairo: ['IBM Plex Sans Arabic', 'Alexandria', 'sans-serif'],
+            amiri: ['Alexandria', 'sans-serif'],
           },
           colors: {
             brand: {
@@ -44,6 +44,8 @@
   <!-- Canvas Confetti -->
   <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
   <link rel="stylesheet" href="style.css">
+  <script src="theme.js"></script>
+  <script src="auth.js"></script>
 </head>
 <body class="bg-[#F8FAFC] text-slate-800 font-cairo antialiased selection:bg-purple-200 selection:text-purple-900 pb-24">
 
@@ -67,7 +69,7 @@
       <!-- Quick Actions -->
       <div class="flex items-center gap-2 sm:gap-3">
         <a href="#quiz-section" class="px-3.5 py-2 rounded-xl bg-purple-50 text-purple-700 hover:bg-purple-100 text-xs font-black transition flex items-center gap-1.5">
-          <span>🎯 التحدي النهائي</span>
+          <span>التحدي النهائي</span>
         </a>
         <a href="lecture6.html" class="p-2.5 rounded-xl bg-slate-100 text-slate-600 hover:bg-slate-200 transition text-xs font-bold" title="المحاضرة السابقة">
           <span>← المحاضرة 6</span>
@@ -86,7 +88,7 @@
       
       <div class="relative z-10 space-y-4 max-w-3xl">
         <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/20 backdrop-blur-md text-xs font-black">
-          <span>🌟 المحاضرة السابعة</span>
+          <span>المحاضرة السابعة</span>
           <span>•</span>
           <span>المحور الأساسي للمحاضرة</span>
         </div>
@@ -100,7 +102,7 @@
         <!-- Main Pillar Badge -->
         <div class="pt-2">
           <div class="inline-flex items-center gap-2 bg-white/15 backdrop-blur-md px-4 py-2 rounded-2xl border border-white/20 text-xs font-black">
-            <span>🎬 المحور الرئيسي:</span>
+            <span>المحور الرئيسي:</span>
             <span class="text-yellow-300">طريقة القصة في الحفظ (العناصر، تمرين الكلمات، تمرين الأرقام، والتطبيق في سورة آل عمران)</span>
           </div>
         </div>
@@ -113,7 +115,7 @@
         <div class="flex items-center gap-3">
           <span class="w-10 h-10 rounded-2xl bg-purple-100 text-purple-700 flex items-center justify-center text-xl font-black">1</span>
           <div>
-            <h3 class="text-xl font-black text-slate-900">عناصر القصة وتأثيرها العصبي على الذاكرة 🧠🎬</h3>
+            <h3 class="text-xl font-black text-slate-900">عناصر القصة وتأثيرها العصبي على الذاكرة</h3>
             <p class="text-xs text-slate-500 font-semibold">لماذا نتذكر الأفلام والقصص لسنوات طويلة بسهولة تامة وبلا أي مجهود؟</p>
           </div>
         </div>
@@ -129,7 +131,7 @@
             السر يكمن في أن الدماغ البشري لا يحفظ النصوص المجردة، بل هو <strong>جهاز سردي بصري بامتياز</strong>! عندما نحول المعلومة إلى قصة، فإننا نفعّل شطري الدماغ معاً: الفص الأيمن (الخيال والصور والمشاعر) والفص الأيسر (المنطق والتسلسل والألفاظ).
           </p>
           <div class="p-4 bg-purple-50 rounded-2xl border border-purple-200 text-purple-950 font-bold text-xs leading-relaxed space-y-1">
-            <span class="text-sm block">💡 المعادلة الذهبية لتثبيت القصة:</span>
+            <span class="text-sm block">المعادلة الذهبية لتثبيت القصة:</span>
             <span>كلما كانت القصة تحتوي على <strong>بطل محدد</strong>، و<strong>مشاهد بصرية حية</strong>، و<strong>حوارات معبرة</strong>، كلما انطبعت في خلايا الذاكرة العميقة وتجاوزت مرحلة النسيان التلقائي فوراً!</span>
           </div>
         </div>
@@ -138,7 +140,7 @@
           <!-- Card: Scenes -->
           <div class="p-4 rounded-2xl bg-gradient-to-r from-blue-50 to-indigo-50 border border-blue-200 flex items-start gap-3">
             <div class="w-10 h-10 rounded-xl bg-blue-600 text-white flex items-center justify-center text-xl flex-shrink-0">
-              🖼️
+              <svg aria-hidden="true" class="mm-icon lucide lucide-image" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><rect width="18" height="18" x="3" y="3" rx="2" ry="2" /><circle cx="9" cy="9" r="2" /><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" /></svg>
             </div>
             <div>
               <h4 class="font-black text-blue-950 text-sm">1. المشاهد (Scenes)</h4>
@@ -149,7 +151,7 @@
           <!-- Card: Hero -->
           <div class="p-4 rounded-2xl bg-gradient-to-r from-amber-50 to-orange-50 border border-amber-200 flex items-start gap-3">
             <div class="w-10 h-10 rounded-xl bg-amber-600 text-white flex items-center justify-center text-xl flex-shrink-0">
-              🦸‍♂️
+              <svg aria-hidden="true" class="mm-icon lucide lucide-shield" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /></svg>
             </div>
             <div>
               <h4 class="font-black text-amber-950 text-sm">2. البطل (Hero / Protagonist)</h4>
@@ -160,7 +162,7 @@
           <!-- Card: Dialogue -->
           <div class="p-4 rounded-2xl bg-gradient-to-r from-emerald-50 to-teal-50 border border-emerald-200 flex items-start gap-3">
             <div class="w-10 h-10 rounded-xl bg-emerald-600 text-white flex items-center justify-center text-xl flex-shrink-0">
-              💬
+              <svg aria-hidden="true" class="mm-icon lucide lucide-message-circle" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /></svg>
             </div>
             <div>
               <h4 class="font-black text-emerald-950 text-sm">3. الحوار (Dialogue)</h4>
@@ -177,7 +179,7 @@
         <div class="flex items-center gap-3">
           <span class="w-10 h-10 rounded-2xl bg-indigo-100 text-indigo-700 flex items-center justify-center text-xl font-black">2</span>
           <div>
-            <h3 class="text-xl font-black text-slate-900">تمرين الكلمات الـ 7 العشوائية بالترتيب 🦁🚢</h3>
+            <h3 class="text-xl font-black text-slate-900">تمرين الكلمات الـ 7 العشوائية بالترتيب</h3>
             <p class="text-xs text-slate-500 font-semibold">تطبيق قاعدة: كل كلمة في جملة قصيرة جداً (3-4 كلمات) تربطها بالتي بعدها</p>
           </div>
         </div>
@@ -193,38 +195,38 @@
         <div class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-7 gap-2.5 pt-2" id="words-display-box">
           <div class="p-3 bg-purple-50 rounded-2xl border border-purple-200 text-center">
             <span class="block text-xs font-black text-purple-400">1</span>
-            <span class="text-base font-black text-purple-950">🦁 أسد</span>
+            <span class="text-base font-black text-purple-950">أسد</span>
           </div>
           <div class="p-3 bg-blue-50 rounded-2xl border border-blue-200 text-center">
             <span class="block text-xs font-black text-blue-400">2</span>
-            <span class="text-base font-black text-blue-950">🚢 سفينة</span>
+            <span class="text-base font-black text-blue-950">سفينة</span>
           </div>
           <div class="p-3 bg-amber-50 rounded-2xl border border-amber-200 text-center">
             <span class="block text-xs font-black text-amber-400">3</span>
-            <span class="text-base font-black text-amber-950">🍲 عدس</span>
+            <span class="text-base font-black text-amber-950">عدس</span>
           </div>
           <div class="p-3 bg-rose-50 rounded-2xl border border-rose-200 text-center">
             <span class="block text-xs font-black text-rose-400">4</span>
-            <span class="text-base font-black text-rose-950">🌶️ شطة</span>
+            <span class="text-base font-black text-rose-950">شطة</span>
           </div>
           <div class="p-3 bg-teal-50 rounded-2xl border border-teal-200 text-center">
             <span class="block text-xs font-black text-teal-400">5</span>
-            <span class="text-base font-black text-teal-950">♿ كرسي متحرك</span>
+            <span class="text-base font-black text-teal-950">كرسي متحرك</span>
           </div>
           <div class="p-3 bg-indigo-50 rounded-2xl border border-indigo-200 text-center">
             <span class="block text-xs font-black text-indigo-400">6</span>
-            <span class="text-base font-black text-indigo-950">📺 تليفزيون</span>
+            <span class="text-base font-black text-indigo-950">تليفزيون</span>
           </div>
           <div class="p-3 bg-emerald-50 rounded-2xl border border-emerald-200 text-center sm:col-span-2 md:col-span-1">
             <span class="block text-xs font-black text-emerald-400">7</span>
-            <span class="text-base font-black text-emerald-950">🏛️ جامعة إسكندرية</span>
+            <span class="text-base font-black text-emerald-950">جامعة إسكندرية</span>
           </div>
         </div>
 
         <!-- The Story Construction -->
         <div class="p-5 bg-gradient-to-br from-indigo-50/80 to-purple-50/80 rounded-2xl border border-indigo-100 space-y-3" id="story-display-box">
           <div class="flex items-center gap-2 text-indigo-900 font-black text-sm">
-            <span>🎬 صياغة القصة القصيرة الرابطة:</span>
+            <span>صياغة القصة القصيرة الرابطة:</span>
             <span class="text-xs font-normal text-indigo-600">(جمل مكثفة وسريعة الحركة تمنع التشتت)</span>
           </div>
           <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs sm:text-sm text-slate-800 leading-relaxed font-semibold">
@@ -259,11 +261,11 @@
         <div class="p-5 rounded-2xl bg-purple-900 text-white space-y-4 shadow-lg">
           <div class="flex items-center justify-between flex-wrap gap-2">
             <div class="flex items-center gap-2">
-              <span class="text-xl">⚡</span>
+              <span class="text-xl"><svg aria-hidden="true" class="mm-icon lucide lucide-zap" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z" /></svg></span>
               <h4 class="font-black text-sm sm:text-base">تحدي الاستدعاء الذهني للكلمات الـ 7 بالترتيب</h4>
             </div>
             <button onclick="toggleWordsChallenge()" id="words-toggle-btn" class="px-4 py-1.5 rounded-xl bg-yellow-400 hover:bg-yellow-300 text-slate-950 font-black text-xs transition shadow-md">
-              إخفاء الكلمات والقصة وبدء الاختبار 🙈
+              إخفاء الكلمات والقصة وبدء الاختبار
             </button>
           </div>
 
@@ -272,26 +274,26 @@
               قم الآن باسترجاع الكلمات السبع بالترتيب الدقيق في ذهنك مستعيناً بالقصة، ثم انقر على كل بطاقة للتأكد من تذكرك:
             </p>
             <div class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-7 gap-2 text-center text-xs font-black">
-              <button onclick="revealWordCard(this, '🦁 أسد')" class="p-3 bg-purple-800/80 hover:bg-purple-700 rounded-xl border border-purple-600 transition">
-                <span>الكلمة 1 ❓</span>
+              <button onclick="revealWordCard(this, ' أسد')" class="p-3 bg-purple-800/80 hover:bg-purple-700 rounded-xl border border-purple-600 transition">
+                <span>الكلمة 1</span>
               </button>
-              <button onclick="revealWordCard(this, '🚢 سفينة')" class="p-3 bg-purple-800/80 hover:bg-purple-700 rounded-xl border border-purple-600 transition">
-                <span>الكلمة 2 ❓</span>
+              <button onclick="revealWordCard(this, ' سفينة')" class="p-3 bg-purple-800/80 hover:bg-purple-700 rounded-xl border border-purple-600 transition">
+                <span>الكلمة 2</span>
               </button>
-              <button onclick="revealWordCard(this, '🍲 عدس')" class="p-3 bg-purple-800/80 hover:bg-purple-700 rounded-xl border border-purple-600 transition">
-                <span>الكلمة 3 ❓</span>
+              <button onclick="revealWordCard(this, ' عدس')" class="p-3 bg-purple-800/80 hover:bg-purple-700 rounded-xl border border-purple-600 transition">
+                <span>الكلمة 3</span>
               </button>
-              <button onclick="revealWordCard(this, '🌶️ شطة')" class="p-3 bg-purple-800/80 hover:bg-purple-700 rounded-xl border border-purple-600 transition">
-                <span>الكلمة 4 ❓</span>
+              <button onclick="revealWordCard(this, ' شطة')" class="p-3 bg-purple-800/80 hover:bg-purple-700 rounded-xl border border-purple-600 transition">
+                <span>الكلمة 4</span>
               </button>
-              <button onclick="revealWordCard(this, '♿ كرسي متحرك')" class="p-3 bg-purple-800/80 hover:bg-purple-700 rounded-xl border border-purple-600 transition">
-                <span>الكلمة 5 ❓</span>
+              <button onclick="revealWordCard(this, ' كرسي متحرك')" class="p-3 bg-purple-800/80 hover:bg-purple-700 rounded-xl border border-purple-600 transition">
+                <span>الكلمة 5</span>
               </button>
-              <button onclick="revealWordCard(this, '📺 تليفزيون')" class="p-3 bg-purple-800/80 hover:bg-purple-700 rounded-xl border border-purple-600 transition">
-                <span>الكلمة 6 ❓</span>
+              <button onclick="revealWordCard(this, ' تليفزيون')" class="p-3 bg-purple-800/80 hover:bg-purple-700 rounded-xl border border-purple-600 transition">
+                <span>الكلمة 6</span>
               </button>
-              <button onclick="revealWordCard(this, '🏛️ جامعة إسكندرية')" class="p-3 bg-purple-800/80 hover:bg-purple-700 rounded-xl border border-purple-600 transition sm:col-span-2 md:col-span-1">
-                <span>الكلمة 7 ❓</span>
+              <button onclick="revealWordCard(this, ' جامعة إسكندرية')" class="p-3 bg-purple-800/80 hover:bg-purple-700 rounded-xl border border-purple-600 transition sm:col-span-2 md:col-span-1">
+                <span>الكلمة 7</span>
               </button>
             </div>
           </div>
@@ -306,7 +308,7 @@
         <div class="flex items-center gap-3">
           <span class="w-10 h-10 rounded-2xl bg-amber-100 text-amber-800 flex items-center justify-center text-xl font-black">3</span>
           <div>
-            <h3 class="text-xl font-black text-slate-900">تمرين حفظ الأرقام الكبيرة بالقصة 🔢💡</h3>
+            <h3 class="text-xl font-black text-slate-900">تمرين حفظ الأرقام الكبيرة بالقصة</h3>
             <p class="text-xs text-slate-500 font-semibold">تحويل الأرقام المجردة الصامتة إلى سيناريو واقعي بمشاهد وبطل وحوار</p>
           </div>
         </div>
@@ -332,7 +334,7 @@
         <!-- The Story Behind the Numbers -->
         <div class="p-5 bg-amber-50/70 rounded-2xl border border-amber-200 space-y-3">
           <div class="flex items-center gap-2 text-amber-950 font-black text-sm">
-            <span>🎭 سيناريو القصة لتثبيت الرقم:</span>
+            <span>سيناريو القصة لتثبيت الرقم:</span>
           </div>
 
           <div class="space-y-2.5 text-xs sm:text-sm text-slate-800 leading-relaxed font-semibold">
@@ -369,7 +371,7 @@
             <span>هل تذكرت الرقم من خلال تسلسل حكاية الجمعية والمشروع؟ اختبر نفسك الآن!</span>
           </div>
           <button onclick="testNumberRecall()" class="px-5 py-2.5 bg-amber-600 hover:bg-amber-700 text-white rounded-xl font-black text-xs shadow-md transition flex items-center gap-2">
-            <span>اختبر تذكرك للرقم 🔢</span>
+            <span>اختبر تذكرك للرقم</span>
           </button>
         </div>
         <div id="number-test-result" class="hidden p-4 rounded-xl bg-emerald-100 border border-emerald-300 text-emerald-900 font-black text-center text-sm"></div>
@@ -383,7 +385,7 @@
         <div class="flex items-center gap-3">
           <span class="w-10 h-10 rounded-2xl bg-emerald-100 text-emerald-800 flex items-center justify-center text-xl font-black">4</span>
           <div>
-            <h3 class="text-xl font-black text-slate-900">تطبيق طريقة القصة في القرآن الكريم: سورة آل عمران 📖✨</h3>
+            <h3 class="text-xl font-black text-slate-900">تطبيق طريقة القصة في القرآن الكريم: سورة آل عمران</h3>
             <p class="text-xs text-slate-500 font-semibold">تحليل التسلسل القصصي المترابط لصفحتي (54 و 55) وكيف ينقلك المعنى من مشهد لمشهد</p>
           </div>
         </div>
@@ -392,7 +394,7 @@
 
       <!-- Introduction to the Pages -->
       <div class="p-5 bg-gradient-to-r from-emerald-50 to-teal-50 rounded-2xl border border-emerald-200 text-slate-800 text-sm leading-relaxed space-y-2">
-        <h4 class="font-black text-emerald-950 text-base">🌿 كيف يخدم البناء القصصي حفظ الآيات في سورة آل عمران؟</h4>
+        <h4 class="font-black text-emerald-950 text-base">كيف يخدم البناء القصصي حفظ الآيات في سورة آل عمران؟</h4>
         <p>
           في صفحتي 54 و 55 نجد نسقاً قصصياً ربانياً متصلاً بإحكام بالغ: نبدأ ببيان أن <strong>الأنبياء أسرة واحدة مصطفاة</strong>، ثم ننتقل إلى قصة <strong>السيدة مريم عليها السلام ونذر أمها</strong>، ثم يتخلل ذلك مشهد معجز عن <strong>أهمية الدعاء وبشارة زكريا بيحيى عليه السلام</strong> حين رأى كرامة مريم، ليعود السياق بعدها مباشرة إلى <strong>بشارة الملائكة لمريم بمولد المسيح عيسى عليه السلام</strong>. 
         </p>
@@ -405,11 +407,11 @@
       <div class="space-y-5 pt-2">
         <div class="flex items-center justify-between flex-wrap gap-2">
           <h4 class="text-lg font-black text-indigo-950 flex items-center gap-2">
-            <span>📗 أولاً: قراءة وتدبر صفحة 54 من سورة آل عمران</span>
+            <span>أولاً: قراءة وتدبر صفحة 54 من سورة آل عمران</span>
             <span class="text-xs px-2.5 py-0.5 rounded-full bg-indigo-100 text-indigo-800 font-bold">الآيات 30 - 37</span>
           </h4>
           <button onclick="openImageModal('54.jpeg')" class="text-xs font-bold text-purple-700 hover:text-purple-900 bg-purple-50 px-3 py-1.5 rounded-xl border border-purple-200 transition flex items-center gap-1">
-            <span>تكبير صفحة 54 🔍</span>
+            <span>تكبير صفحة 54</span>
           </button>
         </div>
 
@@ -419,7 +421,7 @@
             <div class="relative group cursor-pointer inline-block rounded-2xl overflow-hidden shadow-lg border-2 border-emerald-200 hover:shadow-2xl transition-all" onclick="openImageModal('54.jpeg')">
               <img src="54.jpeg" alt="صفحة 54 سورة آل عمران" class="w-full max-w-[320px] mx-auto rounded-2xl group-hover:scale-105 transition-transform duration-300">
               <div class="absolute inset-0 bg-purple-950/20 group-hover:bg-purple-950/0 transition-colors flex items-end justify-center p-3">
-                <span class="bg-white/90 backdrop-blur-sm text-slate-900 text-xs font-black px-3 py-1 rounded-full shadow">اضغط لتكبير صفحة 54 🔎</span>
+                <span class="bg-white/90 backdrop-blur-sm text-slate-900 text-xs font-black px-3 py-1 rounded-full shadow">اضغط لتكبير صفحة 54</span>
               </div>
             </div>
           </div>
@@ -472,11 +474,11 @@
       <div class="space-y-5 pt-6 border-t border-slate-200">
         <div class="flex items-center justify-between flex-wrap gap-2">
           <h4 class="text-lg font-black text-indigo-950 flex items-center gap-2">
-            <span>📘 ثانياً: قراءة وتدبر صفحة 55 من سورة آل عمران</span>
+            <span>ثانياً: قراءة وتدبر صفحة 55 من سورة آل عمران</span>
             <span class="text-xs px-2.5 py-0.5 rounded-full bg-indigo-100 text-indigo-800 font-bold">الآيات 38 - 45</span>
           </h4>
           <button onclick="openImageModal('55.jpeg')" class="text-xs font-bold text-purple-700 hover:text-purple-900 bg-purple-50 px-3 py-1.5 rounded-xl border border-purple-200 transition flex items-center gap-1">
-            <span>تكبير صفحة 55 🔍</span>
+            <span>تكبير صفحة 55</span>
           </button>
         </div>
 
@@ -486,7 +488,7 @@
             <div class="relative group cursor-pointer inline-block rounded-2xl overflow-hidden shadow-lg border-2 border-indigo-200 hover:shadow-2xl transition-all" onclick="openImageModal('55.jpeg')">
               <img src="55.jpeg" alt="صفحة 55 سورة آل عمران" class="w-full max-w-[320px] mx-auto rounded-2xl group-hover:scale-105 transition-transform duration-300">
               <div class="absolute inset-0 bg-purple-950/20 group-hover:bg-purple-950/0 transition-colors flex items-end justify-center p-3">
-                <span class="bg-white/90 backdrop-blur-sm text-slate-900 text-xs font-black px-3 py-1 rounded-full shadow">اضغط لتكبير صفحة 55 🔎</span>
+                <span class="bg-white/90 backdrop-blur-sm text-slate-900 text-xs font-black px-3 py-1 rounded-full shadow">اضغط لتكبير صفحة 55</span>
               </div>
             </div>
           </div>
@@ -556,7 +558,7 @@
         <div class="flex items-center gap-3">
           <span class="w-10 h-10 rounded-2xl bg-purple-600 text-white flex items-center justify-center text-xl font-black">5</span>
           <div>
-            <h3 class="text-xl font-black text-slate-900">اختبار الاستيعاب السريع (5 أسئلة تفاعلية) 🎯🧠</h3>
+            <h3 class="text-xl font-black text-slate-900">اختبار الاستيعاب السريع (5 أسئلة تفاعلية)</h3>
             <p class="text-xs text-slate-500 font-semibold">تحقق فوراً من فهمك لأسرار طريقة القصة وتطبيقاتها العملية</p>
           </div>
         </div>
@@ -568,14 +570,14 @@
         <!-- Question 1 -->
         <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
           <p class="font-bold text-slate-900 text-sm">
-            1️⃣ ما هي العناصر الثلاثة الأساسية التي تتكون منها أي قصة وتجعلها سهلة التذكر في الدماغ؟
+            1 ما هي العناصر الثلاثة الأساسية التي تتكون منها أي قصة وتجعلها سهلة التذكر في الدماغ؟
           </p>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-bold">
             <button onclick="checkQuiz(1, this)" data-correct="false" class="q1-btn p-3 bg-white hover:bg-purple-50 border border-slate-200 rounded-xl text-right transition">
               أ) البداية، المنتصف، والنهاية
             </button>
             <button onclick="checkQuiz(1, this)" data-correct="true" class="q1-btn p-3 bg-white hover:bg-purple-50 border border-slate-200 rounded-xl text-right transition">
-              ب) المشاهد، البطل، والحوار ✨
+              ب) المشاهد، البطل، والحوار
             </button>
             <button onclick="checkQuiz(1, this)" data-correct="false" class="q1-btn p-3 bg-white hover:bg-purple-50 border border-slate-200 rounded-xl text-right transition">
               ج) الزمان، المكان، والتاريخ
@@ -589,11 +591,11 @@
         <!-- Question 2 -->
         <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
           <p class="font-bold text-slate-900 text-sm">
-            2️⃣ عند حفظ قائمة كلمات عشوائية مثل (أسد، سفينة، عدس، شطة...)، ما هو الشرط الذهني لصياغة القصة؟
+            2 عند حفظ قائمة كلمات عشوائية مثل (أسد، سفينة، عدس، شطة...)، ما هو الشرط الذهني لصياغة القصة؟
           </p>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-bold">
             <button onclick="checkQuiz(2, this)" data-correct="true" class="q2-btn p-3 bg-white hover:bg-purple-50 border border-slate-200 rounded-xl text-right transition">
-              أ) ربط كل كلمة بالتي بعدها في جملة قصيرة جداً (3-4 كلمات) دون حشو ✨
+              أ) ربط كل كلمة بالتي بعدها في جملة قصيرة جداً (3-4 كلمات) دون حشو
             </button>
             <button onclick="checkQuiz(2, this)" data-correct="false" class="q2-btn p-3 bg-white hover:bg-purple-50 border border-slate-200 rounded-xl text-right transition">
               ب) تأليف رواية أدبية طويلة مليئة بالتفاصيل المعقدة
@@ -610,14 +612,14 @@
         <!-- Question 3 -->
         <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
           <p class="font-bold text-slate-900 text-sm">
-            3️⃣ كيف نطبق تقنية القصة لحفظ رقم كبير مكون من 12 إلى 14 رقماً؟
+            3 كيف نطبق تقنية القصة لحفظ رقم كبير مكون من 12 إلى 14 رقماً؟
           </p>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-bold">
             <button onclick="checkQuiz(3, this)" data-correct="false" class="q3-btn p-3 bg-white hover:bg-purple-50 border border-slate-200 rounded-xl text-right transition">
               أ) حفظ الأرقام دفعة واحدة دون تقسيم
             </button>
             <button onclick="checkQuiz(3, this)" data-correct="true" class="q3-btn p-3 bg-white hover:bg-purple-50 border border-slate-200 rounded-xl text-right transition">
-              ب) تجزئة الرقم إلى كتل وربطها بسيناريو واقعي (مثل جمعية ومشتريات وبنك) ✨
+              ب) تجزئة الرقم إلى كتل وربطها بسيناريو واقعي (مثل جمعية ومشتريات وبنك)
             </button>
             <button onclick="checkQuiz(3, this)" data-correct="false" class="q3-btn p-3 bg-white hover:bg-purple-50 border border-slate-200 rounded-xl text-right transition">
               ج) جمع الأرقام معاً وتذكر الناتج فقط
@@ -631,11 +633,11 @@
         <!-- Question 4 -->
         <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
           <p class="font-bold text-slate-900 text-sm">
-            4️⃣ ما هو الرابط السردي بين ختام صفحة 54 وبداية صفحة 55 من سورة آل عمران؟
+            4 ما هو الرابط السردي بين ختام صفحة 54 وبداية صفحة 55 من سورة آل عمران؟
           </p>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-bold">
             <button onclick="checkQuiz(4, this)" data-correct="true" class="q4-btn p-3 bg-white hover:bg-purple-50 border border-slate-200 rounded-xl text-right transition">
-              أ) لما رأى زكريا كرامة رزق مريم بالمحراب طمع في فضل ربه فدعا بالذرية (هنالك دعا زكريا ربه) ✨
+              أ) لما رأى زكريا كرامة رزق مريم بالمحراب طمع في فضل ربه فدعا بالذرية (هنالك دعا زكريا ربه)
             </button>
             <button onclick="checkQuiz(4, this)" data-correct="false" class="q4-btn p-3 bg-white hover:bg-purple-50 border border-slate-200 rounded-xl text-right transition">
               ب) تشابه في القافية وحرف الروي فقط
@@ -652,7 +654,7 @@
         <!-- Question 5 -->
         <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
           <p class="font-bold text-slate-900 text-sm">
-            5️⃣ في صفحة 55، كم عدد الآيات المتتالية التي تناولت قصة دعاء زكريا وتبشيره بيحيى عليه السلام؟
+            5 في صفحة 55، كم عدد الآيات المتتالية التي تناولت قصة دعاء زكريا وتبشيره بيحيى عليه السلام؟
           </p>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-bold">
             <button onclick="checkQuiz(5, this)" data-correct="false" class="q5-btn p-3 bg-white hover:bg-purple-50 border border-slate-200 rounded-xl text-right transition">
@@ -662,7 +664,7 @@
               ب) ثلاث آيات
             </button>
             <button onclick="checkQuiz(5, this)" data-correct="true" class="q5-btn p-3 bg-white hover:bg-purple-50 border border-slate-200 rounded-xl text-right transition">
-              ج) 4 آيات (38، 39، 40، 41) ✨
+              ج) 4 آيات (38، 39، 40، 41)
             </button>
             <button onclick="checkQuiz(5, this)" data-correct="false" class="q5-btn p-3 bg-white hover:bg-purple-50 border border-slate-200 rounded-xl text-right transition">
               د) ست آيات كاملة
@@ -674,7 +676,7 @@
 
       <!-- Quiz Congrats Banner -->
       <div id="quiz-congrats" class="hidden p-5 rounded-2xl bg-gradient-to-r from-emerald-500 to-teal-600 text-white text-center space-y-2 shadow-lg animate-bounce">
-        <span class="text-3xl">🎉🏆</span>
+        <span class="text-3xl"><svg aria-hidden="true" class="mm-icon lucide lucide-party-popper" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M10 2.015a3 3 0 0 1 .836 3.216" /><path d="M14.53 8.849c0-.798.37-1.596 1.755-1.596 1.126 0 1.855-.515 1.855-1.684C18.153 2.948 20.6 2 22 2" /><path d="M15 2h.01" /><path d="M21 16h.01" /><path d="M22 11.764a3 3 0 0 0-4.246.247" /><path d="M22 7h.01" /><path d="M3.828 15.828 8.13 20.13" /><path d="m5.46 11.462 7.001 7" /><path d="M6 3h.01" /><path d="M6.591 8.465a1 1 0 0 1 1.585-.249l7.595 7.454a1 1 0 0 1-.341 1.646l-12.134 4.68A1 1 0 0 1 2 20.713L6.54 8.579z" /></svg></span>
         <h4 class="font-black text-lg">أحسنت صنعاً! أتممت التحدي بنجاح 100%</h4>
         <p class="text-xs text-emerald-100 font-semibold">أنت الآن تدرك بعمق قوة تحويل المعلومات إلى سيناريو قصصي متصل في تثبيت الحفظ للأبد!</p>
       </div>
@@ -686,7 +688,7 @@
         <div class="flex items-center gap-3">
           <span class="w-10 h-10 rounded-2xl bg-indigo-700 text-white flex items-center justify-center text-xl font-black">6</span>
           <div>
-            <h3 class="text-xl font-black text-indigo-950">الواجب العملي التراكمي الشامل 📝🔥</h3>
+            <h3 class="text-xl font-black text-indigo-950">الواجب العملي التراكمي الشامل</h3>
             <p class="text-xs text-slate-600 font-semibold">الاستمرار اليومي هو السر الحقيقي لبناء المسارات العصبية الخارقة في دماغك</p>
           </div>
         </div>
@@ -697,27 +699,27 @@
         
         <!-- التمارين الخمسة التراكمية المستمرة -->
         <div class="p-4 bg-white/80 backdrop-blur-sm rounded-2xl border border-purple-200 space-y-3">
-          <span class="text-xs font-black text-purple-900 block">⭐ أولاً: التمارين التراكمية اليومية الخمسة (تنشيط فصّي الدماغ):</span>
+          <span class="text-xs font-black text-purple-900 block">أولاً: التمارين التراكمية اليومية الخمسة (تنشيط فصّي الدماغ):</span>
           
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 text-xs text-slate-700 font-bold">
             <div class="p-3 bg-purple-50 rounded-xl border border-purple-100 flex items-center gap-2">
-              <span>🫁</span>
+              <span><svg aria-hidden="true" class="mm-icon lucide lucide-wind" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M12.8 19.6A2 2 0 1 0 14 16H2" /><path d="M17.5 8a2.5 2.5 0 1 1 2 4H2" /><path d="M9.8 4.4A2 2 0 1 1 11 8H2" /></svg></span>
               <span>1. تمرين التنفس التبادلي (4-4-4) يومياً.</span>
             </div>
             <div class="p-3 bg-purple-50 rounded-xl border border-purple-100 flex items-center gap-2">
-              <span>🎨</span>
+              <span><svg aria-hidden="true" class="mm-icon lucide lucide-palette" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z" /><circle cx="13.5" cy="6.5" r=".5" fill="currentColor" /><circle cx="17.5" cy="10.5" r=".5" fill="currentColor" /><circle cx="6.5" cy="12.5" r=".5" fill="currentColor" /><circle cx="8.5" cy="7.5" r=".5" fill="currentColor" /></svg></span>
               <span>2. الرسم والتلوين باليدين معاً في آن واحد.</span>
             </div>
             <div class="p-3 bg-purple-50 rounded-xl border border-purple-100 flex items-center gap-2">
-              <span>✍️</span>
+              <span><svg aria-hidden="true" class="mm-icon lucide lucide-pen-line" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M13 21h8" /><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" /></svg></span>
               <span>3. الكتابة باليدين معاً (نفس الكلمة أو كلمتين).</span>
             </div>
             <div class="p-3 bg-purple-50 rounded-xl border border-purple-100 flex items-center gap-2">
-              <span>🔄</span>
+              <span><svg aria-hidden="true" class="mm-icon lucide lucide-refresh-cw" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" /><path d="M21 3v5h-5" /><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" /><path d="M8 16H3v5" /></svg></span>
               <span>4. القراءة المعكوسة وعد الكلمات سطراً بسطر.</span>
             </div>
             <div class="p-3 bg-purple-50 rounded-xl border border-purple-100 flex items-center gap-2 sm:col-span-2 lg:col-span-2">
-              <span>🖐️</span>
+              <span><svg aria-hidden="true" class="mm-icon lucide lucide-hand" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M18 11V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2" /><path d="M14 10V4a2 2 0 0 0-2-2 2 2 0 0 0-2 2v2" /><path d="M10 10.5V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2v8" /><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15" /></svg></span>
               <span>5. تمارين الأصابع واليد الخمسة (التدليك، الإبهام والسبابة، الضغط المتبادل).</span>
             </div>
           </div>
@@ -725,7 +727,7 @@
 
         <!-- تكليف المحاضرة السابعة -->
         <div class="p-4 bg-white/80 backdrop-blur-sm rounded-2xl border border-indigo-200 space-y-3">
-          <span class="text-xs font-black text-indigo-900 block">⭐ ثانياً: تكليف المحاضرة السابعة (الحفظ بطريقة القصة وتسجيل الزمن):</span>
+          <span class="text-xs font-black text-indigo-900 block">ثانياً: تكليف المحاضرة السابعة (الحفظ بطريقة القصة وتسجيل الزمن):</span>
 
           <div class="space-y-3 text-xs text-slate-700 leading-relaxed font-semibold">
             <div class="p-3 bg-white rounded-xl border border-indigo-200 space-y-1">
@@ -734,7 +736,7 @@
             </div>
 
             <div class="p-3 bg-emerald-50 rounded-xl border border-emerald-300 space-y-1 text-emerald-950 font-bold">
-              <strong class="block">⏱️ 2. تسجيل زمن الحفظ بالدقيقة والثانية:</strong>
+              <strong class="block">2. تسجيل زمن الحفظ بالدقيقة والثانية:</strong>
               <p>شغّل المؤقت من لحظة بدء الحفظ البصري وسجّل بدقة الزمن المستغرق حتى اكتمال التسميع التام بدون أخطاء، ولاحظ كيف اختصرت القصة زمن الحفظ بنسبة مذهلة!</p>
             </div>
 
@@ -749,7 +751,7 @@
 
       <!-- بطاقة تشجيعية ختامية -->
       <div class="p-5 rounded-2xl bg-gradient-to-r from-purple-700 via-indigo-700 to-blue-800 text-white text-center space-y-2 shadow-md">
-        <span class="text-2xl">🌟🎬</span>
+        <span class="text-2xl"><svg aria-hidden="true" class="mm-icon lucide lucide-star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg></span>
         <h4 class="font-black text-base">أنت الآن تملك مفتاح الخيال السردي لحفظ لا يُمحى أبداً!</h4>
         <p class="text-xs text-purple-100 font-medium">القصة هي لغة الدماغ الفطرية، وحين توظفها في كلام الله تصبح الآيات حية في وجدانك وعقلك.</p>
       </div>
@@ -763,7 +765,7 @@
       </a>
 
       <a href="index.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-purple-50 text-purple-700 font-black hover:bg-purple-100 transition">
-        <span>فهرس الكورس الرئيسي 📚</span>
+        <span>فهرس الكورس الرئيسي</span>
       </a>
 
       <a href="lecture8.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-purple-600 to-indigo-600 text-white font-black hover:from-purple-700 hover:to-indigo-700 transition shadow-md shadow-purple-500/20">
@@ -813,12 +815,12 @@
         displayBox.classList.add('hidden');
         storyBox.classList.add('hidden');
         challengeArea.classList.remove('hidden');
-        btn.textContent = 'إظهار الكلمات والقصة مجدداً 👁️';
+        btn.textContent = 'إظهار الكلمات والقصة مجدداً ';
       } else {
         displayBox.classList.remove('hidden');
         storyBox.classList.remove('hidden');
         challengeArea.classList.add('hidden');
-        btn.textContent = 'إخفاء الكلمات والقصة وبدء الاختبار 🙈';
+        btn.textContent = 'إخفاء الكلمات والقصة وبدء الاختبار ';
       }
     }
 
@@ -840,7 +842,7 @@
       resultDiv.classList.remove('hidden');
       if (cleanInput === target) {
         resultDiv.className = "p-4 rounded-xl bg-emerald-100 border border-emerald-300 text-emerald-900 font-black text-center text-sm";
-        resultDiv.innerHTML = "🎉 رائع ومبهر! لقد استدعيت الرقم بالكامل بدقة 100%: (954217835012) بفضل طريقة القصة!";
+        resultDiv.innerHTML = " رائع ومبهر! لقد استدعيت الرقم بالكامل بدقة 100%: (954217835012) بفضل طريقة القصة!";
         if (typeof confetti === 'function') {
           confetti({ particleCount: 80, spread: 60, origin: { y: 0.6 } });
         }

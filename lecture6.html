@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>المحاضرة السادسة: مراجعة على أساسيات الحفظ والرابط اللفظي</title>
   
-  <!-- Google Fonts: Alexandria & Playpen Sans Arabic -->
+  <!-- Google Fonts: Alexandria (headings) & IBM Plex Sans Arabic (body) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700;800;900&family=Playpen+Sans+Arabic:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
   
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -19,9 +19,9 @@
         extend: {
           fontFamily: {
             alexandria: ['Alexandria', 'sans-serif'],
-            playpen: ['Playpen Sans Arabic', 'cursive', 'sans-serif'],
-            cairo: ['Alexandria', 'sans-serif'],
-            amiri: ['Playpen Sans Arabic', 'cursive', 'sans-serif'],
+            playpen: ['Alexandria', 'sans-serif'],
+            cairo: ['IBM Plex Sans Arabic', 'Alexandria', 'sans-serif'],
+            amiri: ['Alexandria', 'sans-serif'],
           },
           colors: {
             brand: {
@@ -44,6 +44,8 @@
   <!-- Canvas Confetti -->
   <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
   <link rel="stylesheet" href="style.css">
+  <script src="theme.js"></script>
+  <script src="auth.js"></script>
 </head>
 <body class="bg-[#F8FAFC] text-slate-800 font-cairo antialiased selection:bg-purple-200 selection:text-purple-900 pb-24">
 
@@ -67,7 +69,7 @@
       <!-- Quick Actions -->
       <div class="flex items-center gap-2 sm:gap-3">
         <a href="#quiz-section" class="px-3.5 py-2 rounded-xl bg-purple-50 text-purple-700 hover:bg-purple-100 text-xs font-black transition flex items-center gap-1.5">
-          <span>🎯 التحدي النهائي</span>
+          <span>التحدي النهائي</span>
         </a>
         <a href="lecture5.html" class="p-2.5 rounded-xl bg-slate-100 text-slate-600 hover:bg-slate-200 transition text-xs font-bold" title="المحاضرة السابقة">
           <span>← المحاضرة 5</span>
@@ -86,7 +88,7 @@
       
       <div class="relative z-10 space-y-4 max-w-3xl">
         <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/20 backdrop-blur-md text-xs font-black">
-          <span>🌟 المحاضرة السادسة</span>
+          <span>المحاضرة السادسة</span>
           <span>•</span>
           <span>المحاور الأساسية للمحاضرة</span>
         </div>
@@ -100,14 +102,14 @@
         <!-- 2 Main Pillars Pills -->
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 text-xs font-bold">
           <div class="bg-white/15 backdrop-blur-sm p-3.5 rounded-2xl border border-white/20 flex items-center gap-2.5">
-            <span class="text-xl">🔄</span>
+            <span class="text-xl"><svg aria-hidden="true" class="mm-icon lucide lucide-refresh-cw" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" /><path d="M21 3v5h-5" /><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" /><path d="M8 16H3v5" /></svg></span>
             <div>
               <span class="block text-white font-black text-sm">المحور الأول:</span>
               <span class="text-teal-100">مراجعة التليين وأساسيات الحفظ (قبل وأثناء وبعد)</span>
             </div>
           </div>
           <div class="bg-white/15 backdrop-blur-sm p-3.5 rounded-2xl border border-white/20 flex items-center gap-2.5">
-            <span class="text-xl">🔗</span>
+            <span class="text-xl"><svg aria-hidden="true" class="mm-icon lucide lucide-link" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" /><path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" /><path d="m9 15 6-6" /></svg></span>
             <div>
               <span class="block text-white font-black text-sm">المحور الثاني:</span>
               <span class="text-teal-100">دمج الرابط اللفظي والموضوعي معاً (سورة الزمر صفحة 460)</span>
@@ -117,13 +119,13 @@
       </div>
     </div>
 
-    <!-- 1️⃣ المحور الأول: مراجعة التليين وأساسيات الحفظ (قبل وأثناء وبعد) -->
+    <!-- 1 المحور الأول: مراجعة التليين وأساسيات الحفظ (قبل وأثناء وبعد) -->
     <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-8">
       
       <div class="flex items-center gap-3 border-b border-slate-100 pb-4">
         <span class="w-10 h-10 rounded-2xl bg-indigo-600 text-white flex items-center justify-center font-black text-lg shadow-md shadow-indigo-500/20">1</span>
         <div>
-          <h3 class="text-2xl font-black text-slate-900">مراجعة شاملة: التليين وأساسيات الحفظ الثلاثة 🔄🧠</h3>
+          <h3 class="text-2xl font-black text-slate-900">مراجعة شاملة: التليين وأساسيات الحفظ الثلاثة</h3>
           <p class="text-xs text-slate-500 font-semibold">ترسيخ المنظومة الذهنية المتكاملة التي درسناها في المحاضرتين الرابعة والخامسة</p>
         </div>
       </div>
@@ -140,23 +142,23 @@
 
           <ul class="space-y-2 text-xs text-slate-700 font-semibold">
             <li class="flex items-start gap-2">
-              <span class="text-indigo-600 font-bold">✔</span>
+              <span class="text-indigo-600 font-bold">✓</span>
               <span><strong>المكان المجهز:</strong> إضاءة مريحة، هدوء تام، جلسة صحيحة بظهر مستقيم، وعزل المشتتات تماماً.</span>
             </li>
             <li class="flex items-start gap-2">
-              <span class="text-indigo-600 font-bold">✔</span>
+              <span class="text-indigo-600 font-bold">✓</span>
               <span><strong>طلب العون واستحضار النية:</strong> تنشيط <strong>36 رابطاً عصبياً</strong> وجدانياً يثبت الحفظ.</span>
             </li>
             <li class="flex items-start gap-2">
-              <span class="text-indigo-600 font-bold">✔</span>
+              <span class="text-indigo-600 font-bold">✓</span>
               <span><strong>التوجيه الإيجابي الصريح:</strong> برمجة العقل الباطن: "سأحفظ بتركيز وسرعة وعقلي قادر على التثبيت".</span>
             </li>
             <li class="flex items-start gap-2">
-              <span class="text-indigo-600 font-bold">✔</span>
+              <span class="text-indigo-600 font-bold">✓</span>
               <span><strong>اليقين الحسابي:</strong> صفحة المصحف 15 سطراً، وكل سطر يُحفظ في دقيقة = 15 دقيقة للصفحة!</span>
             </li>
             <li class="flex items-start gap-2">
-              <span class="text-indigo-600 font-bold">✔</span>
+              <span class="text-indigo-600 font-bold">✓</span>
               <span><strong>خطوة التليين:</strong> تهيئة النص للدماغ كالإحماء قبل الرياضة.</span>
             </li>
           </ul>
@@ -245,13 +247,13 @@
 
     </section>
 
-    <!-- 2️⃣ المحور الثاني: الرابط اللفظي والموضوعي معاً (سورة الزمر صفحة 460) -->
+    <!-- 2 المحور الثاني: الرابط اللفظي والموضوعي معاً (سورة الزمر صفحة 460) -->
     <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-8">
       
       <div class="flex items-center gap-3 border-b border-slate-100 pb-4">
         <span class="w-10 h-10 rounded-2xl bg-teal-600 text-white flex items-center justify-center font-black text-lg shadow-md shadow-teal-500/20">2</span>
         <div>
-          <h3 class="text-2xl font-black text-slate-900">دمج الرابط اللفظي والموضوعي معاً (سورة الزمر صفحة 460) 📖🔗🎨</h3>
+          <h3 class="text-2xl font-black text-slate-900">دمج الرابط اللفظي والموضوعي معاً (سورة الزمر صفحة 460)</h3>
           <p class="text-xs text-slate-500 font-semibold">كيف نجمع بين الموضوعية واللفظية لحفظ الصفحات المتشابكة وإتقان استرجاعها</p>
         </div>
       </div>
@@ -259,7 +261,7 @@
       <!-- فلسفة دمج الرابطين -->
       <div class="p-5 rounded-2xl bg-gradient-to-br from-teal-50 to-emerald-50 border border-teal-200 space-y-2 text-xs sm:text-sm text-slate-700 leading-relaxed">
         <h4 class="font-black text-teal-900 text-base flex items-center gap-2">
-          <span>💡</span>
+          <span><svg aria-hidden="true" class="mm-icon lucide lucide-lightbulb" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" /><path d="M9 18h6" /><path d="M10 22h4" /></svg></span>
           <span>لماذا ومتى ندمج الرابط اللفظي والموضوعي معاً؟</span>
         </h4>
         <p>
@@ -268,7 +270,7 @@
           <br>• <strong>الرابط اللفظي المباشر:</strong> عندما نجد نمطاً لفظياً متكرراً عبر الصفحة بأكملها (مثل صفحة 8 من سورة البقرة).
         </p>
         <p class="font-bold text-teal-950 pt-1">
-          👈 <strong>لكن في صفحات كثيرة:</strong> قد لا تجد رابطاً لفظياً مباشراً يغطي كل شيء بمفرده، ولا رابطاً موضوعياً بحتاً يمكن فصله؛ بل نجد <strong>الرابطين معاً يتكاملان</strong>: رابط موضوعي يجمع كتلة الآيات، وداخل هذه الكتلة روابط لفظية دقيقة تثبت الترتيب!
+          <svg aria-hidden="true" class="mm-icon lucide lucide-pointer" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M22 14a8 8 0 0 1-8 8" /><path d="M18 11v-1a2 2 0 0 0-2-2 2 2 0 0 0-2 2" /><path d="M14 10V9a2 2 0 0 0-2-2 2 2 0 0 0-2 2v1" /><path d="M10 9.5V4a2 2 0 0 0-2-2 2 2 0 0 0-2 2v10" /><path d="M18 11a2 2 0 1 1 4 0v3a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15" /></svg> <strong>لكن في صفحات كثيرة:</strong> قد لا تجد رابطاً لفظياً مباشراً يغطي كل شيء بمفرده، ولا رابطاً موضوعياً بحتاً يمكن فصله؛ بل نجد <strong>الرابطين معاً يتكاملان</strong>: رابط موضوعي يجمع كتلة الآيات، وداخل هذه الكتلة روابط لفظية دقيقة تثبت الترتيب!
         </p>
       </div>
 
@@ -276,7 +278,7 @@
       <div class="rounded-3xl border-2 border-teal-300 bg-white p-4 sm:p-6 shadow-md flex flex-col items-center justify-center text-center space-y-3">
         <div class="flex items-center justify-between w-full border-b border-slate-100 pb-3">
           <span class="text-xs font-black text-teal-900 flex items-center gap-2">
-            <span>📖</span>
+            <span><svg aria-hidden="true" class="mm-icon lucide lucide-book-open" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 5v16" /><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" /></svg></span>
             <span>صورة صفحة 460 من المصحف الشريف (سورة الزمر - 11 آية من 11 إلى 21)</span>
           </span>
           <span class="text-[11px] font-bold text-slate-400">تطبيق عملي: 11 آية بالرابطين معاً</span>
@@ -316,11 +318,11 @@
 
             <div class="space-y-2">
               <div class="p-2.5 bg-blue-100/70 text-blue-950 rounded-xl text-xs font-black">
-                🎨 الرابط الموضوعي: كلام وأمر وتوجيه النبي ﷺ في إخلاص التوحيد.
+الرابط الموضوعي: كلام وأمر وتوجيه النبي ﷺ في إخلاص التوحيد.
               </div>
 
               <div class="p-2.5 bg-white rounded-xl border border-blue-200 text-xs space-y-1.5">
-                <span class="font-black text-indigo-700 block">🔗 الروابط اللفظية الذكية داخل الكتلة:</span>
+                <span class="font-black text-indigo-700 block">الروابط اللفظية الذكية داخل الكتلة:</span>
                 <p class="text-slate-700 leading-relaxed">
                   1. <strong>تكرار كلمة "قُلْ":</strong> موجودة في الآيات 1 و 3 و 4 في الصفحة (11، 13، 14):<br>
                   • الآية 11: ﴿<strong>قُلْ</strong> إِنِّي أُمِرْتُ أَنْ أَعْبُدَ اللَّهَ مُخْلِصًا لَّهُ الدِّينَ﴾<br>
@@ -344,7 +346,7 @@
 
             <div class="space-y-2">
               <div class="p-2.5 bg-rose-100/70 text-rose-950 rounded-xl text-xs font-black">
-                🎨 الرابط الموضوعي: مصير وعذاب الخاسرين.
+الرابط الموضوعي: مصير وعذاب الخاسرين.
               </div>
 
               <div class="p-3 bg-white rounded-xl border border-rose-200 text-xs space-y-2 text-slate-700 leading-relaxed">
@@ -367,7 +369,7 @@
 
             <div class="space-y-2">
               <div class="p-2.5 bg-emerald-100/70 text-emerald-950 rounded-xl text-xs font-black">
-                🎨 الرابط الموضوعي: بشرى المؤمنين وصفات أولي الألباب.
+الرابط الموضوعي: بشرى المؤمنين وصفات أولي الألباب.
               </div>
 
               <div class="p-3 bg-white rounded-xl border border-emerald-200 text-xs space-y-2 text-slate-700 leading-relaxed">
@@ -390,7 +392,7 @@
 
             <div class="space-y-2">
               <div class="p-2.5 bg-purple-100/70 text-purple-950 rounded-xl text-xs font-black">
-                ⚖️ الرابط البلاغي: التقابل البديع (الخاسرون أولاً ثم المؤمنون) ثم الخاتمة الكونية.
+الرابط البلاغي: التقابل البديع (الخاسرون أولاً ثم المؤمنون) ثم الخاتمة الكونية.
               </div>
 
               <div class="p-3 bg-white rounded-xl border border-purple-200 text-xs space-y-2 text-slate-700 leading-relaxed">
@@ -414,10 +416,10 @@
       <!-- تقنية جديدة حاسمة: الرابط الإجرائي / الحركي -->
       <div class="p-6 rounded-3xl bg-gradient-to-br from-amber-50 via-orange-50 to-white border-2 border-amber-300 space-y-4 shadow-sm">
         <div class="flex items-center gap-3">
-          <span class="w-10 h-10 rounded-2xl bg-amber-500 text-slate-950 flex items-center justify-center font-black text-lg shadow-sm">✋</span>
+          <span class="w-10 h-10 rounded-2xl bg-amber-500 text-slate-950 flex items-center justify-center font-black text-lg shadow-sm"><svg aria-hidden="true" class="mm-icon lucide lucide-hand" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M18 11V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2" /><path d="M14 10V4a2 2 0 0 0-2-2 2 2 0 0 0-2 2v2" /><path d="M10 10.5V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2v8" /><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15" /></svg></span>
           <div>
             <span class="text-xs font-black text-amber-800 uppercase tracking-wide">تقنية ذهنية جديدة وحصرية</span>
-            <h4 class="text-lg font-black text-slate-900">الرابط الإجرائي / الحركي (Procedural Memory Link) 🤲✨</h4>
+            <h4 class="text-lg font-black text-slate-900">الرابط الإجرائي / الحركي (Procedural Memory Link)</h4>
           </div>
         </div>
 
@@ -429,7 +431,7 @@
           
           <div class="p-4 bg-white rounded-2xl border border-amber-200 space-y-2 shadow-xs">
             <span class="text-xs font-black text-amber-900 flex items-center gap-1.5">
-              <span>☁️✋</span>
+              <span><svg aria-hidden="true" class="mm-icon lucide lucide-cloud" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9" /></svg></span>
               <span>مثال 1: ﴿لَهُم مِّن فَوْقِهِمْ ظُلَلٌ مِّنَ النَّارِ﴾</span>
             </span>
             <p class="text-xs text-slate-600 leading-relaxed">
@@ -439,7 +441,7 @@
 
           <div class="p-4 bg-white rounded-2xl border border-amber-200 space-y-2 shadow-xs">
             <span class="text-xs font-black text-amber-900 flex items-center gap-1.5">
-              <span>🌧️👇</span>
+              <span><svg aria-hidden="true" class="mm-icon lucide lucide-cloud-rain" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242" /><path d="M16 14v6" /><path d="M8 14v6" /><path d="M12 16v6" /></svg></span>
               <span>مثال 2: ﴿أَلَمْ تَرَ أَنَّ اللَّهَ أَنزَلَ مِنَ السَّمَاءِ مَاءً﴾</span>
             </span>
             <p class="text-xs text-slate-600 leading-relaxed">
@@ -455,13 +457,13 @@
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
           <div>
             <h5 class="text-base font-black text-slate-900 flex items-center gap-2">
-              <span>🧪</span>
+              <span><svg aria-hidden="true" class="mm-icon lucide lucide-flask-conical" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2" /><path d="M6.453 15h11.094" /><path d="M8.5 2h7" /></svg></span>
               <span>تمرين تفاعلي: تدرب على استحضار رؤوس الآيات الـ 11 بالرابطين اللفظي والموضوعي</span>
             </h5>
             <p class="text-xs text-slate-500">اخفِ الرؤوس واختبر تسلسل الأفكار والمفاتيح اللفظية غيباً</p>
           </div>
           <button onclick="toggleHeadsP460()" id="heads-460-btn" class="px-4 py-2 bg-teal-600 hover:bg-teal-700 text-white text-xs font-black rounded-xl shadow-sm transition">
-            إخفاء الرؤوس للاختبار 👁️
+            إخفاء الرؤوس للاختبار
           </button>
         </div>
 
@@ -482,14 +484,14 @@
 
     </section>
 
-    <!-- 3️⃣ المحور الثالث: اختبار استيعاب المحاضرة السادسة (5 أسئلة تفاعلية) -->
+    <!-- 3 المحور الثالث: اختبار استيعاب المحاضرة السادسة (5 أسئلة تفاعلية) -->
     <section id="quiz-section" class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
       
       <div class="flex items-center justify-between border-b border-slate-100 pb-4">
         <div class="flex items-center gap-3">
           <span class="w-10 h-10 rounded-2xl bg-purple-600 text-white flex items-center justify-center font-black text-lg shadow-md shadow-purple-500/20">3</span>
           <div>
-            <h3 class="text-2xl font-black text-slate-900">اختبار استيعاب المحاضرة السادسة 🎯</h3>
+            <h3 class="text-2xl font-black text-slate-900">اختبار استيعاب المحاضرة السادسة</h3>
             <p class="text-xs text-slate-500 font-semibold">5 أسئلة ذكية لقياس فهمك لمراجعة الحفظ والتليين ودمج الرابطين والرابط الإجرائي</p>
           </div>
         </div>
@@ -505,7 +507,7 @@
           </h4>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-bold">
             <button onclick="checkQuiz(1, 1, this)" data-correct="true" class="q1-btn p-3 rounded-xl border border-slate-200 text-right hover:bg-purple-50 transition bg-white">
-              أ) عندما لا نجد رابطاً لفظياً مباشراً يغطي كل شيء بمفرده ولا موضوعياً بمفرده، فتتكامل الموضوعية مع المفاتيح اللفظية ✅
+              أ) عندما لا نجد رابطاً لفظياً مباشراً يغطي كل شيء بمفرده ولا موضوعياً بمفرده، فتتكامل الموضوعية مع المفاتيح اللفظية
             </button>
             <button onclick="checkQuiz(1, 2, this)" data-correct="false" class="q1-btn p-3 rounded-xl border border-slate-200 text-right hover:bg-purple-50 transition bg-white">
               ب) فقط عندما تكون الصفحة تحتوي على أقل من 3 آيات
@@ -529,7 +531,7 @@
               أ) قصة خلق السماوات والأرض
             </button>
             <button onclick="checkQuiz(2, 2, this)" data-correct="true" class="q2-btn p-3 rounded-xl border border-slate-200 text-right hover:bg-purple-50 transition bg-white">
-              ب) كلام وأمر النبي ﷺ في إخلاص العبادة والخوف من العذاب وعبادة الله وحده ✅
+              ب) كلام وأمر النبي ﷺ في إخلاص العبادة والخوف من العذاب وعبادة الله وحده
             </button>
             <button onclick="checkQuiz(2, 3, this)" data-correct="false" class="q2-btn p-3 rounded-xl border border-slate-200 text-right hover:bg-purple-50 transition bg-white">
               ج) أحكام المواريث والوصية
@@ -553,7 +555,7 @@
               ب) انتهاء كل الآيات بكلمة "الظالمين"
             </button>
             <button onclick="checkQuiz(3, 3, this)" data-correct="true" class="q3-btn p-3 rounded-xl border border-slate-200 text-right hover:bg-purple-50 transition bg-white">
-              ج) تكرار كلمة "قُلْ" في 3 آيات (11، 13، 14) ورابط كلمة "أُمِرْتُ" بين الآيتين 11 و 12 ✅
+              ج) تكرار كلمة "قُلْ" في 3 آيات (11، 13، 14) ورابط كلمة "أُمِرْتُ" بين الآيتين 11 و 12
             </button>
             <button onclick="checkQuiz(3, 4, this)" data-correct="false" class="q3-btn p-3 rounded-xl border border-slate-200 text-right hover:bg-purple-50 transition bg-white">
               د) تكرار كلمة "ثم" مرتين متتاليتين
@@ -571,7 +573,7 @@
               أ) بدأت بالمؤمنين عشوائياً
             </button>
             <button onclick="checkQuiz(4, 2, this)" data-correct="true" class="q4-btn p-3 rounded-xl border border-slate-200 text-right hover:bg-purple-50 transition bg-white">
-              ب) بدأت بالخاسرين ﴿أَفَمَنْ حَقَّ عَلَيْهِ كَلِمَةُ الْعَذَابِ﴾ لأن سياق الصفحة بدأ بالخاسرين سابقاً ✅
+              ب) بدأت بالخاسرين ﴿أَفَمَنْ حَقَّ عَلَيْهِ كَلِمَةُ الْعَذَابِ﴾ لأن سياق الصفحة بدأ بالخاسرين سابقاً
             </button>
             <button onclick="checkQuiz(4, 3, this)" data-correct="false" class="q4-btn p-3 rounded-xl border border-slate-200 text-right hover:bg-purple-50 transition bg-white">
               ج) بدأت بالحديث عن الأمم السابقة
@@ -595,7 +597,7 @@
               ب) هو كتابة الآية 100 مرة باليد اليسرى
             </button>
             <button onclick="checkQuiz(5, 3, this)" data-correct="true" class="q5-btn p-3 rounded-xl border border-slate-200 text-right hover:bg-purple-50 transition bg-white">
-              ج) ربط معنى الآية أو الكلمة بإشارة أو حركة باليدين (كالإنزال أو التظليل) لدمج الذاكرة الحركية مع الذهنية ✅
+              ج) ربط معنى الآية أو الكلمة بإشارة أو حركة باليدين (كالإنزال أو التظليل) لدمج الذاكرة الحركية مع الذهنية
             </button>
             <button onclick="checkQuiz(5, 4, this)" data-correct="false" class="q5-btn p-3 rounded-xl border border-slate-200 text-right hover:bg-purple-50 transition bg-white">
               د) هو الصمت التام دون أي حركة
@@ -607,20 +609,20 @@
 
       <!-- تهنئة اكتمال الكويز -->
       <div id="quiz-congrats" class="hidden p-6 rounded-2xl bg-gradient-to-r from-teal-600 to-emerald-600 text-white text-center space-y-2 shadow-lg animate-bounce-slow">
-        <span class="text-3xl">🏆🎉</span>
+        <span class="text-3xl"><svg aria-hidden="true" class="mm-icon lucide lucide-trophy" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2" /><path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2" /><path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3" /><path d="M4 22h16" /><path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z" /><path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3" /></svg></span>
         <h4 class="text-lg font-black">رائع جداً! استيعاب كامل وتفوق بنسبة 100% في المحاضرة السادسة!</h4>
         <p class="text-xs text-teal-100 font-semibold">أصبحت الآن متقناً لدمج الرابط اللفظي والموضوعي وتوظيف الرابط الإجرائي الحركي ببراعة.</p>
       </div>
 
     </section>
 
-    <!-- 4️⃣ المحور الرابع: الواجب العملي التراكمي للمحاضرة السادسة -->
+    <!-- 4 المحور الرابع: الواجب العملي التراكمي للمحاضرة السادسة -->
     <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
       
       <div class="flex items-center gap-3 border-b border-slate-100 pb-4">
         <span class="w-10 h-10 rounded-2xl bg-pink-600 text-white flex items-center justify-center font-black text-lg shadow-md shadow-pink-500/20">4</span>
         <div>
-          <h3 class="text-2xl font-black text-slate-900">الواجب العملي التراكمي (المحاضرة 06) 📝🏆</h3>
+          <h3 class="text-2xl font-black text-slate-900">الواجب العملي التراكمي (المحاضرة 06)</h3>
           <p class="text-xs text-slate-500 font-semibold">استمرار التمارين التراكمية اليومية مع تكليف حفظ صفحة جديدة وتسجيل زمن الحفظ</p>
         </div>
       </div>
@@ -629,7 +631,7 @@
         
         <!-- التمارين التراكمية المستمرة -->
         <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
-          <span class="text-xs font-black text-indigo-700 block">🔄 أولاً: التمارين التراكمية المستمرة (يومياً):</span>
+          <span class="text-xs font-black text-indigo-700 block">أولاً: التمارين التراكمية المستمرة (يومياً):</span>
           
           <ul class="space-y-2 text-xs text-slate-700 font-semibold">
             <li class="flex items-start gap-2">
@@ -657,7 +659,7 @@
 
         <!-- التكليف العملي الخاص بالمحاضرة السادسة -->
         <div class="p-5 rounded-2xl bg-gradient-to-br from-teal-50 to-white border-2 border-teal-200 space-y-3">
-          <span class="text-xs font-black text-teal-900 block">⭐ ثانياً: تكليف المحاضرة السادسة (الحفظ وتسجيل الزمن):</span>
+          <span class="text-xs font-black text-teal-900 block">ثانياً: تكليف المحاضرة السادسة (الحفظ وتسجيل الزمن):</span>
 
           <div class="space-y-3 text-xs text-slate-700 leading-relaxed font-semibold">
             <div class="p-3 bg-white rounded-xl border border-teal-200 space-y-1">
@@ -666,7 +668,7 @@
             </div>
 
             <div class="p-3 bg-emerald-50 rounded-xl border border-emerald-300 space-y-1 text-emerald-950 font-bold">
-              <strong class="block">⏱️ 2. تسجيل زمن الحفظ بالدقيقة والثانية:</strong>
+              <strong class="block">2. تسجيل زمن الحفظ بالدقيقة والثانية:</strong>
               <p>شغّل المؤقت من لحظة بدء الحفظ البصري بالعينين وسجّل بدقة الزمن المستغرق حتى اكتمال التسميع، وقارن تطور سرعتك بالمعادلة الذهبية (15 دقيقة).</p>
             </div>
 
@@ -681,7 +683,7 @@
 
       <!-- بطاقة تشجيعية ختامية -->
       <div class="p-5 rounded-2xl bg-gradient-to-r from-teal-600 via-indigo-700 to-purple-800 text-white text-center space-y-2 shadow-md">
-        <span class="text-2xl">🌟🚀</span>
+        <span class="text-2xl"><svg aria-hidden="true" class="mm-icon lucide lucide-star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg></span>
         <h4 class="font-black text-base">أنت الآن على أعتاب امتلاك منهجية الحفظ الأسرع والأمتن عالمياً!</h4>
         <p class="text-xs text-teal-100 font-medium">الاستمرار اليومي وتطبيق القواعد يحول حفظ صفحة القرآن من تحدٍ شاق إلى متعة ذهنية وسرعة فائقة.</p>
       </div>
@@ -695,7 +697,7 @@
       </a>
 
       <a href="index.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-purple-50 text-purple-700 font-black hover:bg-purple-100 transition">
-        <span>فهرس الكورس الرئيسي 📚</span>
+        <span>فهرس الكورس الرئيسي</span>
       </a>
 
       <a href="lecture7.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-purple-600 to-indigo-600 text-white font-black hover:from-purple-700 hover:to-indigo-700 transition shadow-md shadow-purple-500/20">
@@ -716,10 +718,10 @@
 
       if (heads460Visible) {
         container.classList.remove('invisible', 'opacity-0');
-        btn.textContent = 'إخفاء الرؤوس للاختبار 👁️';
+        btn.textContent = 'إخفاء الرؤوس للاختبار ';
       } else {
         container.classList.add('invisible', 'opacity-0');
-        btn.textContent = 'إظهار رؤوس الآيات للتحقق 👁️';
+        btn.textContent = 'إظهار رؤوس الآيات للتحقق ';
       }
     }
 

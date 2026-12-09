@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>المحاضرة العاشرة: مراجعة على القصة والترميز</title>
   
-  <!-- Google Fonts: Alexandria & Playpen Sans Arabic -->
+  <!-- Google Fonts: Alexandria (headings) & IBM Plex Sans Arabic (body) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700;800;900&family=Playpen+Sans+Arabic:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
   
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -19,9 +19,9 @@
         extend: {
           fontFamily: {
             alexandria: ['Alexandria', 'sans-serif'],
-            playpen: ['Playpen Sans Arabic', 'cursive', 'sans-serif'],
-            cairo: ['Alexandria', 'sans-serif'],
-            amiri: ['Playpen Sans Arabic', 'cursive', 'sans-serif'],
+            playpen: ['Alexandria', 'sans-serif'],
+            cairo: ['IBM Plex Sans Arabic', 'Alexandria', 'sans-serif'],
+            amiri: ['Alexandria', 'sans-serif'],
           },
           colors: {
             brand: {
@@ -44,6 +44,8 @@
   <!-- Canvas Confetti -->
   <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
   <link rel="stylesheet" href="style.css">
+  <script src="theme.js"></script>
+  <script src="auth.js"></script>
 </head>
 <body class="bg-[#F8FAFC] text-slate-800 font-cairo antialiased selection:bg-purple-200 selection:text-purple-900 pb-24">
 
@@ -67,7 +69,7 @@
       <!-- Quick Actions -->
       <div class="flex items-center gap-2 sm:gap-3">
         <a href="#quiz-section" class="px-3.5 py-2 rounded-xl bg-purple-50 text-purple-700 hover:bg-purple-100 text-xs font-black transition flex items-center gap-1.5">
-          <span>🎯 التحدي النهائي</span>
+          <span>التحدي النهائي</span>
         </a>
         <a href="lecture9.html" class="p-2.5 rounded-xl bg-slate-100 text-slate-600 hover:bg-slate-200 transition text-xs font-bold" title="المحاضرة السابقة">
           <span>← المحاضرة 9</span>
@@ -89,7 +91,7 @@
       
       <div class="relative z-10 space-y-4 max-w-3xl">
         <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/20 backdrop-blur-md text-xs font-black">
-          <span>🌟 المحاضرة العاشرة</span>
+          <span>المحاضرة العاشرة</span>
           <span>•</span>
           <span>المحاور الأساسية للمحاضرة</span>
         </div>
@@ -103,13 +105,13 @@
         <!-- Main Pillars Pills -->
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 pt-2">
           <div class="bg-white/15 backdrop-blur-md p-2.5 rounded-2xl border border-white/20 text-center text-xs font-black">
-            <span>🧠 1. مراجعة أساسيات الحفظ الثلاثة</span>
+            <span>1. مراجعة أساسيات الحفظ الثلاثة</span>
           </div>
           <div class="bg-white/15 backdrop-blur-md p-2.5 rounded-2xl border border-white/20 text-center text-xs font-black">
-            <span>🏷️ 2. الترميز خارج قصار السور (ص 455)</span>
+            <span>2. الترميز خارج قصار السور (ص 455)</span>
           </div>
           <div class="bg-white/15 backdrop-blur-md p-2.5 rounded-2xl border border-white/20 text-center text-xs font-black">
-            <span>📖 3. تكامل القصة والموضوعي (سليمان وأيوب)</span>
+            <span>3. تكامل القصة والموضوعي (سليمان وأيوب)</span>
           </div>
         </div>
       </div>
@@ -121,7 +123,7 @@
         <div class="flex items-center gap-3">
           <span class="w-10 h-10 rounded-2xl bg-teal-100 text-teal-800 flex items-center justify-center text-xl font-black">1</span>
           <div>
-            <h3 class="text-xl font-black text-slate-900 font-playpen">مراجعة أساسيات الحفظ الثلاثة (قبل، أثناء، وبعد الحفظ) 🧠🔄</h3>
+            <h3 class="text-xl font-black text-slate-900 font-playpen">مراجعة أساسيات الحفظ الثلاثة (قبل، أثناء، وبعد الحفظ)</h3>
             <p class="text-xs text-slate-500 font-semibold">المنظومة العلمية لنقل الآيات والمعلومات من الذاكرة قصيرة المدى إلى الذاكرة الدائمة طويلة المدى</p>
           </div>
         </div>
@@ -217,7 +219,7 @@
         <div class="flex items-center gap-3">
           <span class="w-10 h-10 rounded-2xl bg-indigo-100 text-indigo-700 flex items-center justify-center text-xl font-black">2</span>
           <div>
-            <h3 class="text-xl font-black text-slate-900 font-playpen">هل يُستخدم الترميز فقط في قصار السور؟ تطبيق صفحة 455 من سورة ص 🏷️📖</h3>
+            <h3 class="text-xl font-black text-slate-900 font-playpen">هل يُستخدم الترميز فقط في قصار السور؟ تطبيق صفحة 455 من سورة ص</h3>
             <p class="text-xs text-slate-500 font-semibold">كيف نتصرف حين تغيب الروابط اللفظية والموضوعية المباشرة؟ ابتكار "صورة الكتاب الجامع" للآيات الثلاث الأولى</p>
           </div>
         </div>
@@ -226,7 +228,7 @@
 
       <!-- السؤال الجوهري والإجابة -->
       <div class="p-5 bg-gradient-to-r from-indigo-50 to-purple-50 rounded-2xl border border-indigo-200 text-slate-800 text-sm leading-relaxed space-y-2">
-        <h4 class="font-black text-indigo-950 text-base font-playpen">❓ حين لا نجد رابطاً لفظياً ولا موضوعياً مباشراً.. ما الحل؟</h4>
+        <h4 class="font-black text-indigo-950 text-base font-playpen">حين لا نجد رابطاً لفظياً ولا موضوعياً مباشراً.. ما الحل؟</h4>
         <p>
           في المحاضرة التاسعة قلنا إن الترميز مثالي لقصار السور، <strong>ولكن هل يمكن استخدامه في أجزاء السور الطويلة والصفحات الكاملة؟ نعم بالتأكيد!</strong>
         </p>
@@ -241,12 +243,12 @@
         <div class="flex items-center justify-between flex-wrap gap-3 border-b border-slate-800 pb-4">
           <div>
             <span class="text-xs font-bold text-amber-400 uppercase tracking-widest block font-playpen">
-              📖 تقنية "الكتاب المفتوح الجامع": الصورة التخيلية البصرية للآيات الثلاث الأولى
+تقنية "الكتاب المفتوح الجامع": الصورة التخيلية البصرية للآيات الثلاث الأولى
             </span>
             <p class="text-xs text-slate-400 mt-1 font-semibold">سورة ص • صفحة 455 (الآيات 27 - 28 - 29)</p>
           </div>
           <span class="text-xs px-3.5 py-1.5 rounded-full bg-indigo-900/60 border border-indigo-500/30 text-indigo-300 font-bold">
-            مشهد تخيلي (Illustration) بدون نصوص 🎨✨
+            مشهد تخيلي (Illustration) بدون نصوص
           </span>
         </div>
 
@@ -257,19 +259,19 @@
             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent flex items-end justify-between p-4 sm:p-6 pointer-events-none">
               <div class="space-y-1">
                 <span class="text-xs font-black text-amber-300 bg-slate-900/90 px-3 py-1 rounded-full border border-amber-400/40 inline-block font-playpen">
-                  ✨ المشهد التخيلي الجامع بدفتي الكتاب
+المشهد التخيلي الجامع بدفتي الكتاب
                 </span>
                 <p class="text-[11px] text-slate-300 hidden sm:block">
                   الصفحة اليمنى (السماء والأرض والشمس) • الصفحة اليسرى (ميزان العدل: شخصية المؤمن الصالح الطيب المضيء مقابل شخصية المفسد الشرير) • نور الكتاب الصاعد (كتاب مبارك)
                 </p>
               </div>
               <span class="bg-white/95 text-slate-900 text-xs font-black px-3.5 py-1.5 rounded-xl shadow-lg pointer-events-auto">
-                اضغط لتكبير الصورة 🔎
+                اضغط لتكبير الصورة
               </span>
             </div>
           </div>
           <p class="text-center text-xs text-slate-400 font-semibold">
-            💡 <em>صورة تخيلية رمزية صُممت خصيصاً بدون أي نصوص؛ يقف على كفّتي الميزان شخصيتان كرتونيتان: مؤمن طيّب مبتسم بهالة نور لطيفة يحمل غرسة خير، مقابل مفسد شرير عابس بدخان أسود.</em>
+            <svg aria-hidden="true" class="mm-icon lucide lucide-lightbulb" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" /><path d="M9 18h6" /><path d="M10 22h4" /></svg> <em>صورة تخيلية رمزية صُممت خصيصاً بدون أي نصوص؛ يقف على كفّتي الميزان شخصيتان كرتونيتان: مؤمن طيّب مبتسم بهالة نور لطيفة يحمل غرسة خير، مقابل مفسد شرير عابس بدخان أسود.</em>
           </p>
         </div>
 
@@ -283,11 +285,11 @@
                 <span class="text-xs font-black text-blue-400 font-playpen bg-blue-950/80 px-2.5 py-1 rounded-lg border border-blue-800/50">
                   الآية الأولى (27)
                 </span>
-                <span class="text-xl">🌌 🌍 ☀️</span>
+                <span class="text-xl"><svg aria-hidden="true" class="mm-icon lucide lucide-orbit" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M20.341 6.484A10 10 0 0 1 10.266 21.85" /><path d="M3.659 17.516A10 10 0 0 1 13.74 2.152" /><circle cx="12" cy="12" r="3" /><circle cx="19" cy="5" r="2" /><circle cx="5" cy="19" r="2" /></svg></span>
               </div>
               
               <h5 class="text-sm font-bold text-white font-playpen">
-                📖 الصفحة اليمنى: خلق السماوات والأرض
+الصفحة اليمنى: خلق السماوات والأرض
               </h5>
 
               <div class="p-3 bg-slate-900/90 rounded-xl border border-blue-900/40 text-blue-100 text-xs leading-relaxed font-bold">
@@ -296,7 +298,7 @@
             </div>
 
             <div class="p-3 bg-blue-950/40 rounded-xl border border-blue-900/30 text-[11px] text-slate-300 space-y-1">
-              <strong class="text-blue-300 block font-playpen">🎨 الرمز التخيلي الذهني:</strong>
+              <strong class="text-blue-300 block font-playpen">الرمز التخيلي الذهني:</strong>
               <p class="leading-relaxed">
                 تخيّل في الصفحة اليمنى من الكتاب مشهد كوكب الأرض بأنهاره وجباله، وفوقه سماء زرقاء رحبة تسبح فيها الشمس المشرقة والقمر والنجوم؛ دلالة على إتقان الخلق وعدم العبثية.
               </p>
@@ -310,11 +312,11 @@
                 <span class="text-xs font-black text-emerald-400 font-playpen bg-emerald-950/80 px-2.5 py-1 rounded-lg border border-emerald-800/50">
                   الآية الثانية (28)
                 </span>
-                <span class="text-xl">⚖️ 😇 🆚 🦹</span>
+                <span class="text-xl"><svg aria-hidden="true" class="mm-icon lucide lucide-scale" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 3v18" /><path d="m19 8 3 8a5 5 0 0 1-6 0zV7" /><path d="M3 7h1a17 17 0 0 0 8-2 17 17 0 0 0 8 2h1" /><path d="m5 8 3 8a5 5 0 0 1-6 0zV7" /><path d="M7 21h10" /></svg></span>
               </div>
 
               <h5 class="text-sm font-bold text-white font-playpen">
-                ⚖️ الصفحة اليسرى: ميزان المؤمنين والمفسدين (الطيب والشرير)
+الصفحة اليسرى: ميزان المؤمنين والمفسدين (الطيب والشرير)
               </h5>
 
               <div class="p-3 bg-slate-900/90 rounded-xl border border-emerald-900/40 text-emerald-100 text-xs leading-relaxed font-bold">
@@ -323,7 +325,7 @@
             </div>
 
             <div class="p-3 bg-emerald-950/40 rounded-xl border border-emerald-900/30 text-[11px] text-slate-300 space-y-1">
-              <strong class="text-emerald-300 block font-playpen">🎨 الرمز التخيلي الذهني:</strong>
+              <strong class="text-emerald-300 block font-playpen">الرمز التخيلي الذهني:</strong>
               <p class="leading-relaxed">
                 في الصفحة المقابلة ميزان عدل ذهبي يقف على كفتيه شخصان: كفّة فيها <strong>شخصية مؤمن طيب مبتسم بهالة نور بثياب بيضاء يحمل غرسة خضراء</strong> (أهل الصالحات)، وكفّة أخرى فيها <strong>شخصية مفسد شرير عابس بثياب سوداء ودخان مظلم</strong> (المفسدون والفجار).
               </p>
@@ -337,11 +339,11 @@
                 <span class="text-xs font-black text-amber-400 font-playpen bg-amber-950/80 px-2.5 py-1 rounded-lg border border-amber-800/50">
                   الآية الثالثة (29)
                 </span>
-                <span class="text-xl">📖 ✨ 🧠</span>
+                <span class="text-xl"><svg aria-hidden="true" class="mm-icon lucide lucide-book-open" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 5v16" /><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" /></svg></span>
               </div>
 
               <h5 class="text-sm font-bold text-white font-playpen">
-                ✨ الرمز الجامع: الكتاب المبارك المفتوح
+الرمز الجامع: الكتاب المبارك المفتوح
               </h5>
 
               <div class="p-3 bg-slate-900/90 rounded-xl border border-amber-900/40 text-amber-100 text-xs leading-relaxed font-bold">
@@ -350,7 +352,7 @@
             </div>
 
             <div class="p-3 bg-amber-950/40 rounded-xl border border-amber-900/30 text-[11px] text-slate-300 space-y-1">
-              <strong class="text-amber-300 block font-playpen">🎨 الرمز التخيلي الذهني:</strong>
+              <strong class="text-amber-300 block font-playpen">الرمز التخيلي الذهني:</strong>
               <p class="leading-relaxed">
                 الكتاب المفتوح ككل الذي يضم الصورتين معاً، تشع من وسطه أنوار ذهبية صاعدة تفيض بالبركة والهداية ليتدبرها أولوا الألباب والعقول النيرة.
               </p>
@@ -362,25 +364,25 @@
         <!-- 3. مسار الاسترجاع الذهني السريع (Mental Recall Workflow) -->
         <div class="p-4 sm:p-5 bg-slate-800/80 rounded-2xl border border-teal-500/40 space-y-2.5">
           <div class="flex items-center gap-2">
-            <span class="text-lg">🎬</span>
+            <span class="text-lg"><svg aria-hidden="true" class="mm-icon lucide lucide-clapperboard" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="m12.296 3.464 3.02 3.956" /><path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3z" /><path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /><path d="m6.18 5.276 3.1 3.899" /></svg></span>
             <strong class="text-teal-300 text-sm font-black font-playpen">خريطة الاسترجاع السريع في ثوانٍ معدودة:</strong>
           </div>
           <div class="grid grid-cols-1 sm:grid-cols-4 gap-2 text-xs text-slate-200">
             <div class="p-2.5 bg-slate-900/70 rounded-xl text-center border border-slate-700">
               <span class="block text-amber-400 font-black mb-1">1. استحضار المشهد</span>
-              <span>تتخيل كتاباً مفتوحاً يطفو في الفضاء 📖</span>
+              <span>تتخيل كتاباً مفتوحاً يطفو في الفضاء</span>
             </div>
             <div class="p-2.5 bg-slate-900/70 rounded-xl text-center border border-slate-700">
               <span class="block text-blue-400 font-black mb-1">2. الصفحة اليمنى</span>
-              <span>سماء وأرض ➜ ﴿وَمَا خَلَقْنَا السَّمَاءَ وَالْأَرْضَ﴾ 🌌</span>
+              <span>سماء وأرض ➜ ﴿وَمَا خَلَقْنَا السَّمَاءَ وَالْأَرْضَ﴾</span>
             </div>
             <div class="p-2.5 bg-slate-900/70 rounded-xl text-center border border-slate-700">
               <span class="block text-emerald-400 font-black mb-1">3. الصفحة اليسرى</span>
-              <span>ميزان الطيب والشرير ➜ ﴿أَمْ نَجْعَلُ الَّذِينَ آمَنُوا﴾ ⚖️</span>
+              <span>ميزان الطيب والشرير ➜ ﴿أَمْ نَجْعَلُ الَّذِينَ آمَنُوا﴾</span>
             </div>
             <div class="p-2.5 bg-slate-900/70 rounded-xl text-center border border-slate-700">
               <span class="block text-amber-300 font-black mb-1">4. نور الكتاب كله</span>
-              <span>الكتاب المبارك ➜ ﴿كِتَابٌ أَنزَلْنَاهُ إِلَيْكَ مُبَارَكٌ﴾ ✨</span>
+              <span>الكتاب المبارك ➜ ﴿كِتَابٌ أَنزَلْنَاهُ إِلَيْكَ مُبَارَكٌ﴾</span>
             </div>
           </div>
         </div>
@@ -394,7 +396,7 @@
         <div class="flex items-center gap-3">
           <span class="w-10 h-10 rounded-2xl bg-amber-100 text-amber-800 flex items-center justify-center text-xl font-black">3</span>
           <div>
-            <h3 class="text-xl font-black text-slate-900 font-playpen">الرابط القصصي والموضوعي لصفحة 455: قصتا سليمان وأيوب 🐎🌪️🤲</h3>
+            <h3 class="text-xl font-black text-slate-900 font-playpen">الرابط القصصي والموضوعي لصفحة 455: قصتا سليمان وأيوب</h3>
             <p class="text-xs text-slate-500 font-semibold">تحليل قصة الخيل، مشهد الفتنة والعطايا الثلاث، ونموذج الصبر والشفاء لسيدنا أيوب</p>
           </div>
         </div>
@@ -409,7 +411,7 @@
           <div class="relative group cursor-pointer inline-block rounded-2xl overflow-hidden shadow-lg border-2 border-indigo-300 hover:shadow-2xl transition-all" onclick="openImageModal('455.jpeg')">
             <img src="455.jpeg" alt="صفحة 455 سورة ص" class="w-full max-w-[340px] mx-auto rounded-2xl group-hover:scale-105 transition-transform duration-300">
             <div class="absolute inset-0 bg-slate-900/20 group-hover:bg-slate-900/0 transition-colors flex items-end justify-center p-3">
-              <span class="bg-white/95 text-slate-900 text-xs font-black px-3 py-1 rounded-full shadow">اضغط لتكبير صفحة 455 🔎</span>
+              <span class="bg-white/95 text-slate-900 text-xs font-black px-3 py-1 rounded-full shadow">اضغط لتكبير صفحة 455</span>
             </div>
           </div>
           <span class="text-xs text-slate-500 font-bold block">سورة ص • صفحة 455 (الآيات 27 - 42)</span>
@@ -419,7 +421,7 @@
         <div class="lg:col-span-7 space-y-4 text-xs sm:text-sm">
           
           <div class="p-3 bg-purple-50 rounded-2xl border border-purple-200 text-purple-900 font-bold text-xs flex items-center justify-between">
-            <span>📋 تتكون صفحة 455 من <strong>4 أجزاء رئيسية متتالية</strong> (الترميز + 3 روابط قصصية):</span>
+            <span>تتكون صفحة 455 من <strong>4 أجزاء رئيسية متتالية</strong> (الترميز + 3 روابط قصصية):</span>
             <span class="bg-purple-200 text-purple-950 px-2 py-0.5 rounded-full text-[11px]">4 أجزاء</span>
           </div>
 
@@ -476,12 +478,12 @@
 
               <div class="p-2.5 bg-white rounded-xl border border-indigo-100 space-y-1">
                 <span class="font-black text-indigo-950 block text-[11px]">
-                  🎁 استجابة الله بالعطايا الثلاث المسخرة متتالية:
+استجابة الله بالعطايا الثلاث المسخرة متتالية:
                 </span>
                 <div class="grid grid-cols-3 gap-1.5 text-center text-[10px] font-bold">
-                  <span class="p-1 bg-indigo-50/60 rounded">🌪️ 1. الريح (36)</span>
-                  <span class="p-1 bg-indigo-50/60 rounded">👷 2. الشياطين (37)</span>
-                  <span class="p-1 bg-indigo-50/60 rounded">⛓️ 3. المصفدون (38)</span>
+                  <span class="p-1 bg-indigo-50/60 rounded">1. الريح (36)</span>
+                  <span class="p-1 bg-indigo-50/60 rounded">2. الشياطين (37)</span>
+                  <span class="p-1 bg-indigo-50/60 rounded">3. المصفدون (38)</span>
                 </div>
               </div>
 
@@ -503,12 +505,12 @@
 
             <div class="space-y-2 text-slate-700 font-semibold leading-relaxed text-xs">
               <div class="p-2 bg-white rounded-xl border border-emerald-100">
-                <strong class="text-emerald-900 block text-[11px]">👑 صلة سيدنا داود (الآية 30):</strong>
+                <strong class="text-emerald-900 block text-[11px]">صلة سيدنا داود (الآية 30):</strong>
                 <span>﴿وَوَهَبْنَا لِدَاوُودَ سُلَيْمَانَ ۚ نِعْمَ الْعَبْدُ ۖ إِنَّهُ أَوَّابٌ﴾ — رابط وراثي وروحي مباشر يربط الصفحة بالصفحة السابقة (454) التي فصّلت قصة محراب داود وتوبته.</span>
               </div>
 
               <div class="p-2 bg-white rounded-xl border border-emerald-100">
-                <strong class="text-emerald-900 block text-[11px]">💧 قصة سيدنا أيوب ونموذج الصبر والشفاء (الآيات 41 - 42):</strong>
+                <strong class="text-emerald-900 block text-[11px]">قصة سيدنا أيوب ونموذج الصبر والشفاء (الآيات 41 - 42):</strong>
                 <span>﴿وَاذْكُرْ عَبْدَنَا أَيُّوبَ إِذْ نَادَىٰ رَبَّهُ أَنِّي مَسَّنِيَ الشَّيْطَانُ بِنُصْبٍ وَعَذَابٍ * ارْكُضْ بِرِجْلِكَ ۖ هَٰذَا مُغْتَسَلٌ بَارِدٌ وَشَرَابٌ﴾ — أمر النزول ومعجزة الشفاء التام بنبع الماء البارد العذب، ليجتمع في الصفحة صفوة العباد الأوّابين!</span>
               </div>
             </div>
@@ -520,7 +522,7 @@
 
       <!-- الخلاصة الكبرى للمحاضرة -->
       <div class="p-5 rounded-3xl bg-gradient-to-r from-teal-700 via-indigo-700 to-purple-800 text-white text-center space-y-2 shadow-lg">
-        <span class="text-2xl">🌟🧩💡</span>
+        <span class="text-2xl"><svg aria-hidden="true" class="mm-icon lucide lucide-star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg></span>
         <h4 class="text-base sm:text-lg font-black font-playpen">الخلاصة الإستراتيجية: قوة الدمج بين جميع أساليب الذاكرة!</h4>
         <p class="text-xs text-teal-100 max-w-2xl mx-auto leading-relaxed">
           الصفحة الواحدة لا تُلزمنا برابط واحد فقط؛ ففي صفحة 455 طبقنا <strong>الترميز الذهني</strong> للآيات الثلاث الأولى (الكتاب الجامع)، ثم <strong>الرابط القصصي والموضوعي</strong> لقصة الخيل، ثم <strong>العطايا الثلاث</strong> لمشهد الفتنة، ثم <strong>القصة الإيمانية</strong> لسيدنا أيوب.. هذا التنوع هو أرقى أساليب الحفظ وأمتنها!
@@ -535,7 +537,7 @@
         <div class="flex items-center gap-3">
           <span class="w-10 h-10 rounded-2xl bg-purple-600 text-white flex items-center justify-center text-xl font-black">4</span>
           <div>
-            <h3 class="text-xl font-black text-slate-900 font-playpen">اختبار الاستيعاب السريع (5 أسئلة تفاعلية) 🎯🧠</h3>
+            <h3 class="text-xl font-black text-slate-900 font-playpen">اختبار الاستيعاب السريع (5 أسئلة تفاعلية)</h3>
             <p class="text-xs text-slate-500 font-semibold">تحقق فوراً من إتقانك لمفاهيم دمج الترميز والقصة وأساسيات الحفظ</p>
           </div>
         </div>
@@ -547,14 +549,14 @@
         <!-- Question 1 -->
         <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
           <p class="font-bold text-slate-900 text-sm">
-            1️⃣ ما هو الهدف الأساسي من تطبيق أساسيات ما بعد الحفظ (المراجعات الست)؟
+            1 ما هو الهدف الأساسي من تطبيق أساسيات ما بعد الحفظ (المراجعات الست)؟
           </p>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-bold">
             <button onclick="checkQuiz(1, this)" data-correct="false" class="q1-btn p-3 bg-white hover:bg-purple-50 border border-slate-200 rounded-xl text-right transition">
               أ) زيادة سرعة القراءة في الصلاة فقط
             </button>
             <button onclick="checkQuiz(1, this)" data-correct="true" class="q1-btn p-3 bg-white hover:bg-purple-50 border border-slate-200 rounded-xl text-right transition">
-              ب) قهر منحنى النسيان ونقل الحفظ من الذاكرة قصيرة المدى إلى الذاكرة طويلة المدى الدائمة ✨
+              ب) قهر منحنى النسيان ونقل الحفظ من الذاكرة قصيرة المدى إلى الذاكرة طويلة المدى الدائمة
             </button>
             <button onclick="checkQuiz(1, this)" data-correct="false" class="q1-btn p-3 bg-white hover:bg-purple-50 border border-slate-200 rounded-xl text-right transition">
               ج) حفظ معاني الكلمات اللغوية الصعبة
@@ -568,14 +570,14 @@
         <!-- Question 2 -->
         <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
           <p class="font-bold text-slate-900 text-sm">
-            2️⃣ كيف تم ربط الآيات الثلاث الأولى في صفحة 455 من سورة ص بالرغم من عدم وجود رابط لفظي أو موضوعي مباشر؟
+            2 كيف تم ربط الآيات الثلاث الأولى في صفحة 455 من سورة ص بالرغم من عدم وجود رابط لفظي أو موضوعي مباشر؟
           </p>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-bold">
             <button onclick="checkQuiz(2, this)" data-correct="false" class="q2-btn p-3 bg-white hover:bg-purple-50 border border-slate-200 rounded-xl text-right transition">
               أ) بتكرار قراءة الصفحة 100 مرة متتالية
             </button>
             <button onclick="checkQuiz(2, this)" data-correct="true" class="q2-btn p-3 bg-white hover:bg-purple-50 border border-slate-200 rounded-xl text-right transition">
-              ب) بطريقة الترميز الذهني بصورة "الكتاب المفتوح" الجامع لصفحة السماوات وصفحة المؤمنين ✨
+              ب) بطريقة الترميز الذهني بصورة "الكتاب المفتوح" الجامع لصفحة السماوات وصفحة المؤمنين
             </button>
             <button onclick="checkQuiz(2, this)" data-correct="false" class="q2-btn p-3 bg-white hover:bg-purple-50 border border-slate-200 rounded-xl text-right transition">
               ج) بحفظ أرقام الآيات فقط
@@ -589,11 +591,11 @@
         <!-- Question 3 -->
         <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
           <p class="font-bold text-slate-900 text-sm">
-            3️⃣ ما هي الآية التمهيدية الافتتاحية التي سبقت قصة سيدنا سليمان مع الخيل في صفحة 455؟
+            3 ما هي الآية التمهيدية الافتتاحية التي سبقت قصة سيدنا سليمان مع الخيل في صفحة 455؟
           </p>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-bold">
             <button onclick="checkQuiz(3, this)" data-correct="true" class="q3-btn p-3 bg-white hover:bg-purple-50 border border-slate-200 rounded-xl text-right transition">
-              أ) ﴿وَوَهَبْنَا لِدَاوُودَ سُلَيْمَانَ ۚ نِعْمَ الْعَبْدُ ۖ إِنَّهُ أَوَّابٌ﴾ ✨
+              أ) ﴿وَوَهَبْنَا لِدَاوُودَ سُلَيْمَانَ ۚ نِعْمَ الْعَبْدُ ۖ إِنَّهُ أَوَّابٌ﴾
             </button>
             <button onclick="checkQuiz(3, this)" data-correct="false" class="q3-btn p-3 bg-white hover:bg-purple-50 border border-slate-200 rounded-xl text-right transition">
               ب) ﴿إِذْ عُرِضَ عَلَيْهِ بِالْعَشِيِّ الصَّافِنَاتُ الْجِيَادُ﴾
@@ -610,14 +612,14 @@
         <!-- Question 4 -->
         <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
           <p class="font-bold text-slate-900 text-sm">
-            4️⃣ ما هي العطايا والنعم الثلاث التي استجاب الله بها لدعاء سليمان ﴿رَبِّ اغْفِرْ لِي وَهَبْ لِي مُلْكًا﴾؟
+            4 ما هي العطايا والنعم الثلاث التي استجاب الله بها لدعاء سليمان ﴿رَبِّ اغْفِرْ لِي وَهَبْ لِي مُلْكًا﴾؟
           </p>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-bold">
             <button onclick="checkQuiz(4, this)" data-correct="false" class="q4-btn p-3 bg-white hover:bg-purple-50 border border-slate-200 rounded-xl text-right transition">
               أ) الذهب، والفضة، والجواهر
             </button>
             <button onclick="checkQuiz(4, this)" data-correct="true" class="q4-btn p-3 bg-white hover:bg-purple-50 border border-slate-200 rounded-xl text-right transition">
-              ب) تسخير الرياح، والشياطين (بناء وغواص)، والآخرين المقرنين في الأصفاد ✨
+              ب) تسخير الرياح، والشياطين (بناء وغواص)، والآخرين المقرنين في الأصفاد
             </button>
             <button onclick="checkQuiz(4, this)" data-correct="false" class="q4-btn p-3 bg-white hover:bg-purple-50 border border-slate-200 rounded-xl text-right transition">
               ج) طول العمر، وكثرة الأبناء، والجيوش
@@ -631,7 +633,7 @@
         <!-- Question 5 -->
         <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
           <p class="font-bold text-slate-900 text-sm">
-            5️⃣ في ختام صفحة 455، ما هو التوجيه الإلهي الذي شُفي به سيدنا أيوب عليه السلام من مرضه؟
+            5 في ختام صفحة 455، ما هو التوجيه الإلهي الذي شُفي به سيدنا أيوب عليه السلام من مرضه؟
           </p>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-bold">
             <button onclick="checkQuiz(5, this)" data-correct="false" class="q5-btn p-3 bg-white hover:bg-purple-50 border border-slate-200 rounded-xl text-right transition">
@@ -641,7 +643,7 @@
               ب) السفر إلى بلاد بعيدة
             </button>
             <button onclick="checkQuiz(5, this)" data-correct="true" class="q5-btn p-3 bg-white hover:bg-purple-50 border border-slate-200 rounded-xl text-right transition">
-              ج) الركض ونزول الأرض برجليه فنبع ماء بارد للاغتسال والشرب فزال كل مرض وألم ✨
+              ج) الركض ونزول الأرض برجليه فنبع ماء بارد للاغتسال والشرب فزال كل مرض وألم
             </button>
             <button onclick="checkQuiz(5, this)" data-correct="false" class="q5-btn p-3 bg-white hover:bg-purple-50 border border-slate-200 rounded-xl text-right transition">
               د) التصدق بجميع أمواله
@@ -653,7 +655,7 @@
 
       <!-- Quiz Congrats Banner -->
       <div id="quiz-congrats" class="hidden p-5 rounded-2xl bg-gradient-to-r from-emerald-500 to-teal-600 text-white text-center space-y-2 shadow-lg animate-bounce">
-        <span class="text-3xl">🎉🏆</span>
+        <span class="text-3xl"><svg aria-hidden="true" class="mm-icon lucide lucide-party-popper" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M10 2.015a3 3 0 0 1 .836 3.216" /><path d="M14.53 8.849c0-.798.37-1.596 1.755-1.596 1.126 0 1.855-.515 1.855-1.684C18.153 2.948 20.6 2 22 2" /><path d="M15 2h.01" /><path d="M21 16h.01" /><path d="M22 11.764a3 3 0 0 0-4.246.247" /><path d="M22 7h.01" /><path d="M3.828 15.828 8.13 20.13" /><path d="m5.46 11.462 7.001 7" /><path d="M6 3h.01" /><path d="M6.591 8.465a1 1 0 0 1 1.585-.249l7.595 7.454a1 1 0 0 1-.341 1.646l-12.134 4.68A1 1 0 0 1 2 20.713L6.54 8.579z" /></svg></span>
         <h4 class="font-black text-lg font-playpen">مبارك! لقد استوعبت محاور المحاضرة العاشرة بنسبة 100%</h4>
         <p class="text-xs text-emerald-100 font-semibold">بدمجك لطريقة الترميز مع القصة والرابط الموضوعي، أصبحت قادراً على تفكيك أي صفحة مهما كانت صعوبتها!</p>
       </div>
@@ -665,7 +667,7 @@
         <div class="flex items-center gap-3">
           <span class="w-10 h-10 rounded-2xl bg-teal-700 text-white flex items-center justify-center text-xl font-black">5</span>
           <div>
-            <h3 class="text-xl font-black text-teal-950 font-playpen">الواجب العملي الشامل للمحاضرة العاشرة 📝🔥</h3>
+            <h3 class="text-xl font-black text-teal-950 font-playpen">الواجب العملي الشامل للمحاضرة العاشرة</h3>
             <p class="text-xs text-slate-600 font-semibold">التطبيق العملي المتكامل على صفحة 455 وربطه بمجمع التمارين السابقة</p>
           </div>
         </div>
@@ -677,7 +679,7 @@
         <!-- التكليف المباشر للمحاضرة العاشرة -->
         <div class="p-5 bg-white/90 backdrop-blur-sm rounded-2xl border-2 border-teal-300 space-y-3">
           <span class="text-xs font-black text-teal-950 block font-playpen text-sm">
-            ⭐ أولاً: تكليف المحاضرة العاشرة الأساسي (صفحة 455 من سورة ص):
+أولاً: تكليف المحاضرة العاشرة الأساسي (صفحة 455 من سورة ص):
           </span>
 
           <div class="space-y-3 text-xs text-slate-700 leading-relaxed font-semibold">
@@ -687,7 +689,7 @@
             </div>
 
             <div class="p-3 bg-emerald-50 rounded-xl border border-emerald-300 space-y-1 text-emerald-950 font-bold">
-              <strong class="block text-sm">⏱️ 2. تدوين زمن الحفظ بالدقيقة والثانية:</strong>
+              <strong class="block text-sm">2. تدوين زمن الحفظ بالدقيقة والثانية:</strong>
               <p>شغّل المؤقت وسجّل بدقة الزمن المستغرق في الحفظ حتى اكتمال التسميع التام بدون أخطاء، ولاحظ تسارع وتطور زمنك مع تقدم المحاضرات.</p>
             </div>
 
@@ -700,31 +702,31 @@
 
         <!-- مجمع التمارين السابقة -->
         <div class="p-4 bg-white/80 backdrop-blur-sm rounded-2xl border border-purple-200 space-y-3">
-          <span class="text-xs font-black text-purple-900 block">⭐ ثانياً: الاستمرار اليومي في مجمع التمارين السابقة لتنشيط خلايا الدماغ:</span>
+          <span class="text-xs font-black text-purple-900 block">ثانياً: الاستمرار اليومي في مجمع التمارين السابقة لتنشيط خلايا الدماغ:</span>
           
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 text-xs text-slate-700 font-bold">
             <div class="p-2.5 bg-purple-50/70 rounded-xl border border-purple-100 flex items-center gap-2">
-              <span>🫁</span>
+              <span><svg aria-hidden="true" class="mm-icon lucide lucide-wind" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M12.8 19.6A2 2 0 1 0 14 16H2" /><path d="M17.5 8a2.5 2.5 0 1 1 2 4H2" /><path d="M9.8 4.4A2 2 0 1 1 11 8H2" /></svg></span>
               <span>1. تمرين التنفس التبادلي (4-4-4).</span>
             </div>
             <div class="p-2.5 bg-purple-50/70 rounded-xl border border-purple-100 flex items-center gap-2">
-              <span>🎨</span>
+              <span><svg aria-hidden="true" class="mm-icon lucide lucide-palette" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z" /><circle cx="13.5" cy="6.5" r=".5" fill="currentColor" /><circle cx="17.5" cy="10.5" r=".5" fill="currentColor" /><circle cx="6.5" cy="12.5" r=".5" fill="currentColor" /><circle cx="8.5" cy="7.5" r=".5" fill="currentColor" /></svg></span>
               <span>2. الرسم والتلوين باليدين معاً.</span>
             </div>
             <div class="p-2.5 bg-purple-50/70 rounded-xl border border-purple-100 flex items-center gap-2">
-              <span>✍️</span>
+              <span><svg aria-hidden="true" class="mm-icon lucide lucide-pen-line" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M13 21h8" /><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" /></svg></span>
               <span>3. الكتابة باليدين معاً في آن واحد.</span>
             </div>
             <div class="p-2.5 bg-purple-50/70 rounded-xl border border-purple-100 flex items-center gap-2">
-              <span>🔄</span>
+              <span><svg aria-hidden="true" class="mm-icon lucide lucide-refresh-cw" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" /><path d="M21 3v5h-5" /><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" /><path d="M8 16H3v5" /></svg></span>
               <span>4. القراءة المعكوسة وعد الكلمات سطراً بسطر.</span>
             </div>
             <div class="p-2.5 bg-purple-50/70 rounded-xl border border-purple-100 flex items-center gap-2">
-              <span>🖐️</span>
+              <span><svg aria-hidden="true" class="mm-icon lucide lucide-hand" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M18 11V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2" /><path d="M14 10V4a2 2 0 0 0-2-2 2 2 0 0 0-2 2v2" /><path d="M10 10.5V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2v8" /><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15" /></svg></span>
               <span>5. تمارين الأصابع واليد الخمسة.</span>
             </div>
             <div class="p-2.5 bg-purple-50/70 rounded-xl border border-purple-100 flex items-center gap-2">
-              <span>👁️</span>
+              <span><svg aria-hidden="true" class="mm-icon lucide lucide-eye" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0" /><circle cx="12" cy="12" r="3" /></svg></span>
               <span>6. تمارين توسيع مجال الرؤية الأربعة (8 دقائق).</span>
             </div>
           </div>
@@ -734,7 +736,7 @@
 
       <!-- بطاقة تشجيعية ختامية -->
       <div class="p-5 rounded-2xl bg-gradient-to-r from-teal-700 via-indigo-700 to-purple-800 text-white text-center space-y-2 shadow-md">
-        <span class="text-2xl">🌟📖🚀</span>
+        <span class="text-2xl"><svg aria-hidden="true" class="mm-icon lucide lucide-star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg></span>
         <h4 class="font-black text-base font-playpen">أنت الآن في أعلى درجات التمكن العقلي من ربط الآيات والصفحات!</h4>
         <p class="text-xs text-teal-100 font-medium">حين تمتلك مرونة التنقل بين القصة، والترميز، والموضوعي، واللفظي.. تصبح كل صفحة في القرآن لوحة حية وميسرة في ذاكرتك.</p>
       </div>
@@ -748,7 +750,7 @@
       </a>
 
       <a href="index.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-purple-50 text-purple-700 font-black hover:bg-purple-100 transition">
-        <span>فهرس الكورس الرئيسي 📚</span>
+        <span>فهرس الكورس الرئيسي</span>
       </a>
 
       <a href="lecture11.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-black text-sm shadow-md transition">

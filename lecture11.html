@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>المحاضرة الحادية عشرة: القراءة السريعة، القراءة التصويرية، جدول الحفظ</title>
   
-  <!-- Google Fonts: Alexandria & Playpen Sans Arabic -->
+  <!-- Google Fonts: Alexandria (headings) & IBM Plex Sans Arabic (body) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700;800;900&family=Playpen+Sans+Arabic:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
   
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -19,9 +19,9 @@
         extend: {
           fontFamily: {
             alexandria: ['Alexandria', 'sans-serif'],
-            playpen: ['Playpen Sans Arabic', 'cursive', 'sans-serif'],
-            cairo: ['Alexandria', 'sans-serif'],
-            amiri: ['Playpen Sans Arabic', 'cursive', 'sans-serif'],
+            playpen: ['Alexandria', 'sans-serif'],
+            cairo: ['IBM Plex Sans Arabic', 'Alexandria', 'sans-serif'],
+            amiri: ['Alexandria', 'sans-serif'],
           },
           colors: {
             brand: {
@@ -44,6 +44,8 @@
   <!-- Canvas Confetti -->
   <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
   <link rel="stylesheet" href="style.css">
+  <script src="theme.js"></script>
+  <script src="auth.js"></script>
   <style>
     @media print {
       body * {
@@ -86,7 +88,7 @@
       <!-- Quick Actions -->
       <div class="flex items-center gap-2 sm:gap-3">
         <a href="#quiz-section" class="px-3.5 py-2 rounded-xl bg-purple-50 text-purple-700 hover:bg-purple-100 text-xs font-black transition flex items-center gap-1.5">
-          <span>🎯 التحدي النهائي</span>
+          <span>التحدي النهائي</span>
         </a>
         <a href="lecture10.html" class="p-2.5 rounded-xl bg-slate-100 text-slate-600 hover:bg-slate-200 transition text-xs font-bold" title="المحاضرة السابقة">
           <span>← المحاضرة 10</span>
@@ -105,7 +107,7 @@
       
       <div class="relative z-10 space-y-4 max-w-3xl">
         <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/20 backdrop-blur-md text-xs font-black">
-          <span>🌟 المحاضرة الحادية عشرة</span>
+          <span>المحاضرة الحادية عشرة</span>
           <span>•</span>
           <span>المحاور الأساسية للمحاضرة</span>
         </div>
@@ -119,13 +121,13 @@
         <!-- Main Pillars Pills -->
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 pt-2">
           <div class="bg-white/15 backdrop-blur-md p-2.5 rounded-2xl border border-white/20 text-center text-xs font-black">
-            <span>⚡ 1. القراءة السريعة في القرآن</span>
+            <span>1. القراءة السريعة في القرآن</span>
           </div>
           <div class="bg-white/15 backdrop-blur-md p-2.5 rounded-2xl border border-white/20 text-center text-xs font-black">
-            <span>📸 2. القراءة التصويرية والتليين البصري</span>
+            <span>2. القراءة التصويرية والتليين البصري</span>
           </div>
           <div class="bg-white/15 backdrop-blur-md p-2.5 rounded-2xl border border-white/20 text-center text-xs font-black">
-            <span>📅 3. جدول الحفظ ونظام المراجعة</span>
+            <span>3. جدول الحفظ ونظام المراجعة</span>
           </div>
         </div>
       </div>
@@ -138,7 +140,7 @@
         <div class="flex items-center gap-3">
           <span class="w-10 h-10 rounded-2xl bg-blue-100 text-blue-700 flex items-center justify-center text-xl font-black">1</span>
           <div>
-            <h3 class="text-xl font-black text-slate-900 font-playpen">القراءة السريعة: أسرارها، فوائدها، وتطبيقها في القرآن ⚡📖</h3>
+            <h3 class="text-xl font-black text-slate-900 font-playpen">القراءة السريعة: أسرارها، فوائدها، وتطبيقها في القرآن</h3>
             <p class="text-xs text-slate-500 font-semibold">لماذا نستخدمها؟ هل هي مفيدة؟ هل قراءة القرآن بسرعة حرام أو فيها حرج؟ وقصة نشأة التمارين</p>
           </div>
         </div>
@@ -148,7 +150,7 @@
       <!-- هل قراءة القرآن السريعة حرام أم فيها ذنب؟ التمييز المنهجي -->
       <div class="p-6 bg-gradient-to-br from-indigo-50/80 to-blue-50/80 rounded-3xl border-2 border-indigo-200 space-y-4">
         <div class="flex items-center gap-2.5 text-indigo-950 font-black">
-          <span class="text-2xl">⚖️</span>
+          <span class="text-2xl"><svg aria-hidden="true" class="mm-icon lucide lucide-scale" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 3v18" /><path d="m19 8 3 8a5 5 0 0 1-6 0zV7" /><path d="M3 7h1a17 17 0 0 0 8-2 17 17 0 0 0 8 2h1" /><path d="m5 8 3 8a5 5 0 0 1-6 0zV7" /><path d="M7 21h10" /></svg></span>
           <h4 class="font-playpen text-base sm:text-lg">سؤال جوهري: هل قراءة القرآن بسرعة فيها ذنب أو حرام؟</h4>
         </div>
         
@@ -161,7 +163,7 @@
           <!-- القراءة التعبدية -->
           <div class="p-4 bg-white rounded-2xl border border-indigo-100 shadow-sm space-y-2">
             <div class="flex items-center gap-2 text-indigo-900 font-black text-xs font-playpen">
-              <span>📿 النوع الأول:</span>
+              <span>النوع الأول:</span>
               <span>القراءة التعبدية (الترتيل والتدبر)</span>
             </div>
             <p class="text-xs text-slate-600 leading-relaxed">
@@ -172,7 +174,7 @@
           <!-- قراءة تثبيت الحفظ والمراجعة -->
           <div class="p-4 bg-white rounded-2xl border border-blue-200 shadow-sm space-y-2">
             <div class="flex items-center gap-2 text-blue-900 font-black text-xs font-playpen">
-              <span>🛡️ النوع الثاني:</span>
+              <span>النوع الثاني:</span>
               <span>قراءة تثبيت ومراجعة المحفوظ</span>
             </div>
             <p class="text-xs text-slate-600 leading-relaxed">
@@ -186,7 +188,7 @@
       <!-- قصة نشأة تمارين القراءة السريعة (تدريب الطيارين) -->
       <div class="p-6 bg-slate-900 text-white rounded-3xl space-y-4 shadow-lg">
         <div class="flex items-center gap-3">
-          <span class="text-3xl">✈️</span>
+          <span class="text-3xl"><svg aria-hidden="true" class="mm-icon lucide lucide-plane" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2" /></svg></span>
           <div>
             <span class="text-xs text-amber-400 font-bold uppercase tracking-wider block font-playpen">القصة التاريخية الملهمة:</span>
             <h4 class="text-base sm:text-lg font-black text-white font-playpen">كيف بدأت القراءة السريعة مع طياري الحرب العالمية؟</h4>
@@ -201,7 +203,7 @@
       <!-- مشكلتا القراءة السريعة وعلاجهما العملي -->
       <div class="space-y-4">
         <h4 class="font-black text-slate-900 text-base font-playpen flex items-center gap-2">
-          <span>⚠️</span>
+          <span><svg aria-hidden="true" class="mm-icon lucide lucide-triangle-alert" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3" /><path d="M12 9v4" /><path d="M12 17h.01" /></svg></span>
           <span>أكبر مشكلتين تواجهنا عند القراءة السريعة وكيف نتغلب عليهما:</span>
         </h4>
 
@@ -214,7 +216,7 @@
               حين تحاول القراءة بسرعة، تقفز العين تلقائياً إلى الوراء، أو تصعد للسطر الذي فوقه أو تنزل للذي تحته مما يُشتت التركيز ويهدر الوقت.
             </p>
             <div class="p-2.5 bg-white rounded-xl border border-rose-200 text-rose-950 font-bold">
-              💡 <strong>العلاج:</strong> استخدام الأصبع أو القلم كمؤشر دقيق (Pointer) يقود حركة العين بسرعة ثابتة للأمام فقط.
+              <svg aria-hidden="true" class="mm-icon lucide lucide-lightbulb" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" /><path d="M9 18h6" /><path d="M10 22h4" /></svg> <strong>العلاج:</strong> استخدام الأصبع أو القلم كمؤشر دقيق (Pointer) يقود حركة العين بسرعة ثابتة للأمام فقط.
             </div>
           </div>
 
@@ -225,7 +227,7 @@
               اللسان بطيء (أقصى سرعة له 150 - 200 كلمة بالدقيقة)، بينما العين والدماغ قادران على معالجة آلاف الكلمات! القراءة بالصوت تفرمل الدماغ.
             </p>
             <div class="p-2.5 bg-white rounded-xl border border-amber-200 text-amber-950 font-bold">
-              💡 <strong>العلاج:</strong> كتم الصوت تماماً؛ العين ترى، المخ يلتقط ويعالج، والإصبع يمر تحت الكلمات دون نطق.
+              <svg aria-hidden="true" class="mm-icon lucide lucide-lightbulb" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" /><path d="M9 18h6" /><path d="M10 22h4" /></svg> <strong>العلاج:</strong> كتم الصوت تماماً؛ العين ترى، المخ يلتقط ويعالج، والإصبع يمر تحت الكلمات دون نطق.
             </div>
           </div>
 
@@ -236,7 +238,7 @@
       <div class="p-6 bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-700 text-white rounded-3xl space-y-5 shadow-lg">
         <div class="flex items-center justify-between flex-wrap gap-2">
           <div class="flex items-center gap-2">
-            <span class="text-2xl">⏱️</span>
+            <span class="text-2xl"><svg aria-hidden="true" class="mm-icon lucide lucide-timer" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><line x1="10" x2="14" y1="2" y2="2" /><line x1="12" x2="15" y1="14" y2="11" /><circle cx="12" cy="14" r="8" /></svg></span>
             <h4 class="text-base sm:text-lg font-black font-playpen">التحدي العملي للقراءة السريعة (تحدي الـ 5 دقائق اليومي)</h4>
           </div>
           <span class="text-xs px-3 py-1 bg-white/20 rounded-full font-bold">تطبيق قياس الإنجاز</span>
@@ -260,16 +262,16 @@
 
           <div class="flex items-center gap-2">
             <button id="start-timer-btn" onclick="startSpeedTimer()" class="px-5 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-black text-xs transition shadow-md active:scale-95">
-              ▶️ ابدأ المؤقت
+ابدأ المؤقت
             </button>
             <button id="reset-timer-btn" onclick="resetSpeedTimer()" class="px-4 py-2.5 rounded-xl bg-white/20 hover:bg-white/30 text-white font-bold text-xs transition active:scale-95">
-              🔄 إعادة ضبط
+إعادة ضبط
             </button>
           </div>
         </div>
 
         <div class="p-3 bg-white/10 rounded-xl text-xs text-blue-100 flex items-center justify-between flex-wrap gap-2">
-          <span>📝 <strong>القاعدة الذهبية:</strong> كرر هذا التمرين كل يوم لمدة 5 دقائق، وستلاحظ أن عدد الصفحات يتضاعف تدريجياً!</span>
+          <span><svg aria-hidden="true" class="mm-icon lucide lucide-notebook-pen" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4" /><path d="M2 6h4" /><path d="M2 10h4" /><path d="M2 14h4" /><path d="M2 18h4" /><path d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z" /></svg> <strong>القاعدة الذهبية:</strong> كرر هذا التمرين كل يوم لمدة 5 دقائق، وستلاحظ أن عدد الصفحات يتضاعف تدريجياً!</span>
         </div>
       </div>
 
@@ -282,7 +284,7 @@
         <div class="flex items-center gap-3">
           <span class="w-10 h-10 rounded-2xl bg-purple-100 text-purple-700 flex items-center justify-center text-xl font-black">2</span>
           <div>
-            <h3 class="text-xl font-black text-slate-900 font-playpen">القراءة التصويرية: المسح البصري الذكي لصفحات المصحف 📸👁️</h3>
+            <h3 class="text-xl font-black text-slate-900 font-playpen">القراءة التصويرية: المسح البصري الذكي لصفحات المصحف</h3>
             <p class="text-xs text-slate-500 font-semibold">"كأنها قراءة ومش قراءة" - مثال كشف النتيجة واسم روان، والتليين البصري اللاواعي للدماغ</p>
           </div>
         </div>
@@ -294,7 +296,7 @@
         
         <div class="md:col-span-7 space-y-4">
           <div class="flex items-center gap-2 text-purple-900 font-black">
-            <span class="text-2xl">📋</span>
+            <span class="text-2xl"><svg aria-hidden="true" class="mm-icon lucide lucide-clipboard-list" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><rect width="8" height="4" x="8" y="2" rx="1" ry="1" /><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" /><path d="M12 11h4" /><path d="M12 16h4" /><path d="M8 11h.01" /><path d="M8 16h.01" /></svg></span>
             <h4 class="text-base sm:text-lg font-playpen">ما هي القراءة التصويرية؟ تشبيه كشف النتيجة واسم "روان":</h4>
           </div>
 
@@ -303,7 +305,7 @@
           </p>
 
           <div class="p-4 bg-purple-50 rounded-2xl border border-purple-200 text-xs text-purple-950 font-bold space-y-1.5">
-            <p>❓ <strong>السؤال هنا:</strong> هل قرأت جميع أسماء الطلاب السابقة اسماً اسماً بتركيز وتأنٍ؟</p>
+            <p><svg aria-hidden="true" class="mm-icon lucide lucide-circle-help" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="12" r="10" /><path d="M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5" /><path d="M12 17h.01" /></svg> <strong>السؤال هنا:</strong> هل قرأت جميع أسماء الطلاب السابقة اسماً اسماً بتركيز وتأنٍ؟</p>
             <p class="text-slate-700 font-normal">
               بالتأكيد لا! لكن مخك وعينك قاما <strong>بتصوير الكشف ككاميرا رقمية</strong> حتى التقطت العين الكلمة المألوفة. هذا بالضبط هو جوهر <strong>القراءة التصويرية</strong>.
             </p>
@@ -311,7 +313,7 @@
         </div>
 
         <div class="md:col-span-5 bg-gradient-to-br from-purple-100 to-indigo-100 p-6 rounded-3xl border-2 border-purple-200 text-center space-y-3">
-          <div class="text-5xl">📸📄✨</div>
+          <div class="text-5xl"><svg aria-hidden="true" class="mm-icon lucide lucide-camera" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z" /><circle cx="12" cy="13" r="3" /></svg></div>
           <span class="block font-black text-purple-950 text-sm font-playpen">المسح الفوتوغرافي للدماغ</span>
           <p class="text-xs text-slate-600 leading-relaxed font-semibold">
             العقل الباطن يلتقط الصفحة بالكامل ويخزن تفاصيلها وأبعادها حتى لو لم يكن العقل الواعي يقرأ كل كلمة كلمة!
@@ -323,7 +325,7 @@
       <!-- كيفية تطبيق القراءة التصويرية على صفحات القرآن الكريم -->
       <div class="space-y-4">
         <h4 class="font-black text-slate-900 text-base font-playpen">
-          📖 كيف نطبق القراءة التصويرية عملياً على صفحات المصحف الشريف؟
+كيف نطبق القراءة التصويرية عملياً على صفحات المصحف الشريف؟
         </h4>
 
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs">
@@ -370,7 +372,7 @@
         <div class="flex items-center gap-3">
           <span class="w-10 h-10 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-xl font-black">3</span>
           <div>
-            <h3 class="text-xl font-black text-slate-900 font-playpen">جدول الحفظ الشامل: إدارة الحفظ والمراجعات الأسبوعية 📅📋</h3>
+            <h3 class="text-xl font-black text-slate-900 font-playpen">جدول الحفظ الشامل: إدارة الحفظ والمراجعات الأسبوعية</h3>
             <p class="text-xs text-slate-500 font-semibold">الأسئلة الثلاثة الجوهرية، تفكيك الأعمدة الستة، والنموذج التطبيقي النظيف بدون أي خلفيات أو علامات مائية</p>
           </div>
         </div>
@@ -380,7 +382,7 @@
       <!-- الأسئلة الثلاثة قبل البدء في الجدول -->
       <div class="p-5 bg-gradient-to-r from-teal-50 to-emerald-50 rounded-2xl border-2 border-emerald-200 space-y-3">
         <div class="flex items-center gap-2 text-emerald-950 font-black">
-          <span class="text-xl">❓</span>
+          <span class="text-xl"><svg aria-hidden="true" class="mm-icon lucide lucide-circle-help" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="12" r="10" /><path d="M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5" /><path d="M12 17h.01" /></svg></span>
           <h4 class="font-playpen text-sm sm:text-base">3 أسئلة مصيرية يجب أن تجيب عليها قبل ملء جدول الحفظ:</h4>
         </div>
 
@@ -410,7 +412,7 @@
         <div class="flex items-center justify-between flex-wrap gap-2">
           <div>
             <h4 class="font-black text-slate-900 text-base font-playpen flex items-center gap-2">
-              <span>📊</span>
+              <span><svg aria-hidden="true" class="mm-icon lucide lucide-chart-column" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M3 3v16a2 2 0 0 0 2 2h16" /><path d="M18 17V9" /><path d="M13 17V5" /><path d="M8 17v-3" /></svg></span>
               <span>النموذج التطبيقي لجدول الحفظ الأسبوعي (مثال واقعي معبأ بالكامل):</span>
             </h4>
             <p class="text-xs text-slate-500 font-semibold mt-0.5">
@@ -419,7 +421,7 @@
           </div>
 
           <button onclick="window.print()" class="no-print px-3.5 py-1.5 rounded-xl bg-purple-50 hover:bg-purple-100 text-purple-700 text-xs font-black transition flex items-center gap-1.5 border border-purple-200">
-            <span>🖨️ طباعة الجدول</span>
+            <span>طباعة الجدول</span>
           </button>
         </div>
 
@@ -514,7 +516,7 @@
                 <td class="p-3 bg-amber-100 text-amber-950">الجمعة</td>
                 <td class="p-3 font-mono">7 / 10</td>
                 <td class="p-3 bg-amber-100/80 text-rose-700 text-xs">
-                  🚫 لا يوجد حفظ جديد
+لا يوجد حفظ جديد
                 </td>
                 <td class="p-3 text-slate-700">الجزء 29 (مرتان)</td>
                 <td class="p-3 bg-amber-100/60 text-emerald-800 font-black">
@@ -534,7 +536,7 @@
 
       <!-- تفكيك أعمدة الجدول والشرح المنهجي لكل عمود -->
       <div class="space-y-3">
-        <h4 class="font-black text-slate-900 text-sm font-playpen">🔍 تفكيك أعمدة الجدول ووظيفة كل خانة:</h4>
+        <h4 class="font-black text-slate-900 text-sm font-playpen">تفكيك أعمدة الجدول ووظيفة كل خانة:</h4>
         
         <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs text-slate-700">
           
@@ -570,7 +572,7 @@
         <div class="flex items-center gap-3">
           <span class="w-10 h-10 rounded-2xl bg-purple-600 text-white flex items-center justify-center text-xl font-black">4</span>
           <div>
-            <h3 class="text-xl font-black text-slate-900 font-playpen">اختبار الاستيعاب السريع (5 أسئلة تفاعلية) 🎯🧠</h3>
+            <h3 class="text-xl font-black text-slate-900 font-playpen">اختبار الاستيعاب السريع (5 أسئلة تفاعلية)</h3>
             <p class="text-xs text-slate-500 font-semibold">تحقق فوراً من إتقانك لمفاهيم القراءة السريعة والتصويرية وجدول الحفظ</p>
           </div>
         </div>
@@ -582,7 +584,7 @@
         <!-- Question 1 -->
         <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
           <p class="font-bold text-slate-900 text-sm">
-            1️⃣ ما هو الفرق الجوهري بين "القراءة التعبدية" و "قراءة مراجعة وتثبيت المحفوظ" في القرآن؟
+            1 ما هو الفرق الجوهري بين "القراءة التعبدية" و "قراءة مراجعة وتثبيت المحفوظ" في القرآن؟
           </p>
           <div class="grid grid-cols-1 gap-2 text-xs">
             <button onclick="checkQuiz(1, this)" data-correct="false" class="q1-btn p-3 rounded-xl border border-slate-200 bg-white hover:bg-purple-50 text-right transition font-semibold">
@@ -600,7 +602,7 @@
         <!-- Question 2 -->
         <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
           <p class="font-bold text-slate-900 text-sm">
-            2️⃣ لماذا يُعتبر "النطق الصوتي أو الهمس" عائقاً رئيسياً أمام سرعة القراءة؟
+            2 لماذا يُعتبر "النطق الصوتي أو الهمس" عائقاً رئيسياً أمام سرعة القراءة؟
           </p>
           <div class="grid grid-cols-1 gap-2 text-xs">
             <button onclick="checkQuiz(2, this)" data-correct="true" class="q2-btn p-3 rounded-xl border border-slate-200 bg-white hover:bg-purple-50 text-right transition font-semibold">
@@ -618,7 +620,7 @@
         <!-- Question 3 -->
         <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
           <p class="font-bold text-slate-900 text-sm">
-            3️⃣ ما هو التشبيه الدقيق الذي يوضح فكرة "القراءة التصويرية"؟
+            3 ما هو التشبيه الدقيق الذي يوضح فكرة "القراءة التصويرية"؟
           </p>
           <div class="grid grid-cols-1 gap-2 text-xs">
             <button onclick="checkQuiz(3, this)" data-correct="false" class="q3-btn p-3 rounded-xl border border-slate-200 bg-white hover:bg-purple-50 text-right transition font-semibold">
@@ -636,7 +638,7 @@
         <!-- Question 4 -->
         <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
           <p class="font-bold text-slate-900 text-sm">
-            4️⃣ ما هي أهم قاعدة يجب الالتزام بها في يوم الجمعة في جدول الحفظ الأسبوعي؟
+            4 ما هي أهم قاعدة يجب الالتزام بها في يوم الجمعة في جدول الحفظ الأسبوعي؟
           </p>
           <div class="grid grid-cols-1 gap-2 text-xs">
             <button onclick="checkQuiz(4, this)" data-correct="false" class="q4-btn p-3 rounded-xl border border-slate-200 bg-white hover:bg-purple-50 text-right transition font-semibold">
@@ -654,7 +656,7 @@
         <!-- Question 5 -->
         <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
           <p class="font-bold text-slate-900 text-sm">
-            5️⃣ ما فائدة خانة "القراءة السريعة للجزء الجديد" في جدول الحفظ؟
+            5 ما فائدة خانة "القراءة السريعة للجزء الجديد" في جدول الحفظ؟
           </p>
           <div class="grid grid-cols-1 gap-2 text-xs">
             <button onclick="checkQuiz(5, this)" data-correct="false" class="q5-btn p-3 rounded-xl border border-slate-200 bg-white hover:bg-purple-50 text-right transition font-semibold">
@@ -673,7 +675,7 @@
 
       <!-- Quiz Congrats Banner -->
       <div id="quiz-congrats" class="hidden p-5 rounded-2xl bg-gradient-to-r from-emerald-500 to-teal-600 text-white text-center space-y-2 shadow-lg animate-bounce">
-        <span class="text-3xl">🎉🏆</span>
+        <span class="text-3xl"><svg aria-hidden="true" class="mm-icon lucide lucide-party-popper" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M10 2.015a3 3 0 0 1 .836 3.216" /><path d="M14.53 8.849c0-.798.37-1.596 1.755-1.596 1.126 0 1.855-.515 1.855-1.684C18.153 2.948 20.6 2 22 2" /><path d="M15 2h.01" /><path d="M21 16h.01" /><path d="M22 11.764a3 3 0 0 0-4.246.247" /><path d="M22 7h.01" /><path d="M3.828 15.828 8.13 20.13" /><path d="m5.46 11.462 7.001 7" /><path d="M6 3h.01" /><path d="M6.591 8.465a1 1 0 0 1 1.585-.249l7.595 7.454a1 1 0 0 1-.341 1.646l-12.134 4.68A1 1 0 0 1 2 20.713L6.54 8.579z" /></svg></span>
         <h4 class="font-black text-lg font-playpen">رائع جداً! لقد أتقنت محاور المحاضرة الحادية عشرة بالكامل</h4>
         <p class="text-xs text-emerald-100 font-semibold">مع القراءة السريعة والتصويرية والتنظيم الدقيق لجدول الحفظ، تمتلك الآن أقوى منظومة عملية لحراسة وتثبيت القرآن الكريم!</p>
       </div>
@@ -687,7 +689,7 @@
         <div class="flex items-center gap-3">
           <span class="w-10 h-10 rounded-2xl bg-indigo-700 text-white flex items-center justify-center text-xl font-black">5</span>
           <div>
-            <h3 class="text-xl font-black text-indigo-950 font-playpen">الواجب العملي الشامل للمحاضرة الحادية عشرة 📝🔥</h3>
+            <h3 class="text-xl font-black text-indigo-950 font-playpen">الواجب العملي الشامل للمحاضرة الحادية عشرة</h3>
             <p class="text-xs text-slate-600 font-semibold">التطبيق المباشر على جدول الحفظ، وتحدي الـ 5 دقائق، والتصوير اليومي</p>
           </div>
         </div>
@@ -699,7 +701,7 @@
         <!-- التكليف المباشر للمحاضرة 11 -->
         <div class="p-5 bg-white/90 backdrop-blur-sm rounded-2xl border-2 border-indigo-300 space-y-3">
           <span class="text-xs font-black text-indigo-950 block font-playpen text-sm">
-            ⭐ أولاً: تكليف المحاضرة الحادية عشرة الأساسي:
+أولاً: تكليف المحاضرة الحادية عشرة الأساسي:
           </span>
 
           <div class="space-y-3 text-xs text-slate-700 leading-relaxed font-semibold">
@@ -710,12 +712,12 @@
             </div>
 
             <div class="p-3 bg-blue-50 rounded-xl border border-blue-200 space-y-1 text-blue-950 font-bold">
-              <strong class="block text-sm">⚡ 2. تمرين القراءة السريعة بالمؤشر (5 دقائق يومياً):</strong>
+              <strong class="block text-sm">2. تمرين القراءة السريعة بالمؤشر (5 دقائق يومياً):</strong>
               <p>تشغيل المؤقت لمدة 5 دقائق يومياً، والقراءة السريعة بالأصبع على أجزاء محفوظة سابقاً دون نطق باللسان، وتدوين عدد الصفحات المنجزة يومياً لملاحظة تصاعد السرعة.</p>
             </div>
 
             <div class="p-3 bg-purple-50 rounded-xl border border-purple-200 space-y-1">
-              <strong class="text-purple-950 block">📸 3. تمرين القراءة التصويرية على جزء كامل:</strong>
+              <strong class="text-purple-950 block">3. تمرين القراءة التصويرية على جزء كامل:</strong>
               <p>تقليب صفحات جزء كامل وتصوير كل صفحة بالعينين مسحاً شاملاً من الأعلى للأسفل دون الاسترسال في التسميع، مع قياس الزمن المستغرق لتصفح الجزء.</p>
             </div>
 
@@ -724,31 +726,31 @@
 
         <!-- مجمع التمارين السابقة -->
         <div class="p-4 bg-white/80 backdrop-blur-sm rounded-2xl border border-purple-200 space-y-3">
-          <span class="text-xs font-black text-purple-900 block">⭐ ثانياً: الاستمرار اليومي في مجمع التمارين التراكمية لتنشيط خلايا الدماغ:</span>
+          <span class="text-xs font-black text-purple-900 block">ثانياً: الاستمرار اليومي في مجمع التمارين التراكمية لتنشيط خلايا الدماغ:</span>
           
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 text-xs text-slate-700 font-bold">
             <div class="p-2.5 bg-purple-50/70 rounded-xl border border-purple-100 flex items-center gap-2">
-              <span>🫁</span>
+              <span><svg aria-hidden="true" class="mm-icon lucide lucide-wind" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M12.8 19.6A2 2 0 1 0 14 16H2" /><path d="M17.5 8a2.5 2.5 0 1 1 2 4H2" /><path d="M9.8 4.4A2 2 0 1 1 11 8H2" /></svg></span>
               <span>1. تمرين التنفس التبادلي (4-4-4).</span>
             </div>
             <div class="p-2.5 bg-purple-50/70 rounded-xl border border-purple-100 flex items-center gap-2">
-              <span>🎨</span>
+              <span><svg aria-hidden="true" class="mm-icon lucide lucide-palette" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z" /><circle cx="13.5" cy="6.5" r=".5" fill="currentColor" /><circle cx="17.5" cy="10.5" r=".5" fill="currentColor" /><circle cx="6.5" cy="12.5" r=".5" fill="currentColor" /><circle cx="8.5" cy="7.5" r=".5" fill="currentColor" /></svg></span>
               <span>2. الرسم والتلوين باليدين معاً.</span>
             </div>
             <div class="p-2.5 bg-purple-50/70 rounded-xl border border-purple-100 flex items-center gap-2">
-              <span>✍️</span>
+              <span><svg aria-hidden="true" class="mm-icon lucide lucide-pen-line" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M13 21h8" /><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" /></svg></span>
               <span>3. الكتابة باليدين معاً في آن واحد.</span>
             </div>
             <div class="p-2.5 bg-purple-50/70 rounded-xl border border-purple-100 flex items-center gap-2">
-              <span>🔄</span>
+              <span><svg aria-hidden="true" class="mm-icon lucide lucide-refresh-cw" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" /><path d="M21 3v5h-5" /><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" /><path d="M8 16H3v5" /></svg></span>
               <span>4. القراءة المعكوسة وعد الكلمات سطراً بسطر.</span>
             </div>
             <div class="p-2.5 bg-purple-50/70 rounded-xl border border-purple-100 flex items-center gap-2">
-              <span>🖐️</span>
+              <span><svg aria-hidden="true" class="mm-icon lucide lucide-hand" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M18 11V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2" /><path d="M14 10V4a2 2 0 0 0-2-2 2 2 0 0 0-2 2v2" /><path d="M10 10.5V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2v8" /><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15" /></svg></span>
               <span>5. تمارين الأصابع واليد الخمسة.</span>
             </div>
             <div class="p-2.5 bg-purple-50/70 rounded-xl border border-purple-100 flex items-center gap-2">
-              <span>👁️</span>
+              <span><svg aria-hidden="true" class="mm-icon lucide lucide-eye" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0" /><circle cx="12" cy="12" r="3" /></svg></span>
               <span>6. تمارين توسيع مجال الرؤية الأربعة (8 دقائق).</span>
             </div>
           </div>
@@ -758,7 +760,7 @@
 
       <!-- بطاقة تشجيعية ختامية -->
       <div class="p-5 rounded-2xl bg-gradient-to-r from-blue-700 via-indigo-700 to-purple-800 text-white text-center space-y-2 shadow-md">
-        <span class="text-2xl">🌟⚡📅</span>
+        <span class="text-2xl"><svg aria-hidden="true" class="mm-icon lucide lucide-star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg></span>
         <h4 class="font-black text-base font-playpen">الانضباط مع جدول الحفظ والقراءة السريعة يصنع المعجزات في تثبيت القرآن!</h4>
         <p class="text-xs text-blue-100 font-medium">الالتزام الصغير اليومي المنتظم والمراجعة الذكية وفق منحنى النسيان هي السر الحقيقي لحفاظ كتاب الله المتقنين.</p>
       </div>
@@ -772,7 +774,7 @@
       </a>
 
       <a href="index.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-blue-50 text-blue-800 font-black hover:bg-blue-100 transition">
-        <span>فهرس الكورس الرئيسي 📚</span>
+        <span>فهرس الكورس الرئيسي</span>
       </a>
 
       <a href="lecture12.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-black text-sm shadow-md hover:shadow-lg transition">
@@ -803,7 +805,7 @@
 
       if (!isTimerRunning) {
         isTimerRunning = true;
-        btn.textContent = '⏸️ إيقاف مؤقت';
+        btn.textContent = ' إيقاف مؤقت';
         btn.classList.remove('bg-emerald-500', 'hover:bg-emerald-600');
         btn.classList.add('bg-amber-500', 'hover:bg-amber-600');
         status.textContent = 'المؤقت يعمل.. انطلق في القراءة السريعة!';
@@ -815,9 +817,9 @@
           } else {
             clearInterval(timerInterval);
             isTimerRunning = false;
-            btn.textContent = '🎉 اكتمل التحدي!';
+            btn.textContent = ' اكتمل التحدي!';
             btn.disabled = true;
-            status.textContent = 'انتهت الـ 5 دقائق! سجّل عدد الصفحات المنجزة الآن 🚀';
+            status.textContent = 'انتهت الـ 5 دقائق! سجّل عدد الصفحات المنجزة الآن ';
             if (typeof confetti === 'function') {
               confetti({ particleCount: 80, spread: 60, origin: { y: 0.7 } });
             }
@@ -826,7 +828,7 @@
       } else {
         isTimerRunning = false;
         clearInterval(timerInterval);
-        btn.textContent = '▶️ استئناف';
+        btn.textContent = ' استئناف';
         btn.classList.remove('bg-amber-500', 'hover:bg-amber-600');
         btn.classList.add('bg-emerald-500', 'hover:bg-emerald-600');
         status.textContent = 'المؤقت متوقف مؤقتاً';
@@ -843,7 +845,7 @@
 
       display.textContent = formatTime(timerDuration);
       btn.disabled = false;
-      btn.textContent = '▶️ ابدأ المؤقت';
+      btn.textContent = ' ابدأ المؤقت';
       btn.classList.remove('bg-amber-500', 'hover:bg-amber-600');
       btn.classList.add('bg-emerald-500', 'hover:bg-emerald-600');
       status.textContent = 'جاهز للبدء...';

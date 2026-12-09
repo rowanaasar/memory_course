@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>المحاضرة الخامسة: التلقين، أساسيات ما بعد الحفظ، الرابط اللفظي، أساسيات أثناء الحفظ</title>
   
-  <!-- Google Fonts: Alexandria & Playpen Sans Arabic -->
+  <!-- Google Fonts: Alexandria (headings) & IBM Plex Sans Arabic (body) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700;800;900&family=Playpen+Sans+Arabic:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
   
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -19,9 +19,9 @@
         extend: {
           fontFamily: {
             alexandria: ['Alexandria', 'sans-serif'],
-            playpen: ['Playpen Sans Arabic', 'cursive', 'sans-serif'],
-            cairo: ['Alexandria', 'sans-serif'],
-            amiri: ['Playpen Sans Arabic', 'cursive', 'sans-serif'],
+            playpen: ['Alexandria', 'sans-serif'],
+            cairo: ['IBM Plex Sans Arabic', 'Alexandria', 'sans-serif'],
+            amiri: ['Alexandria', 'sans-serif'],
           },
           colors: {
             brand: {
@@ -44,6 +44,8 @@
   <!-- Canvas Confetti -->
   <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
   <link rel="stylesheet" href="style.css">
+  <script src="theme.js"></script>
+  <script src="auth.js"></script>
 </head>
 <body class="bg-[#F8FAFC] text-slate-800 font-cairo antialiased selection:bg-purple-200 selection:text-purple-900 pb-24">
 
@@ -67,7 +69,7 @@
       <!-- Quick Actions -->
       <div class="flex items-center gap-2 sm:gap-3">
         <a href="#quiz-section" class="px-3.5 py-2 rounded-xl bg-purple-50 text-purple-700 hover:bg-purple-100 text-xs font-black transition flex items-center gap-1.5">
-          <span>🎯 التحدي النهائي</span>
+          <span>التحدي النهائي</span>
         </a>
         <a href="lecture4.html" class="p-2.5 rounded-xl bg-slate-100 text-slate-600 hover:bg-slate-200 transition text-xs font-bold" title="المحاضرة السابقة">
           <span>← المحاضرة 4</span>
@@ -86,7 +88,7 @@
       
       <div class="relative z-10 space-y-4 max-w-3xl">
         <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/20 backdrop-blur-md text-xs font-black">
-          <span>🌟 المحاضرة الخامسة</span>
+          <span>المحاضرة الخامسة</span>
           <span>•</span>
           <span>المحاور الأساسية الـ 4</span>
         </div>
@@ -100,28 +102,28 @@
         <!-- 4 Exact Pillars Pills -->
         <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-2 pt-2 text-xs font-bold">
           <div class="bg-white/15 backdrop-blur-sm p-3 rounded-2xl border border-white/20 text-center">
-            1️⃣ مراجعة التليين وما قبله
+            1 مراجعة التليين وما قبله
           </div>
           <div class="bg-white/15 backdrop-blur-sm p-3 rounded-2xl border border-white/20 text-center">
-            2️⃣ أساسيات أثناء الحفظ
+            2 أساسيات أثناء الحفظ
           </div>
           <div class="bg-white/15 backdrop-blur-sm p-3 rounded-2xl border border-white/20 text-center">
-            3️⃣ أساسيات ما بعد الحفظ
+            3 أساسيات ما بعد الحفظ
           </div>
           <div class="bg-white/15 backdrop-blur-sm p-3 rounded-2xl border border-white/20 text-center">
-            4️⃣ الرابط اللفظي (صفحة 8)
+            4 الرابط اللفظي (صفحة 8)
           </div>
         </div>
       </div>
     </div>
 
-    <!-- 1️⃣ المحور الأول: مراجعة أساسيات ما قبل الحفظ وخطوات التليين -->
+    <!-- 1 المحور الأول: مراجعة أساسيات ما قبل الحفظ وخطوات التليين -->
     <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-8">
       
       <div class="flex items-center gap-3 border-b border-slate-100 pb-4">
         <span class="w-10 h-10 rounded-2xl bg-indigo-600 text-white flex items-center justify-center font-black text-lg shadow-md shadow-indigo-500/20">1</span>
         <div>
-          <h3 class="text-2xl font-black text-slate-900">مراجعة أساسيات ما قبل الحفظ والتليين 🧠🚪</h3>
+          <h3 class="text-2xl font-black text-slate-900">مراجعة أساسيات ما قبل الحفظ والتليين</h3>
           <p class="text-xs text-slate-500 font-semibold">استذكار لأهم قواعد التهيئة التي درسناها في المحاضرة الرابعة قبل فتح المصحف</p>
         </div>
       </div>
@@ -129,38 +131,38 @@
       <!-- 1.1 أساسيات ما قبل الحفظ الخمسة -->
       <div class="space-y-4">
         <h4 class="text-lg font-black text-slate-800 flex items-center gap-2">
-          <span>📌</span>
+          <span><svg aria-hidden="true" class="mm-icon lucide lucide-pin" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 17v5" /><path d="M9 10.76a2 2 0 0 1-1.11 1.79l-1.78.9A2 2 0 0 0 5 15.24V16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-.76a2 2 0 0 0-1.11-1.79l-1.78-.9A2 2 0 0 1 15 10.76V7a1 1 0 0 1 1-1 2 2 0 0 0 0-4H8a2 2 0 0 0 0 4 1 1 0 0 1 1 1z" /></svg></span>
           <span>أولاً: الخمس نقاط الأساسية لما قبل الحفظ:</span>
         </h4>
 
         <div class="grid grid-cols-1 md:grid-cols-5 gap-3 text-center sm:text-right">
           
           <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
-            <span class="text-2xl block">🛋️</span>
+            <span class="text-2xl block"><svg aria-hidden="true" class="mm-icon lucide lucide-sofa" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M20 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v3" /><path d="M2 16a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v1.5a.5.5 0 0 1-.5.5h-11a.5.5 0 0 1-.5-.5V11a2 2 0 0 0-4 0z" /><path d="M4 18v2" /><path d="M20 18v2" /><path d="M12 4v9" /></svg></span>
             <span class="text-xs font-black text-slate-800 block">1. المكان المجهز</span>
             <p class="text-[11px] text-slate-600">إضاءة مريحة، هدوء تام، جلسة مستقيمة، وعزل المشتتات كالهاتف والشاشات.</p>
           </div>
 
           <div class="p-4 rounded-2xl bg-purple-50 border border-purple-200 space-y-2">
-            <span class="text-2xl block">🤲</span>
+            <span class="text-2xl block"><svg aria-hidden="true" class="mm-icon lucide lucide-hand-heart" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M11 14h2a2 2 0 0 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 16" /><path d="m14.45 13.39 5.05-4.694C20.196 8 21 6.85 21 5.75a2.75 2.75 0 0 0-4.797-1.837.276.276 0 0 1-.406 0A2.75 2.75 0 0 0 11 5.75c0 1.2.802 2.248 1.5 2.946L16 11.95" /><path d="m2 15 6 6" /><path d="m7 20 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a1 1 0 0 0-2.75-2.91" /></svg></span>
             <span class="text-xs font-black text-purple-900 block">2. طلب العون والنية</span>
             <p class="text-[11px] text-purple-800">استحضار نية صادقة تنشط <strong>36 رابطاً عصبياً</strong> حسياً ووجدانياً في الدماغ.</p>
           </div>
 
           <div class="p-4 rounded-2xl bg-blue-50 border border-blue-200 space-y-2">
-            <span class="text-2xl block">🎯</span>
+            <span class="text-2xl block"><svg aria-hidden="true" class="mm-icon lucide lucide-target" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="12" r="10" /><circle cx="12" cy="12" r="6" /><circle cx="12" cy="12" r="2" /></svg></span>
             <span class="text-xs font-black text-blue-900 block">3. التوجيه الإيجابي</span>
             <p class="text-[11px] text-blue-800">توجيه صريح للعقل الباطن: "سأحفظ بتركيز تام وسرعة، وعقلي قادر على التثبيت".</p>
           </div>
 
           <div class="p-4 rounded-2xl bg-amber-50 border border-amber-200 space-y-2">
-            <span class="text-2xl block">📐</span>
+            <span class="text-2xl block"><svg aria-hidden="true" class="mm-icon lucide lucide-ruler" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z" /><path d="m14.5 12.5 2-2" /><path d="m11.5 9.5 2-2" /><path d="m8.5 6.5 2-2" /><path d="m17.5 15.5 2-2" /></svg></span>
             <span class="text-xs font-black text-amber-900 block">4. اليقين الرياضي</span>
             <p class="text-[11px] text-amber-800">استحضار معادلة: الصفحة 15 سطراً، كل سطر دقيقة، إذن الصفحة في 15 دقيقة فقط.</p>
           </div>
 
           <div class="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 space-y-2">
-            <span class="text-2xl block">🌱</span>
+            <span class="text-2xl block"><svg aria-hidden="true" class="mm-icon lucide lucide-sprout" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M14 9.536V7a4 4 0 0 1 4-4h1.5a.5.5 0 0 1 .5.5V5a4 4 0 0 1-4 4 4 4 0 0 0-4 4c0 2 1 3 1 5a5 5 0 0 1-1 3" /><path d="M4 9a5 5 0 0 1 8 4 5 5 0 0 1-8-4" /><path d="M5 21h14" /></svg></span>
             <span class="text-xs font-black text-emerald-900 block">5. خطوة التليين</span>
             <p class="text-[11px] text-emerald-800">إحماء الدماغ وتهيئة النص بالخطوات الخمس قبل محاولة الحفظ المباشر.</p>
           </div>
@@ -171,7 +173,7 @@
       <!-- 1.2 خطوات التليين الخمسة -->
       <div class="p-6 rounded-3xl bg-gradient-to-br from-emerald-50 via-teal-50 to-white border-2 border-emerald-200 space-y-4">
         <h4 class="text-lg font-black text-emerald-950 flex items-center gap-2">
-          <span>✨</span>
+          <span><svg aria-hidden="true" class="mm-icon lucide lucide-sparkles" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /><path d="M20 2v4" /><path d="M22 4h-4" /><circle cx="4" cy="20" r="2" /></svg></span>
           <span>ثانياً: الخطوات الخمس للتليين (Brain Softening / Warm-up):</span>
         </h4>
         <p class="text-xs text-slate-600 font-medium leading-relaxed">
@@ -213,13 +215,13 @@
 
     </section>
 
-    <!-- 2️⃣ المحور الثاني: أساسيات أثناء الحفظ -->
+    <!-- 2 المحور الثاني: أساسيات أثناء الحفظ -->
     <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-8">
       
       <div class="flex items-center gap-3 border-b border-slate-100 pb-4">
         <span class="w-10 h-10 rounded-2xl bg-blue-600 text-white flex items-center justify-center font-black text-lg shadow-md shadow-blue-500/20">2</span>
         <div>
-          <h3 class="text-2xl font-black text-slate-900">أساسيات أثناء الحفظ (التقنية العصبية للحفظ المتقن) ⚡👁️</h3>
+          <h3 class="text-2xl font-black text-slate-900">أساسيات أثناء الحفظ (التقنية العصبية للحفظ المتقن)</h3>
           <p class="text-xs text-slate-500 font-semibold">كيف يتعامل دماغك مع الكلمات والآيات أثناء جلسة الحفظ الفعلية</p>
         </div>
       </div>
@@ -228,7 +230,7 @@
       <div class="p-6 rounded-3xl bg-slate-50 border-2 border-slate-200 space-y-4">
         <div class="flex items-center gap-3">
           <span class="w-9 h-9 rounded-xl bg-blue-600 text-white flex items-center justify-center font-black text-sm">أ</span>
-          <h4 class="text-lg font-black text-slate-900">القراءة بالعينين فقط (بدون صوت في البداية) 👁️❌🔊</h4>
+          <h4 class="text-lg font-black text-slate-900">القراءة بالعينين فقط (بدون صوت في البداية)</h4>
         </div>
         
         <p class="text-xs sm:text-sm text-slate-700 leading-relaxed font-medium">
@@ -238,7 +240,7 @@
         <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
           <div class="p-4 rounded-2xl bg-white border border-slate-200 space-y-2">
             <span class="text-xs font-black text-indigo-700 flex items-center gap-1.5">
-              <span>🎯</span>
+              <span><svg aria-hidden="true" class="mm-icon lucide lucide-target" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="12" r="10" /><circle cx="12" cy="12" r="6" /><circle cx="12" cy="12" r="2" /></svg></span>
               <span>تفعيل الإدخال البصري الصرف (Visual Input):</span>
             </span>
             <p class="text-xs text-slate-600 leading-relaxed">
@@ -248,7 +250,7 @@
 
           <div class="p-4 rounded-2xl bg-rose-50 border border-rose-200 space-y-2">
             <span class="text-xs font-black text-rose-800 flex items-center gap-1.5">
-              <span>⚠️</span>
+              <span><svg aria-hidden="true" class="mm-icon lucide lucide-triangle-alert" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3" /><path d="M12 9v4" /><path d="M12 17h.01" /></svg></span>
               <span>لماذا نتجنب الصوت في بداية الحفظ؟</span>
             </span>
             <p class="text-xs text-rose-700 leading-relaxed">
@@ -262,7 +264,7 @@
       <div class="p-6 rounded-3xl bg-gradient-to-br from-indigo-50/70 to-white border-2 border-indigo-200 space-y-4">
         <div class="flex items-center gap-3">
           <span class="w-9 h-9 rounded-xl bg-indigo-600 text-white flex items-center justify-center font-black text-sm">ب</span>
-          <h4 class="text-lg font-black text-slate-900">التعامل مع حجم الآيات: الآية القصيرة vs الآية الكبيرة 📏</h4>
+          <h4 class="text-lg font-black text-slate-900">التعامل مع حجم الآيات: الآية القصيرة vs الآية الكبيرة</h4>
         </div>
 
         <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
@@ -277,7 +279,7 @@
               <span class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-900 text-xs font-black">الآية القصيرة</span>
               <span class="text-xs font-bold text-slate-400">أقل من سطرين</span>
             </div>
-            <h5 class="text-base font-black text-slate-900">تُحفظ كوحدة واحدة متكاملة ✨</h5>
+            <h5 class="text-base font-black text-slate-900">تُحفظ كوحدة واحدة متكاملة</h5>
             <p class="text-xs text-slate-600 leading-relaxed">
               تُنظر إليها العين ككتلة واحدة، تُقرأ بالعين مراراً حتى تُطبع في الذهن، ثم تُسمّع مباشرة كاملة دون تجزئة.
             </p>
@@ -289,7 +291,7 @@
               <span class="px-3 py-1 rounded-full bg-purple-100 text-purple-900 text-xs font-black">الآية الكبيرة</span>
               <span class="text-xs font-bold text-slate-400">أكبر من سطرين</span>
             </div>
-            <h5 class="text-base font-black text-slate-900">طريقة التجزئة والجمع التراكمي 🧩</h5>
+            <h5 class="text-base font-black text-slate-900">طريقة التجزئة والجمع التراكمي</h5>
             <div class="space-y-1 text-xs text-slate-600 leading-relaxed">
               <p>1. نحدد <strong>مواضع الوقف</strong> في الآية.</p>
               <p>2. نحفظ الجزء الأول حتى الوقف الأول بالعين.</p>
@@ -305,7 +307,7 @@
       <div class="p-6 rounded-3xl bg-amber-50/70 border-2 border-amber-200 space-y-3">
         <div class="flex items-center gap-3">
           <span class="w-9 h-9 rounded-xl bg-amber-600 text-white flex items-center justify-center font-black text-sm">ج</span>
-          <h4 class="text-lg font-black text-slate-900">مرحلة التسميع: التسميع بصوت مسموع 📢🎧</h4>
+          <h4 class="text-lg font-black text-slate-900">مرحلة التسميع: التسميع بصوت مسموع</h4>
         </div>
         <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
           بعد الانتهاء من تخزين الآية بصرياً بالعينين، ننتقل فوراً إلى التسميع: <strong>وهنا يجب أن نُسمّع بصوت واضح مسموع!</strong><br>
@@ -317,7 +319,7 @@
       <div class="p-6 sm:p-7 rounded-3xl bg-gradient-to-br from-rose-50 via-pink-50 to-white border-2 border-rose-200 space-y-4">
         <div class="flex items-center gap-3">
           <span class="w-9 h-9 rounded-xl bg-rose-600 text-white flex items-center justify-center font-black text-sm">د</span>
-          <h4 class="text-lg font-black text-slate-900">ماذا أفعل عندما أنسى كلمة أثناء التسميع؟ 🤔💡</h4>
+          <h4 class="text-lg font-black text-slate-900">ماذا أفعل عندما أنسى كلمة أثناء التسميع؟</h4>
         </div>
         
         <p class="text-xs sm:text-sm text-slate-700 leading-relaxed font-semibold">
@@ -328,7 +330,7 @@
           
           <!-- الخطوة 1: العصف الذهني -->
           <div class="p-4 rounded-2xl bg-white border border-rose-200 space-y-2 shadow-sm">
-            <span class="text-2xl block">🌪️</span>
+            <span class="text-2xl block"><svg aria-hidden="true" class="mm-icon lucide lucide-tornado" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M21 4H3" /><path d="M18 8H6" /><path d="M19 12H9" /><path d="M16 16h-6" /><path d="M11 20H9" /></svg></span>
             <h5 class="text-sm font-black text-rose-900">1. العصف الذهني (Brainstorming)</h5>
             <p class="text-xs text-slate-600 leading-relaxed">
               <strong>ما هو العصف الذهني؟</strong> هو محاولة التذكر واستخدام عدة طرق وزوايا لاستدعاء المعلومة من خلايا الذاكرة وإعطاء المخ مهلة للتنقيب.
@@ -337,7 +339,7 @@
 
           <!-- الخطوة 2: التذكر بالفهم والمعنى -->
           <div class="p-4 rounded-2xl bg-white border border-rose-200 space-y-2 shadow-sm">
-            <span class="text-2xl block">💡</span>
+            <span class="text-2xl block"><svg aria-hidden="true" class="mm-icon lucide lucide-lightbulb" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" /><path d="M9 18h6" /><path d="M10 22h4" /></svg></span>
             <h5 class="text-sm font-black text-rose-900">2. التذكر بالفهم والمعنى</h5>
             <p class="text-xs text-slate-600 leading-relaxed">
               استرجع خطوة <strong>التليين والتفسير</strong> التي قمت بها مسبقاً؛ ما هو السياق؟ ما هي الكلمة المنطقية التي تكمل هذا المعنى القرآني العظيم؟
@@ -346,7 +348,7 @@
 
           <!-- الخطوة 3: تغميض العينين -->
           <div class="p-4 rounded-2xl bg-white border border-rose-200 space-y-2 shadow-sm">
-            <span class="text-2xl block">🙈</span>
+            <span class="text-2xl block"><svg aria-hidden="true" class="mm-icon lucide lucide-eye-off" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1 0 .696 10.8 10.8 0 0 1-1.444 2.49" /><path d="M14.084 14.158a3 3 0 0 1-4.242-4.242" /><path d="M17.479 17.499a10.75 10.75 0 0 1-15.417-5.151 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.446-5.143" /><path d="m2 2 20 20" /></svg></span>
             <h5 class="text-sm font-black text-rose-900">3. إغلاق العينين وتخيل الصفحة</h5>
             <p class="text-xs text-slate-600 leading-relaxed">
               غمّض عينيك وحاول استحضار <strong>الصورة الذهنية للصفحة</strong>؛ أين كان موضع الكلمة؟ في أول السطر أم وسطه؟ شكل رسمها ولونها الذهني.
@@ -359,13 +361,13 @@
 
     </section>
 
-    <!-- 3️⃣ المحور الثالث: أساسيات ما بعد الحفظ (منحنى النسيان والمراجعات الست) -->
+    <!-- 3 المحور الثالث: أساسيات ما بعد الحفظ (منحنى النسيان والمراجعات الست) -->
     <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-8">
       
       <div class="flex items-center gap-3 border-b border-slate-100 pb-4">
         <span class="w-10 h-10 rounded-2xl bg-purple-600 text-white flex items-center justify-center font-black text-lg shadow-md shadow-purple-500/20">3</span>
         <div>
-          <h3 class="text-2xl font-black text-slate-900">أساسيات ما بعد الحفظ: منحنى النسيان والمراجعات الست 📉⏰</h3>
+          <h3 class="text-2xl font-black text-slate-900">أساسيات ما بعد الحفظ: منحنى النسيان والمراجعات الست</h3>
           <p class="text-xs text-slate-500 font-semibold">كيف تنقل ما حفظته من الذاكرة قصيرة المدى إلى الذاكرة الدائمة طويلة المدى مدى الحياة</p>
         </div>
       </div>
@@ -375,7 +377,7 @@
         
         <div class="lg:col-span-7 space-y-4">
           <h4 class="text-lg font-black text-slate-800 flex items-center gap-2">
-            <span>📉</span>
+            <span><svg aria-hidden="true" class="mm-icon lucide lucide-trending-down" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M16 17h6v-6" /><path d="m22 17-8.5-8.5-5 5L2 7" /></svg></span>
             <span>ما هو منحنى النسيان (Forgetting Curve)؟</span>
           </h4>
           
@@ -396,7 +398,7 @@
         <!-- كروت معدلات فقدان الذاكرة للشخص الطبيعي -->
         <div class="lg:col-span-5 bg-gradient-to-br from-slate-900 to-indigo-950 text-white p-5 rounded-3xl space-y-3 shadow-lg">
           <span class="text-amber-300 text-xs font-black uppercase tracking-wider block text-center">
-            ⚠️ معدلات الفقدان للشخص الطبيعي (بلا مراجعة):
+معدلات الفقدان للشخص الطبيعي (بلا مراجعة):
           </span>
 
           <div class="space-y-2 text-xs font-bold">
@@ -414,7 +416,7 @@
             </div>
             <div class="p-2.5 rounded-xl bg-rose-500/20 border border-rose-400/30 flex items-center justify-between text-rose-300">
               <span>بعد أسبوع واحد:</span>
-              <span class="font-mono text-sm font-black">يفقد 100% (بقاء 0%) ❌</span>
+              <span class="font-mono text-sm font-black">يفقد 100% (بقاء 0%)</span>
             </div>
           </div>
         </div>
@@ -424,7 +426,7 @@
       <!-- جدول المراجعات الست للقضاء على النسيان -->
       <div class="space-y-4">
         <div class="p-4 rounded-2xl bg-emerald-50 border border-emerald-300 text-xs sm:text-sm text-emerald-950 font-bold">
-          💡 <strong>القاعدة الذهبية:</strong> بما أن المخ يفقد 50% في أول ساعة، <strong>فلا يجوز أبداً أن تمر أول ساعة دون مراجعة!</strong> إليك جدول المراجعات الست المنقذة للذاكرة:
+          <svg aria-hidden="true" class="mm-icon lucide lucide-lightbulb" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" /><path d="M9 18h6" /><path d="M10 22h4" /></svg> <strong>القاعدة الذهبية:</strong> بما أن المخ يفقد 50% في أول ساعة، <strong>فلا يجوز أبداً أن تمر أول ساعة دون مراجعة!</strong> إليك جدول المراجعات الست المنقذة للذاكرة:
         </div>
 
         <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-3 text-center">
@@ -473,13 +475,13 @@
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
           <div>
             <h4 class="text-base font-black text-purple-950 flex items-center gap-2">
-              <span>📅</span>
+              <span><svg aria-hidden="true" class="mm-icon lucide lucide-calendar" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M8 2v3" /><path d="M16 2v3" /><rect x="3" y="3" width="18" height="18" rx="2" /><path d="M3 9h18" /></svg></span>
               <span>حاسبة جدول المراجعات الست الذكية:</span>
             </h4>
             <p class="text-xs text-slate-500">احسب مواعيد مراجعاتك الست تلقائياً من لحظة الحفظ الحالية</p>
           </div>
           <button onclick="calculateReviewsNow()" class="px-4 py-2 bg-purple-600 hover:bg-purple-700 text-white text-xs font-black rounded-xl shadow-sm transition">
-            احسب المواعيد الآن ⚡
+            احسب المواعيد الآن
           </button>
         </div>
 
@@ -514,14 +516,14 @@
       <!-- ملحوظة القرآن وتمارين التركيز -->
       <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs font-semibold">
         <div class="p-4 rounded-2xl bg-indigo-50 border border-indigo-200 text-indigo-950 space-y-1">
-          <span class="font-black text-indigo-900 block text-sm">📖 ملحوظة هامة حول القرآن الكريم:</span>
+          <span class="font-black text-indigo-900 block text-sm">ملحوظة هامة حول القرآن الكريم:</span>
           <p class="leading-relaxed">
             القرآن الكريم يحتاج لجدول منظم لمزامنة مراجعة القديم مع حفظ الجديد، وهذا ما سننسقه ونحدده بالتفصيل في المحاضرات القادمة لتمكينك من الحفظ والمراجعة معاً بلا تشتت.
           </p>
         </div>
 
         <div class="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-950 space-y-1">
-          <span class="font-black text-emerald-900 block text-sm">🎯 سر تمارين التركيز اليومية:</span>
+          <span class="font-black text-emerald-900 block text-sm">سر تمارين التركيز اليومية:</span>
           <p class="leading-relaxed">
             الاستمرار اليومي على تمارين التركيز يرفع كفاءة الدماغ العصبية، مما يضاعف سرعة حفظك ويقلل معدل النسيان الطبيعي للمعلومات إلى أدنى حد!
           </p>
@@ -530,13 +532,13 @@
 
     </section>
 
-    <!-- 4️⃣ المحور الرابع: الرابط اللفظي في القرآن الكريم (سورة البقرة صفحة 8) -->
+    <!-- 4 المحور الرابع: الرابط اللفظي في القرآن الكريم (سورة البقرة صفحة 8) -->
     <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-8">
       
       <div class="flex items-center gap-3 border-b border-slate-100 pb-4">
         <span class="w-10 h-10 rounded-2xl bg-emerald-600 text-white flex items-center justify-center font-black text-lg shadow-md shadow-emerald-500/20">4</span>
         <div>
-          <h3 class="text-2xl font-black text-slate-900">الرابط اللفظي في القرآن الكريم (سورة البقرة صفحة 8) 📖🔗</h3>
+          <h3 class="text-2xl font-black text-slate-900">الرابط اللفظي في القرآن الكريم (سورة البقرة صفحة 8)</h3>
           <p class="text-xs text-slate-500 font-semibold">كيف ترتبط الآيات التسع بنمط لفظي إيقاعي يرسخ الصفحة في دقائق معدودة</p>
         </div>
       </div>
@@ -544,7 +546,7 @@
       <!-- متى نلجأ للرابط اللفظي؟ -->
       <div class="p-5 rounded-2xl bg-emerald-50/70 border border-emerald-200 space-y-2 text-xs sm:text-sm text-slate-700 leading-relaxed">
         <h4 class="font-black text-emerald-900 text-base flex items-center gap-2">
-          <span>🔗</span>
+          <span><svg aria-hidden="true" class="mm-icon lucide lucide-link" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" /><path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" /><path d="m9 15 6-6" /></svg></span>
           <span>متى نلجأ للرابط اللفظي بدلاً من الرابط الموضوعي؟</span>
         </h4>
         <p>
@@ -555,7 +557,7 @@
           <li><strong>أو تكون الصفحة كلها تدور حول قصة واحدة أو موضوع ممتد:</strong> وتحتوي على مفاتيح لفظية وروابط تكرار جلية.</li>
         </ul>
         <p class="font-bold text-emerald-900 pt-1">
-          👈 هنا نلجأ فوراً إلى <strong>الرابط اللفظي الذكي</strong> الذي يستغل تكرار وبلاغة ألفاظ القرآن لبناء شبكة حفظ لا تسقط أبداً!
+هنا نلجأ فوراً إلى <strong>الرابط اللفظي الذكي</strong> الذي يستغل تكرار وبلاغة ألفاظ القرآن لبناء شبكة حفظ لا تسقط أبداً!
         </p>
       </div>
 
@@ -563,7 +565,7 @@
       <div class="rounded-3xl border-2 border-emerald-300 bg-white p-4 sm:p-6 shadow-md flex flex-col items-center justify-center text-center space-y-3">
         <div class="flex items-center justify-between w-full border-b border-slate-100 pb-3">
           <span class="text-xs font-black text-emerald-900 flex items-center gap-2">
-            <span>📖</span>
+            <span><svg aria-hidden="true" class="mm-icon lucide lucide-book-open" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 5v16" /><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" /></svg></span>
             <span>صورة صفحة 8 من المصحف الشريف (سورة البقرة - الآيات 49 إلى 57)</span>
           </span>
           <span class="text-[11px] font-bold text-slate-400">9 آيات بتكرار لفظي بديع</span>
@@ -584,7 +586,7 @@
         <div class="p-5 rounded-2xl bg-gradient-to-r from-teal-900 via-indigo-950 to-slate-900 text-white space-y-3 shadow-lg">
           <span class="px-3 py-1 bg-amber-400 text-slate-950 rounded-full text-xs font-black inline-block">النمط الإيقاعي البصري لصفحة 8</span>
           <h4 class="text-xl sm:text-2xl font-black">
-            (3 "وَإِذْ" ➜ "ثُمَّ") ➕ (3 "وَإِذْ" ➜ "ثُمَّ") ➕ "وَظَلَّلْنَا" 🌟
+            (3 "وَإِذْ" ➜ "ثُمَّ") (3 "وَإِذْ" ➜ "ثُمَّ") "وَظَلَّلْنَا"
           </h4>
           <p class="text-teal-200 text-xs sm:text-sm leading-relaxed">
             تسع آيات فقط، عندما تفهم تفسيرها وتربط بين ألفاظها يترسخ ترتيبها في عقلك كأنه نغم متسلسل!
@@ -616,7 +618,7 @@
                     <span class="font-black text-blue-900">2. ﴿وَإِذْ فَرَقْنَا بِكُمُ الْبَحْرَ...﴾ (50)</span>
                     <span class="text-[10px] bg-blue-100 text-blue-800 px-2 py-0.5 rounded-md font-bold">وإذ 2</span>
                   </div>
-                  <p class="text-emerald-700 text-[11px] font-bold">🔗 الرابط اللفظي: النجاة كانت بالبحر (نجيناكم ➜ البحر!).</p>
+                  <p class="text-emerald-700 text-[11px] font-bold">الرابط اللفظي: النجاة كانت بالبحر (نجيناكم ➜ البحر!).</p>
                 </div>
 
                 <div class="p-3 bg-white rounded-xl border border-blue-200 space-y-1">
@@ -657,7 +659,7 @@
                     <span class="font-black text-purple-900">6. ﴿وَإِذْ قَالَ مُوسَىٰ لِقَوْمِهِ...﴾ (54)</span>
                     <span class="text-[10px] bg-purple-100 text-purple-800 px-2 py-0.5 rounded-md font-bold">وإذ 5</span>
                   </div>
-                  <p class="text-indigo-700 text-[11px] font-bold">🔗 الرابط اللفظي: بعد أن آتاه الله الكتاب قال موسى لقومه.</p>
+                  <p class="text-indigo-700 text-[11px] font-bold">الرابط اللفظي: بعد أن آتاه الله الكتاب قال موسى لقومه.</p>
                 </div>
 
                 <div class="p-3 bg-white rounded-xl border border-purple-200 space-y-1">
@@ -665,7 +667,7 @@
                     <span class="font-black text-purple-900">7. ﴿وَإِذْ قُلْتُمْ يَا مُوسَىٰ...﴾ (55)</span>
                     <span class="text-[10px] bg-purple-100 text-purple-800 px-2 py-0.5 rounded-md font-bold">وإذ 6</span>
                   </div>
-                  <p class="text-indigo-700 text-[11px] font-bold">🔗 الرابط اللفظي: لما قال موسى، رد قومه: وإذ قلتم يا موسى!</p>
+                  <p class="text-indigo-700 text-[11px] font-bold">الرابط اللفظي: لما قال موسى، رد قومه: وإذ قلتم يا موسى!</p>
                 </div>
 
                 <div class="p-3 bg-amber-50 rounded-xl border-2 border-amber-300 space-y-1">
@@ -696,13 +698,13 @@
           <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
             <div>
               <h5 class="text-base font-black text-slate-900 flex items-center gap-2">
-                <span>🧪</span>
+                <span><svg aria-hidden="true" class="mm-icon lucide lucide-flask-conical" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2" /><path d="M6.453 15h11.094" /><path d="M8.5 2h7" /></svg></span>
                 <span>تمرين تفاعلي: اختبر استحضار تسلسل الرابط اللفظي (9 آيات)</span>
               </h5>
               <p class="text-xs text-slate-500">اضغط لإخفاء الرؤوس وحاول تذكر الترتيب النمطي غيباً</p>
             </div>
             <button onclick="toggleVerbalLinks()" id="verbal-toggle-btn" class="px-4 py-2 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-black rounded-xl shadow-sm transition">
-              إخفاء الرؤوس للاختبار 👁️
+              إخفاء الرؤوس للاختبار
             </button>
           </div>
 
@@ -723,14 +725,14 @@
 
     </section>
 
-    <!-- 5️⃣ المحور الخامس: اختبار استيعاب المحاضرة الخامسة (5 أسئلة تفاعلية) -->
+    <!-- 5 المحور الخامس: اختبار استيعاب المحاضرة الخامسة (5 أسئلة تفاعلية) -->
     <section id="quiz-section" class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
       
       <div class="flex items-center justify-between border-b border-slate-100 pb-4">
         <div class="flex items-center gap-3">
           <span class="w-10 h-10 rounded-2xl bg-purple-600 text-white flex items-center justify-center font-black text-lg shadow-md shadow-purple-500/20">5</span>
           <div>
-            <h3 class="text-2xl font-black text-slate-900">اختبار استيعاب المحاضرة الخامسة 🎯</h3>
+            <h3 class="text-2xl font-black text-slate-900">اختبار استيعاب المحاضرة الخامسة</h3>
             <p class="text-xs text-slate-500 font-semibold">5 أسئلة ذكية لقياس فهمك لتقنيات أثناء وبعد الحفظ والرابط اللفظي</p>
           </div>
         </div>
@@ -746,7 +748,7 @@
           </h4>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-bold">
             <button onclick="checkQuiz(1, 1, this)" data-correct="true" class="q1-btn p-3 rounded-xl border border-slate-200 text-right hover:bg-purple-50 transition bg-white">
-              أ) لاستخدام إدخال بصري صرف ومنع تشتت المخ بين الإدخال البصري والسمعي معاً ✅
+              أ) لاستخدام إدخال بصري صرف ومنع تشتت المخ بين الإدخال البصري والسمعي معاً
             </button>
             <button onclick="checkQuiz(1, 2, this)" data-correct="false" class="q1-btn p-3 rounded-xl border border-slate-200 text-right hover:bg-purple-50 transition bg-white">
               ب) لأن القراءة بالصوت ممنوعة شرعاً في الحفظ
@@ -770,7 +772,7 @@
               أ) نقرأها كاملة من أولها لآخرها 50 مرة متتالية
             </button>
             <button onclick="checkQuiz(2, 2, this)" data-correct="true" class="q2-btn p-3 rounded-xl border border-slate-200 text-right hover:bg-purple-50 transition bg-white">
-              ب) تقسيمها عند مواضع الوقف وحفظ كل جزء ثم جمعه تراكمياً مع ما قبله (1+2 ثم 1+2+3) ✅
+              ب) تقسيمها عند مواضع الوقف وحفظ كل جزء ثم جمعه تراكمياً مع ما قبله (1+2 ثم 1+2+3)
             </button>
             <button onclick="checkQuiz(2, 3, this)" data-correct="false" class="q2-btn p-3 rounded-xl border border-slate-200 text-right hover:bg-purple-50 transition bg-white">
               ج) نحفظ آخر الآية أولاً ثم نرجع للبداية
@@ -794,7 +796,7 @@
               ب) إعادة حفظ الصفحة من البداية وإلغاء ما تم
             </button>
             <button onclick="checkQuiz(3, 3, this)" data-correct="true" class="q3-btn p-3 rounded-xl border border-slate-200 text-right hover:bg-purple-50 transition bg-white">
-              ج) العصف الذهني واستدعاء المعلومة بالفهم وتغميض العينين لتذكر موضعها الصوري ✅
+              ج) العصف الذهني واستدعاء المعلومة بالفهم وتغميض العينين لتذكر موضعها الصوري
             </button>
             <button onclick="checkQuiz(3, 4, this)" data-correct="false" class="q3-btn p-3 rounded-xl border border-slate-200 text-right hover:bg-purple-50 transition bg-white">
               د) التوقف عن الحفظ ليوم كامل
@@ -812,7 +814,7 @@
               أ) 10% فقط
             </button>
             <button onclick="checkQuiz(4, 2, this)" data-correct="true" class="q4-btn p-3 rounded-xl border border-slate-200 text-right hover:bg-purple-50 transition bg-white">
-              ب) 50% من المعلومات (لذا المراجعة الأولى بعد نصف ساعة ضرورية!) ✅
+              ب) 50% من المعلومات (لذا المراجعة الأولى بعد نصف ساعة ضرورية!)
             </button>
             <button onclick="checkQuiz(4, 3, this)" data-correct="false" class="q4-btn p-3 rounded-xl border border-slate-200 text-right hover:bg-purple-50 transition bg-white">
               ج) لا يفقد أي معلومة في أول 24 ساعة
@@ -836,7 +838,7 @@
               ب) أربع آيات تبدأ بـ "يا أيها الذين آمنوا"
             </button>
             <button onclick="checkQuiz(5, 3, this)" data-correct="true" class="q5-btn p-3 rounded-xl border border-slate-200 text-right hover:bg-purple-50 transition bg-white">
-              ج) نمط (3 مرات "وإذ" ➜ "ثم") تليها (3 مرات "وإذ" ➜ "ثم") وأخيراً "وظللنا" ✅
+              ج) نمط (3 مرات "وإذ" ➜ "ثم") تليها (3 مرات "وإذ" ➜ "ثم") وأخيراً "وظللنا"
             </button>
             <button onclick="checkQuiz(5, 4, this)" data-correct="false" class="q5-btn p-3 rounded-xl border border-slate-200 text-right hover:bg-purple-50 transition bg-white">
               د) تبدأ بـ "ثم" مرتين متتاليتين في صدر الصفحة
@@ -848,20 +850,20 @@
 
       <!-- تهنئة اكتمال الكويز -->
       <div id="quiz-congrats" class="hidden p-6 rounded-2xl bg-gradient-to-r from-emerald-600 to-teal-600 text-white text-center space-y-2 shadow-lg animate-bounce-slow">
-        <span class="text-3xl">🏆🎉</span>
+        <span class="text-3xl"><svg aria-hidden="true" class="mm-icon lucide lucide-trophy" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2" /><path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2" /><path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3" /><path d="M4 22h16" /><path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z" /><path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3" /></svg></span>
         <h4 class="text-lg font-black">أحسنت صنعاً! استيعاب استثنائي للمحاضرة الخامسة بنسبة 100%!</h4>
         <p class="text-xs text-emerald-100 font-semibold">أنت الآن تمتلك منظومة الحفظ المتكاملة (قبل وأثناء وبعد) ومفاتيح الروابط اللفظية والموضوعية.</p>
       </div>
 
     </section>
 
-    <!-- 6️⃣ المحور السادس: الواجب التراكمي للمحاضرة الخامسة -->
+    <!-- 6 المحور السادس: الواجب التراكمي للمحاضرة الخامسة -->
     <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
       
       <div class="flex items-center gap-3 border-b border-slate-100 pb-4">
         <span class="w-10 h-10 rounded-2xl bg-pink-600 text-white flex items-center justify-center font-black text-lg shadow-md shadow-pink-500/20">6</span>
         <div>
-          <h3 class="text-2xl font-black text-slate-900">الواجب العملي التراكمي (المحاضرة 05) 📝🏆</h3>
+          <h3 class="text-2xl font-black text-slate-900">الواجب العملي التراكمي (المحاضرة 05)</h3>
           <p class="text-xs text-slate-500 font-semibold">الواجب تراكمي يدمج مهارات المحاضرات السابقة مع تكليف الحفظ وتسجيل الزمن</p>
         </div>
       </div>
@@ -870,7 +872,7 @@
         
         <!-- التمارين التراكمية السابقة -->
         <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
-          <span class="text-xs font-black text-indigo-700 block">🔄 أولاً: التمارين التراكمية المستمرة (يومياً):</span>
+          <span class="text-xs font-black text-indigo-700 block">أولاً: التمارين التراكمية المستمرة (يومياً):</span>
           
           <ul class="space-y-2 text-xs text-slate-700 font-semibold">
             <li class="flex items-start gap-2">
@@ -898,7 +900,7 @@
 
         <!-- تكليف المحاضرة الخامسة الجديد -->
         <div class="p-5 rounded-2xl bg-gradient-to-br from-purple-50 to-white border-2 border-purple-200 space-y-3">
-          <span class="text-xs font-black text-purple-900 block">⭐ ثانياً: التكليف الجديد الخاص بالمحاضرة الخامسة:</span>
+          <span class="text-xs font-black text-purple-900 block">ثانياً: التكليف الجديد الخاص بالمحاضرة الخامسة:</span>
 
           <div class="space-y-3 text-xs text-slate-700 leading-relaxed font-semibold">
             <div class="p-3 bg-white rounded-xl border border-purple-200 space-y-1">
@@ -907,7 +909,7 @@
             </div>
 
             <div class="p-3 bg-emerald-50 rounded-xl border border-emerald-300 space-y-1 text-emerald-950 font-bold">
-              <strong class="block">⏱️ 2. تسجيل زمن الحفظ بدقة:</strong>
+              <strong class="block">2. تسجيل زمن الحفظ بدقة:</strong>
               <p>شغّل المؤقت عند بدء الحفظ وسجّل بالدقيقة والثانية الزمن المستغرق لحفظ الصفحة كاملة، تمهيداً لقياس تطورك ومقارنته بالمعادلة (15 دقيقة).</p>
             </div>
 
@@ -922,7 +924,7 @@
 
       <!-- بطاقة تشجيعية ختامية -->
       <div class="p-5 rounded-2xl bg-gradient-to-r from-indigo-600 to-purple-700 text-white text-center space-y-2 shadow-md">
-        <span class="text-2xl">🌱✨</span>
+        <span class="text-2xl"><svg aria-hidden="true" class="mm-icon lucide lucide-sprout" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M14 9.536V7a4 4 0 0 1 4-4h1.5a.5.5 0 0 1 .5.5V5a4 4 0 0 1-4 4 4 4 0 0 0-4 4c0 2 1 3 1 5a5 5 0 0 1-1 3" /><path d="M4 9a5 5 0 0 1 8 4 5 5 0 0 1-8-4" /><path d="M5 21h14" /></svg></span>
         <h4 class="font-black text-base">استمرارك اليومي هو كلمة السر لامتلاك عقل حديدي وذاكرة لا تشيخ!</h4>
         <p class="text-xs text-purple-100 font-medium">في المحاضرة القادمة، سنبدأ بتنسيق جداول المراجعة التراكمية لمزامنة الجديد مع القديم بإذن الله.</p>
       </div>
@@ -936,7 +938,7 @@
       </a>
 
       <a href="index.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-purple-50 text-purple-700 font-black hover:bg-purple-100 transition">
-        <span>فهرس الكورس الرئيسي 📚</span>
+        <span>فهرس الكورس الرئيسي</span>
       </a>
 
       <a href="lecture6.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-purple-600 hover:bg-purple-700 text-white font-black text-sm shadow-md hover:shadow-lg transition">
@@ -983,10 +985,10 @@
 
       if (verbalVisible) {
         container.classList.remove('invisible', 'opacity-0');
-        btn.textContent = 'إخفاء الرؤوس للاختبار 👁️';
+        btn.textContent = 'إخفاء الرؤوس للاختبار ';
       } else {
         container.classList.add('invisible', 'opacity-0');
-        btn.textContent = 'إظهار رؤوس الآيات للتحقق 👁️';
+        btn.textContent = 'إظهار رؤوس الآيات للتحقق ';
       }
     }
 

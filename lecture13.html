@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>المحاضرة الثالثة عشرة: الخرائط الذهنية</title>
   
-  <!-- Google Fonts: Alexandria & Playpen Sans Arabic -->
+  <!-- Google Fonts: Alexandria (headings) & IBM Plex Sans Arabic (body) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700;800;900&family=Playpen+Sans+Arabic:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
   
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -19,7 +19,7 @@
         extend: {
           fontFamily: {
             alexandria: ['Alexandria', 'sans-serif'],
-            playpen: ['Playpen Sans Arabic', 'cursive', 'sans-serif'],
+            playpen: ['Alexandria', 'sans-serif'],
           },
           colors: {
             brand: {
@@ -42,6 +42,8 @@
   <!-- Canvas Confetti -->
   <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
   <link rel="stylesheet" href="style.css">
+  <script src="theme.js"></script>
+  <script src="auth.js"></script>
 </head>
 <body class="bg-slate-50 text-slate-800 font-alexandria antialiased selection:bg-purple-500 selection:text-white min-h-screen flex flex-col">
 
@@ -50,7 +52,7 @@
     <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between">
       <div class="flex items-center gap-3">
         <a href="index.html" class="p-2 rounded-xl bg-slate-100 hover:bg-purple-50 text-slate-600 hover:text-purple-700 transition flex items-center justify-center" title="العودة للرئيسية">
-          <span class="text-lg">🏠</span>
+          <span class="text-lg"><svg aria-hidden="true" class="mm-icon lucide lucide-house" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" /><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /></svg></span>
         </a>
         <div class="h-6 w-px bg-slate-200"></div>
         <div>
@@ -63,7 +65,7 @@
           ← السابقة (12)
         </a>
         <a href="lecture14.html" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-indigo-600 text-white hover:bg-indigo-700 transition shadow-sm">
-          التالية (14) الختامية 🎓 →
+          التالية (14) الختامية →
         </a>
       </div>
     </div>
@@ -76,7 +78,7 @@
 
     <div class="max-w-4xl mx-auto relative z-10 text-center space-y-4">
       <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-xs sm:text-sm font-bold text-purple-200">
-        <span>🧠 تقنية الخرائط الشاملة المتكاملة لكتاب الله</span>
+        <span>تقنية الخرائط الشاملة المتكاملة لكتاب الله</span>
       </div>
       <h2 class="text-2xl sm:text-4xl lg:text-5xl font-black font-playpen leading-tight">المحاضرة الثالثة عشرة: الخرائط الذهنية</h2>
       <p class="text-sm sm:text-base text-purple-100/90 max-w-2xl mx-auto leading-relaxed">
@@ -86,19 +88,19 @@
       <!-- Quick Stats / Highlights -->
       <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-4 text-xs font-bold max-w-3xl mx-auto">
         <div class="bg-white/10 backdrop-blur-md p-3 rounded-2xl border border-white/10">
-          <span class="block text-xl mb-1">👁️👂✋</span>
+          <span class="block text-xl mb-1"><svg aria-hidden="true" class="mm-icon lucide lucide-eye" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0" /><circle cx="12" cy="12" r="3" /></svg></span>
           3 أنواع ذاكرة نشطة
         </div>
         <div class="bg-white/10 backdrop-blur-md p-3 rounded-2xl border border-white/10">
-          <span class="block text-xl mb-1">📄🎨</span>
+          <span class="block text-xl mb-1"><svg aria-hidden="true" class="mm-icon lucide lucide-file-text" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /><path d="M14 2v5a1 1 0 0 0 1 1h5" /><path d="M10 9H8" /><path d="M16 13H8" /><path d="M16 17H8" /></svg></span>
           ورقة بيضاء وألوان خشب
         </div>
         <div class="bg-white/10 backdrop-blur-md p-3 rounded-2xl border border-white/10">
-          <span class="block text-xl mb-1">🔄⏰</span>
+          <span class="block text-xl mb-1"><svg aria-hidden="true" class="mm-icon lucide lucide-refresh-cw" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" /><path d="M21 3v5h-5" /><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" /><path d="M8 16H3v5" /></svg></span>
           دوران مع عقارب الساعة
         </div>
         <div class="bg-white/10 backdrop-blur-md p-3 rounded-2xl border border-white/10">
-          <span class="block text-xl mb-1">📖🎯</span>
+          <span class="block text-xl mb-1"><svg aria-hidden="true" class="mm-icon lucide lucide-book-open" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 5v16" /><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" /></svg></span>
           تطبيق على الصفحات والأرباع
         </div>
       </div>
@@ -124,7 +126,7 @@
 
       <div class="p-5 rounded-2xl bg-gradient-to-br from-purple-50 via-indigo-50 to-white border border-purple-200/80 space-y-3">
         <div class="flex items-center gap-2 text-purple-900 font-black text-base font-playpen">
-          <span>🌟</span>
+          <span><svg aria-hidden="true" class="mm-icon lucide lucide-star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg></span>
           <span>ما هي الخرائط الذهنية؟ وميزتها الكبرى؟</span>
         </div>
         <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
@@ -170,7 +172,7 @@
         <div class="p-5 rounded-2xl bg-gradient-to-b from-blue-50 to-white border-2 border-blue-200/80 space-y-3 flex flex-col justify-between">
           <div>
             <div class="w-12 h-12 rounded-xl bg-blue-600 text-white flex items-center justify-center text-2xl shadow-md mb-2">
-              👁️
+              <svg aria-hidden="true" class="mm-icon lucide lucide-eye" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0" /><circle cx="12" cy="12" r="3" /></svg>
             </div>
             <h4 class="font-black text-blue-900 text-base font-playpen">1. الذاكرة البصرية (العين)</h4>
             <p class="text-xs text-slate-600 leading-relaxed mt-2">
@@ -178,7 +180,7 @@
             </p>
           </div>
           <div class="bg-blue-100/70 p-2.5 rounded-xl text-center text-[11px] font-black text-blue-800">
-            العضو الفاعل: العين 👁️
+            العضو الفاعل: العين
           </div>
         </div>
 
@@ -186,7 +188,7 @@
         <div class="p-5 rounded-2xl bg-gradient-to-b from-amber-50 to-white border-2 border-amber-200/80 space-y-3 flex flex-col justify-between">
           <div>
             <div class="w-12 h-12 rounded-xl bg-amber-600 text-white flex items-center justify-center text-2xl shadow-md mb-2">
-              👂
+              <svg aria-hidden="true" class="mm-icon lucide lucide-ear" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M6 8.5a6.5 6.5 0 1 1 13 0c0 6-6 6-6 10a3.5 3.5 0 1 1-7 0" /><path d="M15 8.5a2.5 2.5 0 0 0-5 0v1a2 2 0 1 1 0 4" /></svg>
             </div>
             <h4 class="font-black text-amber-900 text-base font-playpen">2. الذاكرة السمعية (الأذن)</h4>
             <p class="text-xs text-slate-600 leading-relaxed mt-2">
@@ -195,10 +197,10 @@
           </div>
           <div class="space-y-2">
             <button onclick="speakText('الذاكرة السمعية: تنشط عندما ترتل الآية بصوتك أثناء رسم الفرع وتسمع نغمات التلاوة وتكرر ألفاظ رؤوس الآيات.', this)" class="w-full py-2 px-3 rounded-xl bg-amber-600 hover:bg-amber-700 text-white text-xs font-black transition flex items-center justify-center gap-1.5 shadow-sm">
-              <span>🔊 استمع لشرح الذاكرة السمعية</span>
+              <span>استمع لشرح الذاكرة السمعية</span>
             </button>
             <div class="bg-amber-100/70 p-2 rounded-xl text-center text-[11px] font-black text-amber-800">
-              العضو الفاعل: الأذن 👂
+              العضو الفاعل: الأذن
             </div>
           </div>
         </div>
@@ -207,15 +209,15 @@
         <div class="p-5 rounded-2xl bg-gradient-to-b from-emerald-50 to-white border-2 border-emerald-200/80 space-y-3 flex flex-col justify-between">
           <div>
             <div class="w-12 h-12 rounded-xl bg-emerald-600 text-white flex items-center justify-center text-2xl shadow-md mb-2">
-              ✋
+              <svg aria-hidden="true" class="mm-icon lucide lucide-hand" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M18 11V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2" /><path d="M14 10V4a2 2 0 0 0-2-2 2 2 0 0 0-2 2v2" /><path d="M10 10.5V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2v8" /><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15" /></svg>
             </div>
             <h4 class="font-black text-emerald-900 text-base font-playpen">3. الذاكرة الإجرائية (الحركة)</h4>
             <p class="text-xs text-slate-600 leading-relaxed mt-2">
-              الذاكرة القائمة على الفعل والإجراء الحركي (مثل رفع اليدين عند ذكر السماء 👆، أو تمثيل حركة ما). وفي الخريطة: حركة اليد بالقلم وتلوين الفروع تثبت مسارات عصبية حسية لا تمحى!
+              الذاكرة القائمة على الفعل والإجراء الحركي (مثل رفع اليدين عند ذكر السماء، أو تمثيل حركة ما). وفي الخريطة: حركة اليد بالقلم وتلوين الفروع تثبت مسارات عصبية حسية لا تمحى!
             </p>
           </div>
           <div class="bg-emerald-100/70 p-2.5 rounded-xl text-center text-[11px] font-black text-emerald-800">
-            العضو الفاعل: الحركة واليد ✋
+            العضو الفاعل: الحركة واليد
           </div>
         </div>
 
@@ -224,12 +226,12 @@
       <!-- نتيجة تشغيل الذاكرات الثلاث -->
       <div class="p-4 rounded-2xl bg-indigo-900 text-white text-center sm:text-right flex flex-col sm:flex-row items-center justify-between gap-3 shadow-md">
         <div class="space-y-1">
-          <span class="text-xs font-black text-indigo-300">السر العصبي الجوهري ⚡</span>
+          <span class="text-xs font-black text-indigo-300">السر العصبي الجوهري</span>
           <p class="text-xs sm:text-sm font-bold">
-            عندما تتحد (العين 👁️ + الأذن 👂 + حركة اليد ✋)، يتحول الحفظ من مجهود شاق إلى بصمة ثلاثية الأبعاد يستحيل على النسيان اختراقها!
+            عندما تتحد (العين + الأذن + حركة اليد)، يتحول الحفظ من مجهود شاق إلى بصمة ثلاثية الأبعاد يستحيل على النسيان اختراقها!
           </p>
         </div>
-        <span class="text-3xl shrink-0">🎯✨</span>
+        <span class="text-3xl shrink-0"><svg aria-hidden="true" class="mm-icon lucide lucide-target" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="12" r="10" /><circle cx="12" cy="12" r="6" /><circle cx="12" cy="12" r="2" /></svg></span>
       </div>
     </section>
 
@@ -246,7 +248,7 @@
       <!-- الأدوات الأربعة -->
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 text-center space-y-2">
-          <span class="text-3xl block">📄</span>
+          <span class="text-3xl block"><svg aria-hidden="true" class="mm-icon lucide lucide-file-text" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /><path d="M14 2v5a1 1 0 0 0 1 1h5" /><path d="M10 9H8" /><path d="M16 13H8" /><path d="M16 17H8" /></svg></span>
           <h4 class="font-black text-slate-900 text-sm">1. ورقة بيضاء غير مسطرة</h4>
           <p class="text-xs text-slate-600 leading-relaxed">
             ضرورة قاطعة: <strong>بدون خطوط أو سطور</strong>؛ لأن العقل الطبيعي ينفر من القيود المستقيمة!
@@ -254,7 +256,7 @@
         </div>
 
         <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 text-center space-y-2">
-          <span class="text-3xl block">✏️🎨</span>
+          <span class="text-3xl block"><svg aria-hidden="true" class="mm-icon lucide lucide-pencil" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" /><path d="m15 5 4 4" /></svg></span>
           <h4 class="font-black text-slate-900 text-sm">2. ألوان خشبية متنوعة</h4>
           <p class="text-xs text-slate-600 leading-relaxed">
             ألوان متعددة زاهية، نستخدم لوناً خاصاً ومستقلاً لكل فرع وآية.
@@ -262,7 +264,7 @@
         </div>
 
         <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 text-center space-y-2">
-          <span class="text-3xl block">🧠💡</span>
+          <span class="text-3xl block"><svg aria-hidden="true" class="mm-icon lucide lucide-brain" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 18V5" /><path d="M15 13a4.17 4.17 0 0 1-3-4 4.17 4.17 0 0 1-3 4" /><path d="M17.707 6.294A3 3 0 1 0 12 5a3 3 0 1 0-5.707 1.294" /><path d="M17.996 5.125a4 4 0 0 1 2.526 5.77" /><path d="M18 18a4 4 0 0 0 2-7.465" /><path d="M19.967 17.482a4 4 0 1 1-7.967.517 4 4 0 1 1-7.967-.517" /><path d="M6 18a4 4 0 0 1-2-7.465" /><path d="M6.004 5.125a4 4 0 0 0-2.526 5.77" /></svg></span>
           <h4 class="font-black text-slate-900 text-sm">3. عقل مركز وفايق</h4>
           <p class="text-xs text-slate-600 leading-relaxed">
             أن تكون في قمة النشاط واليقظة والاستعداد الذهني الصافي بدون تشتت.
@@ -270,7 +272,7 @@
         </div>
 
         <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 text-center space-y-2">
-          <span class="text-3xl block">🎭✨</span>
+          <span class="text-3xl block"><svg aria-hidden="true" class="mm-icon lucide lucide-drama" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M10 11h.01" /><path d="M14 6h.01" /><path d="M18 6h.01" /><path d="M6.5 13.1h.01" /><path d="M22 5c0 9-4 12-6 12s-6-3-6-12q0-3 6-3c6 0 6 1 6 3" /><path d="M17.4 9.9c-.8.8-2 .8-2.8 0" /><path d="M10.1 7.1C9 7.2 7.7 7.7 6 8.6c-3.5 2-4.7 3.9-3.7 5.6 4.5 7.8 9.5 8.4 11.2 7.4.9-.5 1.9-2.1 1.9-4.7" /><path d="M9.1 16.5c.3-1.1 1.4-1.7 2.4-1.4" /></svg></span>
           <h4 class="font-black text-slate-900 text-sm">4. خيال وإبداع وتناغم الفصين</h4>
           <p class="text-xs text-slate-600 leading-relaxed">
             تشغيل الفص الأيمن (خيال، فن، ألوان) مع الفص الأيسر (كلمات، نصوص، تسلسل).
@@ -281,7 +283,7 @@
       <!-- لفتة إعجازية: المخ والخطوط المستقيمة -->
       <div class="p-5 rounded-2xl bg-amber-50/80 border border-amber-200 space-y-2">
         <div class="flex items-center gap-2 text-amber-900 font-black text-sm">
-          <span>🔍</span>
+          <span><svg aria-hidden="true" class="mm-icon lucide lucide-search" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="m21 21-4.34-4.34" /><circle cx="11" cy="11" r="8" /></svg></span>
           <span>سر علمي وإعجازي: لماذا ورقة بيضاء غير مسطرة؟</span>
         </div>
         <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
@@ -292,7 +294,7 @@
       <!-- خطوات رسم الخريطة القرآنية بالتفصيل -->
       <div class="space-y-4 pt-2">
         <h4 class="text-base font-black text-slate-900 font-playpen flex items-center gap-2">
-          <span>📐</span>
+          <span><svg aria-hidden="true" class="mm-icon lucide lucide-ruler" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z" /><path d="m14.5 12.5 2-2" /><path d="m11.5 9.5 2-2" /><path d="m8.5 6.5 2-2" /><path d="m17.5 15.5 2-2" /></svg></span>
           <span>خطوات رسم وتشكيل الخريطة الذهنية القرآنية:</span>
         </h4>
 
@@ -358,7 +360,7 @@
       <div class="space-y-4">
         <div class="flex items-center justify-between flex-wrap gap-2">
           <span class="px-3 py-1 bg-emerald-100 text-emerald-900 rounded-full text-xs font-black">
-            المثال الأول: خريطة الصفحة الواحدة 📄
+            المثال الأول: خريطة الصفحة الواحدة
           </span>
           <span class="text-xs text-slate-500 font-bold">سورة البقرة - الصفحة 29 (4 آيات)</span>
         </div>
@@ -371,21 +373,21 @@
         <div class="relative group rounded-3xl overflow-hidden border-2 border-slate-200 bg-slate-900 shadow-md">
           <img src="29_clean.jpeg" alt="خريطة ذهنية للصفحة 29 من سورة البقرة" class="w-full h-auto object-contain max-h-[500px] mx-auto cursor-pointer group-hover:scale-[1.01] transition duration-300" onclick="openImageModal('29_clean.jpeg')">
           <button onclick="openImageModal('29_clean.jpeg')" class="absolute bottom-4 left-4 px-4 py-2 rounded-xl bg-slate-900/80 hover:bg-slate-900 text-white text-xs font-bold backdrop-blur-md flex items-center gap-2 shadow-lg transition">
-            <span>🔍 انقر لتكبير الخريطة ملء الشاشة</span>
+            <span>انقر لتكبير الخريطة ملء الشاشة</span>
           </button>
         </div>
 
         <!-- تحليل فروع الصفحة 29 بالتفصيل والدوران مع عقارب الساعة -->
         <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-4">
           <div class="flex items-center gap-2 text-slate-900 font-black text-sm">
-            <span>🧭</span>
+            <span><svg aria-hidden="true" class="mm-icon lucide lucide-compass" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="12" r="10" /><path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z" /></svg></span>
             <span>تفصيل عناصر خريطة الصفحة 29 واتجاه عقارب الساعة:</span>
           </div>
 
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
             <!-- المركز -->
             <div class="sm:col-span-2 p-3.5 rounded-xl bg-purple-100/70 border border-purple-200">
-              <strong class="text-purple-950 font-black block text-sm mb-1">🎯 المركز (النواة):</strong>
+              <strong class="text-purple-950 font-black block text-sm mb-1">المركز (النواة):</strong>
               <p class="text-slate-700 leading-relaxed">
                 رقم الصفحة <strong class="text-purple-900 font-bold">(29)</strong> في المنتصف + رسمة <strong>بقرة</strong> تعبر عن اسم السورة، مصممة بألوان واضحة وجذابة لتكون أول ما تركز عليه العين.
               </p>
@@ -394,8 +396,8 @@
             <!-- الفرع 1 -->
             <div class="p-3.5 rounded-xl bg-white border border-slate-200 space-y-2">
               <div class="flex items-center justify-between">
-                <span class="font-black text-slate-900 font-playpen">1️⃣ الفرع الأول (الصيام):</span>
-                <span class="text-lg">🏮🌙</span>
+                <span class="font-black text-slate-900 font-playpen">1 الفرع الأول (الصيام):</span>
+                <span class="text-lg"><svg aria-hidden="true" class="mm-icon lucide lucide-lamp" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 12v6" /><path d="M4.077 10.615A1 1 0 0 0 5 12h14a1 1 0 0 0 .923-1.385l-3.077-7.384A2 2 0 0 0 15 2H9a2 2 0 0 0-1.846 1.23Z" /><path d="M8 20a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v1a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1z" /></svg></span>
               </div>
               <p class="font-bold text-slate-800">
                 ﴿أُحِلَّ لَكُمْ لَيْلَةَ الصِّيَامِ الرَّفَثُ إِلَىٰ نِسَائِكُمْ...﴾
@@ -404,49 +406,49 @@
                 <strong>الرمز البصري:</strong> فانوس وهلال رمضان للدلالة على فريضة الصيام وأحكام ليالي رمضان.
               </p>
               <button onclick="playAyahAudio(1, this)" class="w-full py-2 px-3 rounded-lg bg-emerald-50 hover:bg-emerald-100 text-emerald-800 text-xs font-black transition flex items-center justify-center gap-1.5 border border-emerald-200">
-                <span>🔊 استمع لتلاوة الآية (الشيخ مشاري العفاسي)</span>
+                <span>استمع لتلاوة الآية (الشيخ مشاري العفاسي)</span>
               </button>
             </div>
 
             <!-- الفرع 2 -->
             <div class="p-3.5 rounded-xl bg-white border border-slate-200 space-y-2">
               <div class="flex items-center justify-between">
-                <span class="font-black text-slate-900 font-playpen">2️⃣ الفرع الثاني (المال الحرام):</span>
-                <span class="text-lg">💰❌</span>
+                <span class="font-black text-slate-900 font-playpen">2 الفرع الثاني (المال الحرام):</span>
+                <span class="text-lg"><svg aria-hidden="true" class="mm-icon lucide lucide-coins" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M13.744 17.736a6 6 0 1 1-7.48-7.48" /><path d="M15 6h1v4" /><path d="m6.134 14.768.866-.5 2 3.464" /><circle cx="16" cy="8" r="6" /></svg></span>
               </div>
               <p class="font-bold text-slate-800">
                 ﴿وَلَا تَأْكُلُوا أَمْوَالَكُم بَيْنَكُم بِالْبَاطِلِ...﴾
               </p>
               <p class="text-slate-600 leading-relaxed">
-                <strong>الرمز البصري:</strong> نقود / أموال موضوع عليها علامة خطأ (❌) إشارة لحرمة أكل أموال الناس بالباطل والرشوة.
+                <strong>الرمز البصري:</strong> نقود / أموال موضوع عليها علامة خطأ  إشارة لحرمة أكل أموال الناس بالباطل والرشوة.
               </p>
               <button onclick="playAyahAudio(2, this)" class="w-full py-2 px-3 rounded-lg bg-emerald-50 hover:bg-emerald-100 text-emerald-800 text-xs font-black transition flex items-center justify-center gap-1.5 border border-emerald-200">
-                <span>🔊 استمع لتلاوة الآية (الشيخ مشاري العفاسي)</span>
+                <span>استمع لتلاوة الآية (الشيخ مشاري العفاسي)</span>
               </button>
             </div>
 
             <!-- الفرع 3 -->
             <div class="p-3.5 rounded-xl bg-white border border-slate-200 space-y-2">
               <div class="flex items-center justify-between">
-                <span class="font-black text-slate-900 font-playpen">3️⃣ الفرع الثالث (الأهلة ومواقيت الناس):</span>
-                <span class="text-lg">❓🌙</span>
+                <span class="font-black text-slate-900 font-playpen">3 الفرع الثالث (الأهلة ومواقيت الناس):</span>
+                <span class="text-lg"><svg aria-hidden="true" class="mm-icon lucide lucide-circle-help" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="12" r="10" /><path d="M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5" /><path d="M12 17h.01" /></svg></span>
               </div>
               <p class="font-bold text-slate-800">
                 ﴿يَسْأَلُونَكَ عَنِ الْأَهِلَّةِ قُلْ هِيَ مَوَاقِيتُ لِلنَّاسِ وَالْحَجِّ...﴾
               </p>
               <p class="text-slate-600 leading-relaxed">
-                <strong>الرمز البصري:</strong> علامة استفهام (❓) بجوار هلال القمر لتمثيل السؤال عن مراحل القمر ومواسم العبادة.
+                <strong>الرمز البصري:</strong> علامة استفهام  بجوار هلال القمر لتمثيل السؤال عن مراحل القمر ومواسم العبادة.
               </p>
               <button onclick="playAyahAudio(3, this)" class="w-full py-2 px-3 rounded-lg bg-emerald-50 hover:bg-emerald-100 text-emerald-800 text-xs font-black transition flex items-center justify-center gap-1.5 border border-emerald-200">
-                <span>🔊 استمع لتلاوة الآية (الشيخ مشاري العفاسي)</span>
+                <span>استمع لتلاوة الآية (الشيخ مشاري العفاسي)</span>
               </button>
             </div>
 
             <!-- الفرع 4 -->
             <div class="p-3.5 rounded-xl bg-white border border-rose-200 bg-rose-50/40 space-y-2">
               <div class="flex items-center justify-between">
-                <span class="font-black text-rose-900 font-playpen">4️⃣ الفرع الرابع (القتال في سبيل الله):</span>
-                <span class="text-lg">⚔️🔴</span>
+                <span class="font-black text-rose-900 font-playpen">4 الفرع الرابع (القتال في سبيل الله):</span>
+                <span class="text-lg"><svg aria-hidden="true" class="mm-icon lucide lucide-swords" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="m13 19 6-6" /><path d="M14.5 17.5 3.586 6.586A2 2 0 0 1 3 5.172V3h2.172a2 2 0 0 1 1.414.586L17.5 14.5" /><path d="m14.828 6.172 2.586-2.586A2 2 0 0 1 18.828 3H21v2.172a2 2 0 0 1-.586 1.414l-2.586 2.586" /><path d="m16 16 4 4" /><path d="m19 21 2-2" /><path d="m5 14 4 4" /><path d="m5 21-2-2" /><path d="M7.5 16.5 4 20" /></svg></span>
               </div>
               <p class="font-bold text-rose-950">
                 ﴿وَقَاتِلُوا فِي سَبِيلِ اللَّهِ الَّذِينَ يُقَاتِلُونَكُمْ...﴾
@@ -455,7 +457,7 @@
                 <strong>الرمز والدلالة اللونية:</strong> سيف / سلاح مع اختيار <strong>اللون الأحمر</strong> ليعكس الدلالة النفسية للجهاد والقتال ورد العدوان.
               </p>
               <button onclick="playAyahAudio(4, this)" class="w-full py-2 px-3 rounded-lg bg-rose-100 hover:bg-rose-200 text-rose-900 text-xs font-black transition flex items-center justify-center gap-1.5 border border-rose-300">
-                <span>🔊 استمع لتلاوة الآية (الشيخ مشاري العفاسي)</span>
+                <span>استمع لتلاوة الآية (الشيخ مشاري العفاسي)</span>
               </button>
             </div>
           </div>
@@ -468,7 +470,7 @@
       <div class="space-y-4">
         <div class="flex items-center justify-between flex-wrap gap-2">
           <span class="px-3 py-1 bg-indigo-100 text-indigo-900 rounded-full text-xs font-black">
-            المثال الثاني: خريطة الربع الكامل ودمج الرابط الموضوعي 📑
+            المثال الثاني: خريطة الربع الكامل ودمج الرابط الموضوعي
           </span>
           <span class="text-xs text-slate-500 font-bold">سورة البقرة - ربع ليس البر</span>
         </div>
@@ -481,13 +483,13 @@
         <div class="relative group rounded-3xl overflow-hidden border-2 border-slate-200 bg-slate-900 shadow-md">
           <img src="111.jpeg" alt="خريطة ذهنية لربع ليس البر من سورة البقرة" class="w-full h-auto object-contain max-h-[500px] mx-auto cursor-pointer group-hover:scale-[1.01] transition duration-300" onclick="openImageModal('111.jpeg')">
           <button onclick="openImageModal('111.jpeg')" class="absolute bottom-4 left-4 px-4 py-2 rounded-xl bg-slate-900/80 hover:bg-slate-900 text-white text-xs font-bold backdrop-blur-md flex items-center gap-2 shadow-lg transition">
-            <span>🔍 انقر لتكبير الخريطة ملء الشاشة</span>
+            <span>انقر لتكبير الخريطة ملء الشاشة</span>
           </button>
         </div>
 
         <div class="p-5 rounded-2xl bg-indigo-50/60 border border-indigo-200/80 space-y-4">
           <div class="flex items-center gap-2 text-indigo-950 font-black text-sm">
-            <span>💡</span>
+            <span><svg aria-hidden="true" class="mm-icon lucide lucide-lightbulb" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" /><path d="M9 18h6" /><path d="M10 22h4" /></svg></span>
             <span>الدمج العبقري: كيف ننظم ربعاً كاملاً في خريطة واحدة مقسمة موضوعياً؟</span>
           </div>
           <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
@@ -538,7 +540,7 @@
     <section class="bg-gradient-to-br from-purple-900 via-indigo-900 to-slate-900 text-white rounded-3xl p-6 sm:p-8 shadow-xl space-y-6">
       <div class="flex items-center justify-between flex-wrap gap-2 border-b border-white/10 pb-4">
         <div>
-          <span class="text-xs font-bold text-purple-300 block">لعبة تفاعلية 🎮</span>
+          <span class="text-xs font-bold text-purple-300 block">لعبة تفاعلية</span>
           <h3 class="text-xl font-black font-playpen">محاكي الخريطة الذهنية: تتبع عقارب الساعة</h3>
         </div>
         <span class="px-3 py-1 bg-white/10 rounded-full text-xs font-semibold text-purple-200">
@@ -556,7 +558,7 @@
         <!-- النواة المركزية -->
         <div id="interactive-center" class="w-28 h-28 sm:w-32 sm:h-32 rounded-full bg-gradient-to-br from-pink-500 via-purple-600 to-indigo-600 p-1 flex items-center justify-center shadow-xl text-center z-10 transition-transform duration-300 hover:scale-105 cursor-pointer">
           <div class="w-full h-full bg-slate-900/90 rounded-full flex flex-col items-center justify-center p-2 text-white">
-            <span class="text-xl sm:text-2xl">🐮</span>
+            <span class="text-xl sm:text-2xl"><svg aria-hidden="true" class="mm-icon lucide lucide-milk" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M8 2h8" /><path d="M9 2v2.789a4 4 0 0 1-.672 2.219l-.656.984A4 4 0 0 0 7 10.212V20a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2v-9.789a4 4 0 0 0-.672-2.219l-.656-.984A4 4 0 0 1 15 4.788V2" /><path d="M7 15a6.47 6.47 0 0 1 5 0 6.47 6.47 0 0 0 5 0" /></svg></span>
             <span class="text-xs font-bold text-purple-300">سورة البقرة</span>
             <span class="text-sm sm:text-base font-black">صفحة 29</span>
           </div>
@@ -567,33 +569,33 @@
           <button onclick="revealBranch(1)" id="branch-btn-1" class="p-3.5 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/15 text-right transition flex items-center justify-between group">
             <div>
               <div class="text-xs text-purple-300 font-bold">1. الخطوة الأولى (12:00 - 02:00)</div>
-              <div class="text-sm font-black text-white">الفرع الأول: الصيام 🏮</div>
+              <div class="text-sm font-black text-white">الفرع الأول: الصيام</div>
             </div>
-            <span class="text-xl group-hover:scale-125 transition">🌙</span>
+            <span class="text-xl group-hover:scale-125 transition"><svg aria-hidden="true" class="mm-icon lucide lucide-moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" /></svg></span>
           </button>
 
           <button onclick="revealBranch(2)" id="branch-btn-2" class="p-3.5 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/15 text-right transition flex items-center justify-between group">
             <div>
               <div class="text-xs text-purple-300 font-bold">2. الخطوة الثانية (03:00 - 05:00)</div>
-              <div class="text-sm font-black text-white">الفرع الثاني: أكل الأموال 💰</div>
+              <div class="text-sm font-black text-white">الفرع الثاني: أكل الأموال</div>
             </div>
-            <span class="text-xl group-hover:scale-125 transition">❌</span>
+            <span class="text-xl group-hover:scale-125 transition"><svg aria-hidden="true" class="mm-icon lucide lucide-circle-x" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="12" r="10" /><path d="m15 9-6 6" /><path d="m9 9 6 6" /></svg></span>
           </button>
 
           <button onclick="revealBranch(3)" id="branch-btn-3" class="p-3.5 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/15 text-right transition flex items-center justify-between group">
             <div>
               <div class="text-xs text-purple-300 font-bold">3. الخطوة الثالثة (06:00 - 08:00)</div>
-              <div class="text-sm font-black text-white">الفرع الثالث: الأهلة ❓</div>
+              <div class="text-sm font-black text-white">الفرع الثالث: الأهلة</div>
             </div>
-            <span class="text-xl group-hover:scale-125 transition">🌙</span>
+            <span class="text-xl group-hover:scale-125 transition"><svg aria-hidden="true" class="mm-icon lucide lucide-moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" /></svg></span>
           </button>
 
           <button onclick="revealBranch(4)" id="branch-btn-4" class="p-3.5 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/15 text-right transition flex items-center justify-between group">
             <div>
               <div class="text-xs text-purple-300 font-bold">4. الخطوة الرابعة (09:00 - 11:00)</div>
-              <div class="text-sm font-black text-white">الفرع الرابع: القتال ⚔️</div>
+              <div class="text-sm font-black text-white">الفرع الرابع: القتال</div>
             </div>
-            <span class="text-xl group-hover:scale-125 transition">🔴</span>
+            <span class="text-xl group-hover:scale-125 transition"><svg aria-hidden="true" class="mm-icon lucide lucide-circle" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="12" r="10" /></svg></span>
           </button>
         </div>
 
@@ -615,7 +617,7 @@
           </div>
         </div>
         <span class="text-xs font-bold px-3 py-1 bg-purple-50 text-purple-700 rounded-full border border-purple-200">
-          🎯 التحدي الكامل
+التحدي الكامل
         </span>
       </div>
 
@@ -731,7 +733,7 @@
 
       <!-- رسالة التهنئة بالنجاح -->
       <div id="quiz-congrats" class="hidden p-6 rounded-2xl bg-gradient-to-r from-purple-600 via-pink-600 to-indigo-600 text-white text-center space-y-3 shadow-lg">
-        <span class="text-4xl block">🎉🏆✨</span>
+        <span class="text-4xl block"><svg aria-hidden="true" class="mm-icon lucide lucide-party-popper" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M10 2.015a3 3 0 0 1 .836 3.216" /><path d="M14.53 8.849c0-.798.37-1.596 1.755-1.596 1.126 0 1.855-.515 1.855-1.684C18.153 2.948 20.6 2 22 2" /><path d="M15 2h.01" /><path d="M21 16h.01" /><path d="M22 11.764a3 3 0 0 0-4.246.247" /><path d="M22 7h.01" /><path d="M3.828 15.828 8.13 20.13" /><path d="m5.46 11.462 7.001 7" /><path d="M6 3h.01" /><path d="M6.591 8.465a1 1 0 0 1 1.585-.249l7.595 7.454a1 1 0 0 1-.341 1.646l-12.134 4.68A1 1 0 0 1 2 20.713L6.54 8.579z" /></svg></span>
         <h4 class="font-black text-xl font-playpen">أحسنت صنعاً! أتقنت أسرار الخرائط الذهنية بامتياز!</h4>
         <p class="text-xs sm:text-sm text-purple-100 max-w-lg mx-auto">
           عقلك الآن جاهز لتحويل أي صفحة قرآنية مستعصية إلى لوحة إبداعية ملونة تنقشها حواسك الثلاث في ذاكرتك الدائمة!
@@ -753,8 +755,8 @@
         <!-- تمرين 1 -->
         <div class="p-5 rounded-2xl bg-purple-50/70 border border-purple-200 space-y-2">
           <div class="flex items-center justify-between">
-            <span class="text-xs font-black text-purple-800">التكليف الأول 📄</span>
-            <span class="text-lg">🎨</span>
+            <span class="text-xs font-black text-purple-800">التكليف الأول</span>
+            <span class="text-lg"><svg aria-hidden="true" class="mm-icon lucide lucide-palette" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z" /><circle cx="13.5" cy="6.5" r=".5" fill="currentColor" /><circle cx="17.5" cy="10.5" r=".5" fill="currentColor" /><circle cx="6.5" cy="12.5" r=".5" fill="currentColor" /><circle cx="8.5" cy="7.5" r=".5" fill="currentColor" /></svg></span>
           </div>
           <h4 class="font-black text-slate-900 text-sm">ارسم خريطتك الخاصة</h4>
           <p class="text-xs text-slate-600 leading-relaxed">
@@ -765,8 +767,8 @@
         <!-- تمرين 2 -->
         <div class="p-5 rounded-2xl bg-indigo-50/70 border border-indigo-200 space-y-2">
           <div class="flex items-center justify-between">
-            <span class="text-xs font-black text-indigo-800">التكليف الثاني ✋</span>
-            <span class="text-lg">🎭</span>
+            <span class="text-xs font-black text-indigo-800">التكليف الثاني</span>
+            <span class="text-lg"><svg aria-hidden="true" class="mm-icon lucide lucide-drama" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M10 11h.01" /><path d="M14 6h.01" /><path d="M18 6h.01" /><path d="M6.5 13.1h.01" /><path d="M22 5c0 9-4 12-6 12s-6-3-6-12q0-3 6-3c6 0 6 1 6 3" /><path d="M17.4 9.9c-.8.8-2 .8-2.8 0" /><path d="M10.1 7.1C9 7.2 7.7 7.7 6 8.6c-3.5 2-4.7 3.9-3.7 5.6 4.5 7.8 9.5 8.4 11.2 7.4.9-.5 1.9-2.1 1.9-4.7" /><path d="M9.1 16.5c.3-1.1 1.4-1.7 2.4-1.4" /></svg></span>
           </div>
           <h4 class="font-black text-slate-900 text-sm">تفعيل الذاكرة الإجرائية</h4>
           <p class="text-xs text-slate-600 leading-relaxed">
@@ -777,8 +779,8 @@
         <!-- تمرين 3 -->
         <div class="p-5 rounded-2xl bg-emerald-50/70 border border-emerald-200 space-y-2">
           <div class="flex items-center justify-between">
-            <span class="text-xs font-black text-emerald-800">التكليف الثالث 🔄</span>
-            <span class="text-lg">🧠</span>
+            <span class="text-xs font-black text-emerald-800">التكليف الثالث</span>
+            <span class="text-lg"><svg aria-hidden="true" class="mm-icon lucide lucide-brain" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 18V5" /><path d="M15 13a4.17 4.17 0 0 1-3-4 4.17 4.17 0 0 1-3 4" /><path d="M17.707 6.294A3 3 0 1 0 12 5a3 3 0 1 0-5.707 1.294" /><path d="M17.996 5.125a4 4 0 0 1 2.526 5.77" /><path d="M18 18a4 4 0 0 0 2-7.465" /><path d="M19.967 17.482a4 4 0 1 1-7.967.517 4 4 0 1 1-7.967-.517" /><path d="M6 18a4 4 0 0 1-2-7.465" /><path d="M6.004 5.125a4 4 0 0 0-2.526 5.77" /></svg></span>
           </div>
           <h4 class="font-black text-slate-900 text-sm">المراجعة بالاسترجاع البصري</h4>
           <p class="text-xs text-slate-600 leading-relaxed">
@@ -789,7 +791,7 @@
 
       <!-- بطاقة تشجيعية ختامية -->
       <div class="p-5 rounded-2xl bg-gradient-to-r from-purple-800 via-indigo-800 to-slate-900 text-white text-center space-y-2 shadow-md">
-        <span class="text-2xl">🌟🗺️✨</span>
+        <span class="text-2xl"><svg aria-hidden="true" class="mm-icon lucide lucide-star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg></span>
         <h4 class="font-black text-base font-playpen">مع الخرائط الذهنية.. يتحول المصحف الشريف إلى حديقة بصرية مبهجة ومحفورة في وجدانك!</h4>
         <p class="text-xs text-purple-100 font-medium">كل لون تختاره، وكل فرع تخطه بيدك، هو جسر نوراني يربط قلبك وعقلك بآيات الذكر الحكيم.</p>
       </div>
@@ -802,11 +804,11 @@
       </a>
 
       <a href="index.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-purple-50 text-purple-800 font-black hover:bg-purple-100 transition">
-        <span>فهرس الكورس الرئيسي 📚</span>
+        <span>فهرس الكورس الرئيسي</span>
       </a>
 
       <a href="lecture14.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-indigo-600 text-white font-black text-sm shadow-md hover:bg-indigo-700 hover:scale-105 active:scale-95 transition-all">
-        <span>المحاضرة التالية (المحاضرة 14: الذاكرة السمعية) 🎓 →</span>
+        <span>المحاضرة التالية (المحاضرة 14: الذاكرة السمعية) →</span>
       </a>
     </div>
 
@@ -865,12 +867,12 @@
       // Visual indicator on button
       const originalText = btnElement ? btnElement.innerHTML : '';
       if (btnElement) {
-        btnElement.innerHTML = `<span>⏳ جاري تشغيل التلاوة...</span>`;
+        btnElement.innerHTML = `<span> جاري تشغيل التلاوة...</span>`;
       }
 
       audio.play().then(() => {
         if (btnElement) {
-          btnElement.innerHTML = `<span>🔊 يتلو الآن الشيخ العفاسي...</span>`;
+          btnElement.innerHTML = `<span> يتلو الآن الشيخ العفاسي...</span>`;
         }
       }).catch(err => {
         console.warn("Audio play error, falling back to speech:", err);
@@ -901,12 +903,12 @@
 
       const originalText = btnElement ? btnElement.innerHTML : '';
       if (btnElement) {
-        btnElement.innerHTML = `<span>⏳ جاري القراءة الصوتية...</span>`;
+        btnElement.innerHTML = `<span> جاري القراءة الصوتية...</span>`;
       }
 
       onlineAudio.play().then(() => {
         if (btnElement) {
-          btnElement.innerHTML = `<span>🔊 جاري الاستماع...</span>`;
+          btnElement.innerHTML = `<span> جاري الاستماع...</span>`;
         }
       }).catch(err => {
         // Fallback to Web Speech API
@@ -946,34 +948,34 @@
 
     const branchData = {
       1: {
-        title: "الفرع الأول: الصيام وأحكامه 🌙",
+        title: "الفرع الأول: الصيام وأحكامه ",
         ayah: "﴿أُحِلَّ لَكُمْ لَيْلَةَ الصِّيَامِ الرَّفَثُ إِلَىٰ نِسَائِكُمْ...﴾",
         speechAyah: "أُحِلَّ لَكُمْ لَيْلَةَ الصِّيَامِ الرَّفَثُ إِلَىٰ نِسَائِكُمْ",
-        symbol: "🏮 فانوس وهلال رمضان",
+        symbol: " فانوس وهلال رمضان",
         colorDesc: "لون الفرع زاهٍ يميز أحكام ليالي الصيام في أول أرباع الدائرة (مع عقارب الساعة).",
         highlight: "border-purple-400 bg-purple-900/50"
       },
       2: {
-        title: "الفرع الثاني: حرمة أكل أموال الناس بالباطل 💰",
+        title: "الفرع الثاني: حرمة أكل أموال الناس بالباطل ",
         ayah: "﴿وَلَا تَأْكُلُوا أَمْوَالَكُم بَيْنَكُم بِالْبَاطِلِ وَتُدْلُوا بِهَا إِلَى الْحُكَّامِ...﴾",
         speechAyah: "وَلَا تَأْكُلُوا أَمْوَالَكُم بَيْنَكُم بِالْبَاطِلِ",
-        symbol: "❌ حقيبة نقود عليها علامة خطأ حمراء",
+        symbol: " حقيبة نقود عليها علامة خطأ حمراء",
         colorDesc: "تنبيه نفسي حاسم لمنع الرشوة وأكل الحرام، يرتبط بالرمز التحذيري المباشر.",
         highlight: "border-indigo-400 bg-indigo-900/50"
       },
       3: {
-        title: "الفرع الثالث: السؤال عن الأهلة والمواقيت ❓",
+        title: "الفرع الثالث: السؤال عن الأهلة والمواقيت ",
         ayah: "﴿يَسْأَلُونَكَ عَنِ الْأَهِلَّةِ ۖ قُلْ هِيَ مَوَاقِيتُ لِلنَّاسِ وَالْحَجِّ...﴾",
         speechAyah: "يَسْأَلُونَكَ عَنِ الْأَهِلَّةِ قُلْ هِيَ مَوَاقِيتُ لِلنَّاسِ وَالْحَجِّ",
-        symbol: "🌙❓ علامة استفهام كبيرة بجوار هلال",
+        symbol: " علامة استفهام كبيرة بجوار هلال",
         colorDesc: "يرمز لحكمة الله في دورات القمر لتحديد مواسم العبادات والمعاملات والحج.",
         highlight: "border-teal-400 bg-teal-900/50"
       },
       4: {
-        title: "الفرع الرابع: القتال في سبيل الله والدفاع عن الحق ⚔️",
+        title: "الفرع الرابع: القتال في سبيل الله والدفاع عن الحق ",
         ayah: "﴿وَقَاتِلُوا فِي سَبِيلِ اللَّهِ الَّذِينَ يُقَاتِلُونَكُمْ وَلَا تَعْتَدُوا...﴾",
         speechAyah: "وَقَاتِلُوا فِي سَبِيلِ اللَّهِ الَّذِينَ يُقَاتِلُونَكُمْ وَلَا تَعْتَدُوا",
-        symbol: "⚔️ سلاح / سيف قاطع",
+        symbol: " سلاح / سيف قاطع",
         colorDesc: "اختيار اللون الأحمر يخدم الدلالة النفسية للجهاد والقتال واليقظة الشديدة.",
         highlight: "border-rose-400 bg-rose-900/50"
       }
@@ -1002,7 +1004,7 @@
           <p class="text-xs sm:text-sm font-black text-white leading-relaxed">${data.ayah}</p>
           <div class="flex items-center justify-between flex-wrap gap-2 pt-1">
             <button onclick="playAyahAudio(${num}, this)" class="py-1.5 px-3 rounded-xl bg-purple-500 hover:bg-purple-600 text-white text-xs font-black transition flex items-center gap-1.5 shadow-md">
-              <span>🔊 استمع لتلاوة الفرع (العفاسي)</span>
+              <span> استمع لتلاوة الفرع (العفاسي)</span>
             </button>
             <p class="text-[11px] text-purple-200 leading-relaxed">${data.colorDesc}</p>
           </div>

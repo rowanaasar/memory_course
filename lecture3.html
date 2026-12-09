@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>المحاضرة الثالثة: التركيز وعوامل التشتت، تمارين زيادة التركيز، خطوات الحفظ الصحيحة</title>
   
-  <!-- Google Fonts: Alexandria & Playpen Sans Arabic -->
+  <!-- Google Fonts: Alexandria (headings) & IBM Plex Sans Arabic (body) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700;800;900&family=Playpen+Sans+Arabic:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
   
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -19,9 +19,9 @@
         extend: {
           fontFamily: {
             alexandria: ['Alexandria', 'sans-serif'],
-            playpen: ['Playpen Sans Arabic', 'cursive', 'sans-serif'],
-            cairo: ['Alexandria', 'sans-serif'],
-            amiri: ['Playpen Sans Arabic', 'cursive', 'sans-serif'],
+            playpen: ['Alexandria', 'sans-serif'],
+            cairo: ['IBM Plex Sans Arabic', 'Alexandria', 'sans-serif'],
+            amiri: ['Alexandria', 'sans-serif'],
           },
           colors: {
             brand: {
@@ -44,6 +44,8 @@
   <!-- Canvas Confetti -->
   <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
   <link rel="stylesheet" href="style.css">
+  <script src="theme.js"></script>
+  <script src="auth.js"></script>
 </head>
 <body class="bg-[#F8FAFC] text-slate-800 font-cairo antialiased selection:bg-purple-200 selection:text-purple-900 pb-24">
 
@@ -70,10 +72,10 @@
           <span>← المحاضرة 2</span>
         </a>
         <a href="#homework-section" class="px-3 py-2 rounded-xl text-xs font-black text-purple-700 bg-purple-100 hover:bg-purple-200 transition flex items-center gap-1">
-          <span>📋 الواجب</span>
+          <span>الواجب</span>
         </a>
         <button onclick="window.scrollTo({top: document.getElementById('quiz-section').offsetTop - 80, behavior: 'smooth'})" class="px-3 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-black bg-purple-600 hover:bg-purple-700 text-white shadow-md shadow-purple-500/20 active:scale-95 transition flex items-center gap-1.5">
-          <span>🎯</span>
+          <span><svg aria-hidden="true" class="mm-icon lucide lucide-target" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="12" r="10" /><circle cx="12" cy="12" r="6" /><circle cx="12" cy="12" r="2" /></svg></span>
           <span>اختبر فهمك</span>
         </button>
       </div>
@@ -89,7 +91,7 @@
       <div class="absolute -top-10 -right-10 w-64 h-64 bg-cyan-400/20 rounded-full blur-3xl pointer-events-none"></div>
       <div class="relative z-10 space-y-4">
         <div class="inline-flex items-center gap-2 px-3.5 py-1 bg-white/20 backdrop-blur-md rounded-full text-xs font-black">
-          <span>🎯 المحاضرة الثالثة</span>
+          <span>المحاضرة الثالثة</span>
           <span>•</span>
           <span>محاور المحاضرة الأساسية الـ 3</span>
         </div>
@@ -104,7 +106,7 @@
     <section class="bg-white rounded-3xl p-6 sm:p-8 border-2 border-purple-100 shadow-sm">
       <div class="flex items-center gap-3 mb-6">
         <div class="w-10 h-10 rounded-xl bg-purple-100 text-purple-700 flex items-center justify-center text-xl font-bold">
-          📋
+          <svg aria-hidden="true" class="mm-icon lucide lucide-clipboard-list" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><rect width="8" height="4" x="8" y="2" rx="1" ry="1" /><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" /><path d="M12 11h4" /><path d="M12 16h4" /><path d="M8 11h.01" /><path d="M8 16h.01" /></svg>
         </div>
         <div>
           <h3 class="text-xl font-black text-slate-900">المحاور الرئيسية للمحاضرة الثالثة</h3>
@@ -115,21 +117,21 @@
       <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
         
         <div class="p-5 rounded-2xl bg-rose-50/80 border-2 border-rose-200 shadow-sm text-center space-y-2">
-          <span class="text-3xl block">🎯</span>
+          <span class="text-3xl block"><svg aria-hidden="true" class="mm-icon lucide lucide-target" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="12" r="10" /><circle cx="12" cy="12" r="6" /><circle cx="12" cy="12" r="2" /></svg></span>
           <div class="inline-block px-3 py-0.5 bg-rose-100 text-rose-900 rounded-full text-xs font-black">المحور الأول</div>
           <h4 class="text-base font-black text-slate-900">التركيز وعوامل التشتت</h4>
           <p class="text-xs text-slate-600">عوامل التشتت الخارجية (المكان، الإضاءة، الموبايل) والداخلية (النوم، الرياضة، والغذاء).</p>
         </div>
 
         <div class="p-5 rounded-2xl bg-blue-50/80 border-2 border-blue-200 shadow-sm text-center space-y-2">
-          <span class="text-3xl block">⚡</span>
+          <span class="text-3xl block"><svg aria-hidden="true" class="mm-icon lucide lucide-zap" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z" /></svg></span>
           <div class="inline-block px-3 py-0.5 bg-blue-100 text-blue-900 rounded-full text-xs font-black">المحور الثاني</div>
           <h4 class="text-base font-black text-slate-900">تمارين زيادة معدل التركيز</h4>
           <p class="text-xs text-slate-600">تمارين عملية لإجبار الدماغ على الانتباه واليقظة ومضاعفة معدل التركيز الفردي.</p>
         </div>
 
         <div class="p-5 rounded-2xl bg-emerald-50/80 border-2 border-emerald-200 shadow-sm text-center space-y-2">
-          <span class="text-3xl block">📖</span>
+          <span class="text-3xl block"><svg aria-hidden="true" class="mm-icon lucide lucide-book-open" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 5v16" /><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" /></svg></span>
           <div class="inline-block px-3 py-0.5 bg-emerald-100 text-emerald-900 rounded-full text-xs font-black">المحور الثالث</div>
           <h4 class="text-base font-black text-slate-900">خطوات الحفظ الصحيحة</h4>
           <p class="text-xs text-slate-600">الخطوات العملية المتقنة لتثبيت الحفظ في الذاكرة الدائمة وعدم نسيانه.</p>
@@ -138,19 +140,19 @@
       </div>
     </section>
 
-    <!-- 1️⃣ المحور الأول: عوامل التشتت (الخارجية والداخلية) -->
+    <!-- 1 المحور الأول: عوامل التشتت (الخارجية والداخلية) -->
     <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-8">
       
       <div class="flex items-center gap-3 border-b border-slate-100 pb-4">
         <span class="w-10 h-10 rounded-2xl bg-rose-600 text-white flex items-center justify-center font-black text-lg shadow-md shadow-rose-500/20">1</span>
         <div>
-          <h3 class="text-2xl font-black text-slate-900">عوامل التشتت ومعدل التركيز 🎯⚡</h3>
+          <h3 class="text-2xl font-black text-slate-900">عوامل التشتت ومعدل التركيز</h3>
           <p class="text-xs text-slate-500 font-semibold">معدل التركيز يختلف من شخص لآخر، وهذه هي العوامل التي تسلبه منك</p>
         </div>
       </div>
 
       <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 text-xs sm:text-sm font-semibold text-slate-700 leading-relaxed">
-        💡 <strong>حقيقة علمية:</strong> معدل التركيز ليس ثابتاً عند الجميع، بل يختلف من شخص لآخر. وقبل أن نبدأ في تدريب الدماغ على مضاعفة سرعة حفظه، يجب أولاً سد الثغرات التي تُشتت انتباهك وتستنزف طاقتك!
+        <svg aria-hidden="true" class="mm-icon lucide lucide-lightbulb" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" /><path d="M9 18h6" /><path d="M10 22h4" /></svg> <strong>حقيقة علمية:</strong> معدل التركيز ليس ثابتاً عند الجميع، بل يختلف من شخص لآخر. وقبل أن نبدأ في تدريب الدماغ على مضاعفة سرعة حفظه، يجب أولاً سد الثغرات التي تُشتت انتباهك وتستنزف طاقتك!
       </div>
 
       <!-- تصنيف عوامل التشتت: خارجية وداخلية -->
@@ -160,33 +162,33 @@
         <div class="p-6 rounded-3xl bg-gradient-to-b from-rose-50 to-white border-2 border-rose-200 space-y-4 shadow-sm">
           <div class="flex items-center justify-between">
             <span class="px-3 py-1 bg-rose-200 text-rose-900 rounded-full text-xs font-black">أولاً: عوامل خارجية</span>
-            <span class="text-3xl">🚪📢</span>
+            <span class="text-3xl"><svg aria-hidden="true" class="mm-icon lucide lucide-door-open" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M10 21H2" /><path d="M10 3H7a2 2 0 0 0-2 2v16" /><path d="M14 12h.01" /><path d="M19 21V5a2 2 0 0 0-1.675-1.974l-6.163-1.013A1 1 0 0 0 10 3v18a1 1 0 0 0 1.124.992z" /><path d="M22 21h-3" /></svg></span>
           </div>
           <h4 class="text-lg font-black text-slate-900">عوامل التشتت في البيئة المحيطة:</h4>
           
           <ul class="space-y-3 text-xs sm:text-sm text-slate-700">
             <li class="p-3 bg-white rounded-xl border border-rose-100 flex items-start gap-2.5">
-              <span class="text-rose-500 text-base">❌</span>
+              <span class="text-rose-500 text-base"><svg aria-hidden="true" class="mm-icon lucide lucide-circle-x" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="12" r="10" /><path d="m15 9-6 6" /><path d="m9 9 6 6" /></svg></span>
               <span><strong>المكان غير المريح:</strong> الجلوس في مكان غير مرتب أو على مقعد يسبب ألماً جسدياً.</span>
             </li>
             <li class="p-3 bg-white rounded-xl border border-rose-100 flex items-start gap-2.5">
-              <span class="text-rose-500 text-base">❌</span>
+              <span class="text-rose-500 text-base"><svg aria-hidden="true" class="mm-icon lucide lucide-circle-x" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="12" r="10" /><path d="m15 9-6 6" /><path d="m9 9 6 6" /></svg></span>
               <span><strong>الإضاءة غير المضبوطة:</strong> إضاءة خافتة تسبب النعاس أو ساطعة جداً تجهد العينين.</span>
             </li>
             <li class="p-3 bg-white rounded-xl border border-rose-100 flex items-start gap-2.5">
-              <span class="text-rose-500 text-base">❌</span>
+              <span class="text-rose-500 text-base"><svg aria-hidden="true" class="mm-icon lucide lucide-circle-x" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="12" r="10" /><path d="m15 9-6 6" /><path d="m9 9 6 6" /></svg></span>
               <span><strong>الهاتف المحمول:</strong> وجود الهاتف بجانبك يسرق انتباهك حتى لو كان صامتاً!</span>
             </li>
             <li class="p-3 bg-white rounded-xl border border-rose-100 flex items-start gap-2.5">
-              <span class="text-rose-500 text-base">❌</span>
+              <span class="text-rose-500 text-base"><svg aria-hidden="true" class="mm-icon lucide lucide-circle-x" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="12" r="10" /><path d="m15 9-6 6" /><path d="m9 9 6 6" /></svg></span>
               <span><strong>الضوضاء المحيطة:</strong> أصوات الشارع أو الأحاديث الجانبية العالية.</span>
             </li>
             <li class="p-3 bg-white rounded-xl border border-rose-100 flex items-start gap-2.5">
-              <span class="text-rose-500 text-base">❌</span>
+              <span class="text-rose-500 text-base"><svg aria-hidden="true" class="mm-icon lucide lucide-circle-x" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="12" r="10" /><path d="m15 9-6 6" /><path d="m9 9 6 6" /></svg></span>
               <span><strong>ارتفاع وانخفاض سطح المكتب:</strong> عدم تناسب ارتفاع المكتب مع الكرسي يجهد الرقبة والظهر.</span>
             </li>
             <li class="p-3 bg-white rounded-xl border border-rose-100 flex items-start gap-2.5">
-              <span class="text-rose-500 text-base">❌</span>
+              <span class="text-rose-500 text-base"><svg aria-hidden="true" class="mm-icon lucide lucide-circle-x" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="12" r="10" /><path d="m15 9-6 6" /><path d="m9 9 6 6" /></svg></span>
               <span><strong>التلفزيون والشاشات:</strong> تشغيل التلفزيون في نفس الغرفة أو على مرمى بصرك.</span>
             </li>
           </ul>
@@ -197,27 +199,27 @@
           <div class="space-y-4">
             <div class="flex items-center justify-between">
               <span class="px-3 py-1 bg-amber-200 text-amber-900 rounded-full text-xs font-black">ثانياً: عوامل داخلية</span>
-              <span class="text-3xl">💤🥗</span>
+              <span class="text-3xl"><svg aria-hidden="true" class="mm-icon lucide lucide-bed" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M2 4v16" /><path d="M2 8h18a2 2 0 0 1 2 2v10" /><path d="M2 17h20" /><path d="M6 8v9" /></svg></span>
             </div>
             <h4 class="text-lg font-black text-slate-900">عوامل التشتت داخل جسدك وعاداتك:</h4>
             
             <ul class="space-y-3 text-xs sm:text-sm text-slate-700">
               <li class="p-3.5 bg-white rounded-xl border border-amber-100 flex items-start gap-2.5">
-                <span class="text-amber-500 text-base">⚠️</span>
+                <span class="text-amber-500 text-base"><svg aria-hidden="true" class="mm-icon lucide lucide-triangle-alert" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3" /><path d="M12 9v4" /><path d="M12 17h.01" /></svg></span>
                 <div>
                   <strong>عدم انتظام النوم:</strong>
                   <p class="text-slate-600 text-xs mt-0.5">سواء النوم أقل من الكافي (إرهاق وخلايا مجهدة) أو النوم الزائد عن حده (خمول وبلادة في الاستجابة الذهنية!).</p>
                 </div>
               </li>
               <li class="p-3.5 bg-white rounded-xl border border-amber-100 flex items-start gap-2.5">
-                <span class="text-amber-500 text-base">⚠️</span>
+                <span class="text-amber-500 text-base"><svg aria-hidden="true" class="mm-icon lucide lucide-triangle-alert" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3" /><path d="M12 9v4" /><path d="M12 17h.01" /></svg></span>
                 <div>
                   <strong>عدم ممارسة الرياضة والحركة:</strong>
                   <p class="text-slate-600 text-xs mt-0.5">قلة النشاط البدني تقلل تدفق الأكسجين والدماء النقية إلى الدماغ، مما يسبب الشرود السريع.</p>
                 </div>
               </li>
               <li class="p-3.5 bg-white rounded-xl border border-amber-100 flex items-start gap-2.5">
-                <span class="text-amber-500 text-base">⚠️</span>
+                <span class="text-amber-500 text-base"><svg aria-hidden="true" class="mm-icon lucide lucide-triangle-alert" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3" /><path d="M12 9v4" /><path d="M12 17h.01" /></svg></span>
                 <div>
                   <strong>سوء التغذية والجفاف:</strong>
                   <p class="text-slate-600 text-xs mt-0.5">نقص شرب الماء (أقل من 2 لتر) والاعتماد على الأطعمة الدسمة أو السكريات الضارة التي تسبب هبوط التركيز.</p>
@@ -227,7 +229,7 @@
           </div>
 
           <div class="p-3 bg-amber-100/60 rounded-xl text-xs font-bold text-amber-900 border border-amber-200 text-center">
-            🌱 تخلص من مشتت واحد خارجي ومشتت داخلي كل أسبوع لمضاعفة تركيزك!
+تخلص من مشتت واحد خارجي ومشتت داخلي كل أسبوع لمضاعفة تركيزك!
           </div>
         </div>
 
@@ -235,13 +237,13 @@
 
     </section>
 
-    <!-- 2️⃣ المحور الثاني: تمارين زيادة معدل التركيز (4 تمارين عملية) -->
+    <!-- 2 المحور الثاني: تمارين زيادة معدل التركيز (4 تمارين عملية) -->
     <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-8">
       
       <div class="flex items-center gap-3 border-b border-slate-100 pb-4">
         <span class="w-10 h-10 rounded-2xl bg-blue-600 text-white flex items-center justify-center font-black text-lg shadow-md shadow-blue-500/20">2</span>
         <div>
-          <h3 class="text-2xl font-black text-slate-900">تمارين عملية لزيادة معدل التركيز 🧠⚡</h3>
+          <h3 class="text-2xl font-black text-slate-900">تمارين عملية لزيادة معدل التركيز</h3>
           <p class="text-xs text-slate-500 font-semibold">تدريبات غير تقليدية لإجبار الدماغ على اليقظة والانتباه الفوري</p>
         </div>
       </div>
@@ -251,7 +253,7 @@
         
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-indigo-100 pb-4">
           <div class="flex items-center gap-3">
-            <span class="w-10 h-10 rounded-2xl bg-indigo-600 text-white flex items-center justify-center font-black text-lg shadow-md shadow-indigo-500/20">🔄</span>
+            <span class="w-10 h-10 rounded-2xl bg-indigo-600 text-white flex items-center justify-center font-black text-lg shadow-md shadow-indigo-500/20"><svg aria-hidden="true" class="mm-icon lucide lucide-refresh-cw" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" /><path d="M21 3v5h-5" /><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" /><path d="M8 16H3v5" /></svg></span>
             <div>
               <div class="flex items-center gap-2">
                 <span class="px-2.5 py-0.5 bg-indigo-200 text-indigo-900 rounded-full text-xs font-black">التمرين الأول</span>
@@ -262,7 +264,7 @@
           </div>
 
           <div class="flex items-center gap-1.5 bg-white px-3 py-1.5 rounded-xl border border-indigo-200 text-xs font-bold text-indigo-800 self-start sm:self-auto">
-            <span>✨ تدريبان منفصلان:</span>
+            <span>تدريبان منفصلان:</span>
             <span class="text-indigo-600 font-black">1. عكس الكلمات | 2. عكس الحروف</span>
           </div>
         </div>
@@ -283,7 +285,7 @@
           <!-- مثال توضيحي للشرح -->
           <div class="p-3.5 bg-blue-50/70 border border-blue-200 rounded-xl space-y-1.5 text-xs">
             <div class="font-black text-blue-900 flex items-center gap-1.5">
-              <span>💡 مثال توضيحي لطريقة التمرين:</span>
+              <span>مثال توضيحي لطريقة التمرين:</span>
             </div>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1 font-semibold text-slate-700">
               <div class="p-2 bg-white rounded-lg border border-blue-100">
@@ -317,10 +319,10 @@
 
               <div class="flex items-center gap-2">
                 <button onclick="prevWordSentence()" class="px-3 py-1 bg-white border border-slate-200 hover:bg-slate-100 text-slate-700 text-xs font-bold rounded-lg transition">
-                  السابقة ➡️
+                  السابقة →
                 </button>
                 <button onclick="nextWordSentence()" class="px-3 py-1 bg-white border border-slate-200 hover:bg-slate-100 text-slate-700 text-xs font-bold rounded-lg transition">
-                  التالية ⬅️
+                  التالية ←
                 </button>
               </div>
             </div>
@@ -336,11 +338,11 @@
             <!-- زر إظهار الحل الأصلي -->
             <div class="space-y-2">
               <button onclick="toggleWordAnswer()" id="word-ans-btn" class="w-full sm:w-auto px-5 py-2 bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-black rounded-xl shadow-sm transition">
-                اضغط لإظهار المعنى الأصلي الصحيح 👁️
+                اضغط لإظهار المعنى الأصلي الصحيح
               </button>
 
               <div id="word-ans-box" class="hidden p-3 bg-emerald-50 border border-emerald-200 rounded-xl text-xs sm:text-sm font-black text-emerald-900 flex items-center justify-between">
-                <span id="word-ans-text">✅ الجملة الأصلية: "الصبر والاجتهاد هو طريق النجاح."</span>
+                <span id="word-ans-text">الجملة الأصلية: "الصبر والاجتهاد هو طريق النجاح."</span>
                 <span class="text-xs text-emerald-700 bg-white px-2 py-0.5 rounded-lg border border-emerald-200">أحسنت!</span>
               </div>
             </div>
@@ -365,7 +367,7 @@
           <!-- مثال توضيحي للشرح -->
           <div class="p-3.5 bg-purple-50/70 border border-purple-200 rounded-xl space-y-1.5 text-xs">
             <div class="font-black text-purple-900 flex items-center gap-1.5">
-              <span>💡 مثال توضيحي لطريقة قراءة الحروف المعكوسة:</span>
+              <span>مثال توضيحي لطريقة قراءة الحروف المعكوسة:</span>
             </div>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1 font-semibold text-slate-700">
               <div class="p-2 bg-white rounded-lg border border-purple-100">
@@ -399,10 +401,10 @@
 
               <div class="flex items-center gap-2">
                 <button onclick="prevLetterSentence()" class="px-3 py-1 bg-white border border-slate-200 hover:bg-slate-100 text-slate-700 text-xs font-bold rounded-lg transition">
-                  السابقة ➡️
+                  السابقة →
                 </button>
                 <button onclick="nextLetterSentence()" class="px-3 py-1 bg-white border border-slate-200 hover:bg-slate-100 text-slate-700 text-xs font-bold rounded-lg transition">
-                  التالية ⬅️
+                  التالية ←
                 </button>
               </div>
             </div>
@@ -418,11 +420,11 @@
             <!-- زر إظهار الحل الأصلي -->
             <div class="space-y-2">
               <button onclick="toggleLetterAnswer()" id="letter-ans-btn" class="w-full sm:w-auto px-5 py-2 bg-purple-600 hover:bg-purple-700 text-white text-xs font-black rounded-xl shadow-sm transition">
-                اضغط لإظهار الجملة الأصلية 👁️
+                اضغط لإظهار الجملة الأصلية
               </button>
 
               <div id="letter-ans-box" class="hidden p-3 bg-emerald-50 border border-emerald-200 rounded-xl text-xs sm:text-sm font-black text-emerald-900 flex items-center justify-between">
-                <span id="letter-ans-text">✅ الجملة الأصلية: "العقل السليم في الجسم السليم."</span>
+                <span id="letter-ans-text">الجملة الأصلية: "العقل السليم في الجسم السليم."</span>
                 <span class="text-xs text-emerald-700 bg-white px-2 py-0.5 rounded-lg border border-emerald-200">تركيز رائع!</span>
               </div>
             </div>
@@ -438,10 +440,10 @@
         
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-purple-100 pb-4">
           <div class="flex items-center gap-3">
-            <span class="w-10 h-10 rounded-2xl bg-purple-600 text-white flex items-center justify-center font-black text-lg shadow-md shadow-purple-500/20">📝</span>
+            <span class="w-10 h-10 rounded-2xl bg-purple-600 text-white flex items-center justify-center font-black text-lg shadow-md shadow-purple-500/20"><svg aria-hidden="true" class="mm-icon lucide lucide-notebook-pen" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4" /><path d="M2 6h4" /><path d="M2 10h4" /><path d="M2 14h4" /><path d="M2 18h4" /><path d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z" /></svg></span>
             <div>
               <div class="flex items-center gap-2">
-                <span class="px-2.5 py-0.5 bg-purple-200 text-purple-900 rounded-full text-xs font-black">التمرين الثاني ⭐</span>
+                <span class="px-2.5 py-0.5 bg-purple-200 text-purple-900 rounded-full text-xs font-black">التمرين الثاني</span>
                 <h4 class="text-xl font-black text-slate-900">تمرين عد الكلمات في الأسطر (بالعين والذهن فقط!)</h4>
               </div>
               <p class="text-slate-600 text-xs sm:text-sm mt-0.5">نماذج متعددة لاختبار دقة التركيز البصري والعد الصامت</p>
@@ -449,14 +451,14 @@
           </div>
 
           <div class="flex items-center gap-1.5 bg-white px-3 py-1.5 rounded-xl border border-purple-200 text-xs font-bold text-purple-800 self-start sm:self-auto">
-            <span>📚 يحتوي على:</span>
+            <span>يحتوي على:</span>
             <span class="text-purple-600 font-black">5 نصوص تدريبية مختلفة</span>
           </div>
         </div>
         
         <!-- Strict Conditions Badge -->
         <div class="p-3.5 bg-amber-100 border border-amber-300 rounded-xl text-amber-950 text-xs font-bold space-y-1">
-          <span class="block font-black text-amber-900">⚠️ الشروط الصارمة لهذا التمرين:</span>
+          <span class="block font-black text-amber-900">الشروط الصارمة لهذا التمرين:</span>
           <p>• <strong>ممنوع العد بصوت نهائياً</strong> (لا تهمس ولا تحرك شفتيك بذكر الأرقام).</p>
           <p>• <strong>ممنوع الإشارة بالإصبع أو بالقلم</strong> (عينك وعقلك فقط هما من يقومان بمسح الأسطر والعد!).</p>
         </div>
@@ -478,17 +480,17 @@
 
             <div class="flex items-center gap-2">
               <button onclick="prevCountSample()" class="px-3 py-1 bg-slate-50 border border-slate-200 hover:bg-slate-100 text-slate-700 text-xs font-bold rounded-lg transition">
-                السابق ➡️
+                السابق →
               </button>
               <button onclick="nextCountSample()" class="px-3 py-1 bg-slate-50 border border-slate-200 hover:bg-slate-100 text-slate-700 text-xs font-bold rounded-lg transition">
-                التالي ⬅️
+                التالي ←
               </button>
             </div>
           </div>
 
           <!-- عنوان النص الحالي -->
           <div class="flex items-center justify-between text-xs">
-            <span class="font-black text-purple-900" id="count-sample-title">📖 النص الأول (عن طاقات العقل والتركيز):</span>
+            <span class="font-black text-purple-900" id="count-sample-title">النص الأول (عن طاقات العقل والتركيز):</span>
             <span class="text-slate-400 font-semibold" id="count-sample-lines">عدد الأسطر: 5 أسطر</span>
           </div>
 
@@ -503,7 +505,7 @@
             <div class="flex items-center gap-2">
               <input type="number" id="user-word-count" placeholder="اكتب العدد..." class="px-4 py-2 border-2 border-purple-300 rounded-xl text-center font-bold text-sm w-36 focus:outline-none focus:border-purple-600 bg-white">
               <button onclick="verifyWordCount()" class="px-5 py-2 bg-purple-600 hover:bg-purple-700 text-white rounded-xl text-xs font-black transition whitespace-nowrap shadow-sm">
-                تحقق من دقتك ✅
+                تحقق من دقتك
               </button>
             </div>
             <span id="word-count-feedback" class="text-xs font-black"></span>
@@ -517,7 +519,7 @@
       <div class="p-6 rounded-2xl bg-gradient-to-r from-emerald-50 to-teal-50 border-2 border-emerald-200 space-y-4">
         <div class="flex items-center justify-between">
           <span class="px-3 py-1 bg-emerald-200 text-emerald-900 rounded-full text-xs font-black">التمرين الثالث</span>
-          <span class="text-2xl">🔢🤫</span>
+          <span class="text-2xl"><svg aria-hidden="true" class="mm-icon lucide lucide-calculator" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><rect width="16" height="20" x="4" y="2" rx="2" /><line x1="8" x2="16" y1="6" y2="6" /><line x1="16" x2="16" y1="14" y2="18" /><path d="M16 10h.01" /><path d="M12 10h.01" /><path d="M8 10h.01" /><path d="M12 14h.01" /><path d="M8 14h.01" /><path d="M12 18h.01" /><path d="M8 18h.01" /></svg></span>
         </div>
         <h4 class="text-lg font-black text-slate-900">3. تمرين العد الرقمي الصامت (في الدماغ فقط!)</h4>
         <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
@@ -542,13 +544,13 @@
 
     </section>
 
-    <!-- 3️⃣ المحور الثالث: تمرين الاسترخاء (فوائده، خطواته، ومؤقت 4-2-8) -->
+    <!-- 3 المحور الثالث: تمرين الاسترخاء (فوائده، خطواته، ومؤقت 4-2-8) -->
     <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-8">
       
       <div class="flex items-center gap-3 border-b border-slate-100 pb-4">
         <span class="w-10 h-10 rounded-2xl bg-emerald-600 text-white flex items-center justify-center font-black text-lg shadow-md shadow-emerald-500/20">3</span>
         <div>
-          <h3 class="text-2xl font-black text-slate-900">تمرين الاسترخاء الذهني والجسدي (Relaxation Technique) 🧘‍♂️🌿</h3>
+          <h3 class="text-2xl font-black text-slate-900">تمرين الاسترخاء الذهني والجسدي (Relaxation Technique)</h3>
           <p class="text-xs text-slate-500 font-semibold">السلاح الأقوى لتنظيم ضربات القلب وتصفية الذهن لنوم عميق وتثبيت خارق</p>
         </div>
       </div>
@@ -558,19 +560,19 @@
         <h4 class="font-black text-slate-900 text-base">فوائد تمرين الاسترخاء للدماغ والذاكرة:</h4>
         <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-center">
           <div class="p-4 bg-emerald-50 rounded-2xl border border-emerald-200 space-y-1">
-            <span class="text-2xl block">💓</span>
+            <span class="text-2xl block"><svg aria-hidden="true" class="mm-icon lucide lucide-heart-pulse" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5" /><path d="M3.22 13H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27" /></svg></span>
             <span class="font-black text-xs text-emerald-900">تنظيم ضربات القلب</span>
           </div>
           <div class="p-4 bg-blue-50 rounded-2xl border border-blue-200 space-y-1">
-            <span class="text-2xl block">⚡</span>
+            <span class="text-2xl block"><svg aria-hidden="true" class="mm-icon lucide lucide-zap" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z" /></svg></span>
             <span class="font-black text-xs text-blue-900">زيادة معدل التركيز</span>
           </div>
           <div class="p-4 bg-indigo-50 rounded-2xl border border-indigo-200 space-y-1">
-            <span class="text-2xl block">🌙</span>
+            <span class="text-2xl block"><svg aria-hidden="true" class="mm-icon lucide lucide-moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" /></svg></span>
             <span class="font-black text-xs text-indigo-900">مساعدة على نوم أفضل</span>
           </div>
           <div class="p-4 bg-purple-50 rounded-2xl border border-purple-200 space-y-1">
-            <span class="text-2xl block">🕊️</span>
+            <span class="text-2xl block"><svg aria-hidden="true" class="mm-icon lucide lucide-bird" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M16 7h.01" /><path d="M3.4 18H12a8 8 0 0 0 8-8V7a4 4 0 0 0-7.28-2.3L2 20" /><path d="m20 7 2 .5-2 .5" /><path d="M10 18v3" /><path d="M14 17.75V21" /><path d="M7 18a6 6 0 0 0 3.84-10.61" /></svg></span>
             <span class="font-black text-xs text-purple-900">التخلص التام من التوتر</span>
           </div>
         </div>
@@ -609,13 +611,13 @@
         <!-- الرسم التوضيحي الإرشادي للجلسة الصحيحة -->
         <div class="md:col-span-5 flex justify-center">
           <div class="w-full max-w-xs p-6 bg-gradient-to-b from-emerald-100/60 via-teal-50 to-white rounded-3xl border-2 border-emerald-200 text-center space-y-3 shadow-sm">
-            <div class="text-7xl animate-float select-none">🧘‍♂️</div>
+            <div class="text-7xl animate-float select-none"><svg aria-hidden="true" class="mm-icon lucide lucide-person-standing" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 8v6" /><path d="m16 21-.59-1.27A32.6 32.6 0 0 0 12 14a32.6 32.6 0 0 0-3.41 5.73L8 21" /><path d="M5 6s3.5 2 7 2 7-2 7-2" /><circle cx="12" cy="4" r="1" fill="currentColor" /></svg></div>
             <div class="space-y-1">
               <span class="font-black text-sm text-emerald-950 block">وضعية الاسترخاء المثالية</span>
               <span class="text-[11px] text-slate-600 block">ظهر مشدود • أقدام على الأرض • يد على الركبة • عيون مغلقة</span>
             </div>
             <div class="pt-2 border-t border-emerald-200 text-[11px] text-emerald-800 font-bold">
-              ⏱️ 5 دقائق يومياً = تصفية تامة للعقل
+5 دقائق يومياً = تصفية تامة للعقل
             </div>
           </div>
         </div>
@@ -628,7 +630,7 @@
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div class="space-y-1">
             <div class="inline-flex items-center gap-1.5 px-3 py-1 bg-white/20 rounded-full text-xs font-black">
-              <span>🌬️ مؤقت الاسترخاء التفاعلي</span>
+              <span>مؤقت الاسترخاء التفاعلي</span>
             </div>
             <h4 class="text-xl sm:text-2xl font-black">قاعدة التنفس (4 - 2 - 8)</h4>
             <p class="text-emerald-200 text-xs sm:text-sm">
@@ -639,7 +641,7 @@
           </div>
 
           <button onclick="toggleRelaxationTimer()" id="relax-timer-btn" class="px-6 py-3 rounded-2xl bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-black text-sm shadow-xl transition active:scale-95 whitespace-nowrap self-start sm:self-auto">
-            ابدأ جلسة الاسترخاء (5 دقائق) ⏱️
+            ابدأ جلسة الاسترخاء (5 دقائق)
           </button>
         </div>
 
@@ -647,7 +649,7 @@
         <div class="py-8 flex flex-col items-center justify-center text-center">
           <div class="relative flex items-center justify-center">
             <div id="relax-circle" class="w-40 h-40 sm:w-48 sm:h-48 rounded-full bg-gradient-to-tr from-emerald-500 via-teal-400 to-cyan-400 flex flex-col items-center justify-center text-white shadow-2xl transition-all duration-1000">
-              <span id="relax-phase-icon" class="text-3xl mb-1 select-none">🌿</span>
+              <span id="relax-phase-icon" class="text-3xl mb-1 select-none"><svg aria-hidden="true" class="mm-icon lucide lucide-leaf" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M11 20a10 10 0 0 0 10-10 25.9 25.9 0 0 0-1.04-7.281 1 1 0 0 0-1.755-.325C15.833 5.5 13 5.5 9.8 6.1A7 7 0 0 0 11 20" /><path d="M2 21a5 5 0 0 1 2.911-4.544C7.613 15.212 8.351 15.24 11 13" /></svg></span>
               <span id="relax-phase-title" class="text-base sm:text-lg font-black">استعد...</span>
               <span id="relax-counter" class="text-xl font-mono font-black mt-0.5">--</span>
             </div>
@@ -662,13 +664,13 @@
 
     </section>
 
-    <!-- 4️⃣ المحور الرابع: خطوات الحفظ الصحيحة (رؤوس الآيات بالمعكوس) -->
+    <!-- 4 المحور الرابع: خطوات الحفظ الصحيحة (رؤوس الآيات بالمعكوس) -->
     <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-8">
       
       <div class="flex items-center gap-3 border-b border-slate-100 pb-4">
         <span class="w-10 h-10 rounded-2xl bg-purple-600 text-white flex items-center justify-center font-black text-lg shadow-md shadow-purple-500/20">4</span>
         <div>
-          <h3 class="text-2xl font-black text-slate-900">خطوات الحفظ الصحيحة وكتابة رؤوس الآيات 📖✍️</h3>
+          <h3 class="text-2xl font-black text-slate-900">خطوات الحفظ الصحيحة وكتابة رؤوس الآيات</h3>
           <p class="text-xs text-slate-500 font-semibold">دمج روتين ما قبل النوم مع التكنيك العصبي الجديد: كتابة رؤوس الآيات بالمعكوس</p>
         </div>
       </div>
@@ -685,8 +687,8 @@
       <!-- الجديد المضاف: كتابة رؤوس الآيات بالمعكوس -->
       <div class="p-6 rounded-3xl bg-gradient-to-r from-indigo-50 via-purple-50 to-pink-50 border-2 border-indigo-300 space-y-4 shadow-sm">
         <div class="flex items-center gap-2">
-          <span class="px-3 py-1 bg-indigo-200 text-indigo-900 rounded-full text-xs font-black">التكنيك الجديد المضاف اليوم ⭐</span>
-          <span class="text-xl">✨</span>
+          <span class="px-3 py-1 bg-indigo-200 text-indigo-900 rounded-full text-xs font-black">التكنيك الجديد المضاف اليوم</span>
+          <span class="text-xl"><svg aria-hidden="true" class="mm-icon lucide lucide-sparkles" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /><path d="M20 2v4" /><path d="M22 4h-4" /><circle cx="4" cy="20" r="2" /></svg></span>
         </div>
         <h4 class="text-lg sm:text-xl font-black text-slate-900">
           كتابة "رؤوس الآيات فقط" في الكراسة قبل النوم بالمعكوس!
@@ -712,7 +714,7 @@
 
           <div class="p-4 bg-white rounded-2xl border-2 border-purple-300 text-center space-y-2 shadow-md">
             <span class="w-8 h-8 rounded-full bg-pink-600 text-white text-xs font-black inline-flex items-center justify-center">3</span>
-            <h5 class="font-black text-xs text-purple-950">باليدين معاً بالمعكوس 🤹</h5>
+            <h5 class="font-black text-xs text-purple-950">باليدين معاً بالمعكوس</h5>
             <p class="text-[11px] text-purple-900 font-bold">امسك قلمين واكتب رؤوس الآيات باليدين في نفس اللحظة بالمعكوس!</p>
           </div>
 
@@ -721,15 +723,15 @@
 
     </section>
 
-    <!-- 5️⃣ الواجب والمهام العملية التراكمية الإجمالية (Homework Checklist) -->
+    <!-- 5 الواجب والمهام العملية التراكمية الإجمالية (Homework Checklist) -->
     <section id="homework-section" class="bg-gradient-to-br from-slate-900 via-indigo-950 to-purple-950 text-white rounded-3xl p-6 sm:p-10 shadow-xl space-y-8">
       
       <div class="space-y-2">
         <div class="inline-flex items-center gap-2 px-3 py-1 bg-white/20 rounded-full text-xs font-black">
-          <span>📋 الواجب الشامل</span>
+          <span>الواجب الشامل</span>
         </div>
         <h3 class="text-2xl sm:text-3xl font-black">
-          الواجب العملي التراكمي الإجمالي للمحاضرة الثالثة 🌟
+          الواجب العملي التراكمي الإجمالي للمحاضرة الثالثة
         </h3>
         <p class="text-purple-200 text-xs sm:text-sm max-w-2xl">
           قائمتك اليومية للمهام العملية المدمجة من المحاضرة الأولى والثانية والثالثة:
@@ -740,7 +742,7 @@
         
         <!-- Task 1: حفظ صفحة وتدوين الوقت -->
         <div class="p-4 bg-white/10 backdrop-blur-sm rounded-2xl border border-white/15 flex items-start gap-3">
-          <span class="text-2xl">📖</span>
+          <span class="text-2xl"><svg aria-hidden="true" class="mm-icon lucide lucide-book-open" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 5v16" /><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" /></svg></span>
           <div>
             <h5 class="font-black text-sm text-white">1. حفظ صفحة كاملة وتدوين الوقت</h5>
             <p class="text-xs text-purple-200 mt-0.5">حفظ صفحة من القرآن وتدوين الوقت المستغرق لمتابعة تطور سرعتك.</p>
@@ -749,7 +751,7 @@
 
         <!-- Task 2: رسم وتلوين 10 دقائق -->
         <div class="p-4 bg-white/10 backdrop-blur-sm rounded-2xl border border-white/15 flex items-start gap-3">
-          <span class="text-2xl">🎨</span>
+          <span class="text-2xl"><svg aria-hidden="true" class="mm-icon lucide lucide-palette" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z" /><circle cx="13.5" cy="6.5" r=".5" fill="currentColor" /><circle cx="17.5" cy="10.5" r=".5" fill="currentColor" /><circle cx="6.5" cy="12.5" r=".5" fill="currentColor" /><circle cx="8.5" cy="7.5" r=".5" fill="currentColor" /></svg></span>
           <div>
             <h5 class="font-black text-sm text-white">2. تمرين الرسم والتلوين (10 دقائق)</h5>
             <p class="text-xs text-purple-200 mt-0.5">رسم باليمين، بالشمال، وباليدين معاً مع الشروط: عدم الخروج عن الحدود وتظليل كل جزء.</p>
@@ -758,7 +760,7 @@
 
         <!-- Task 3: كتابة باليمين والشمال معا -->
         <div class="p-4 bg-white/10 backdrop-blur-sm rounded-2xl border border-white/15 flex items-start gap-3">
-          <span class="text-2xl">✍️</span>
+          <span class="text-2xl"><svg aria-hidden="true" class="mm-icon lucide lucide-pen-line" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M13 21h8" /><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" /></svg></span>
           <div>
             <h5 class="font-black text-sm text-white">3. كتابة باليمين والشمال معاً</h5>
             <p class="text-xs text-purple-200 mt-0.5">كتابة نص في نفس الوقت بكلتا اليدين مع تركيز النظر في منتصف الصفحة.</p>
@@ -767,7 +769,7 @@
 
         <!-- Task 4: كتابة بالمعكوس -->
         <div class="p-4 bg-white/10 backdrop-blur-sm rounded-2xl border border-white/15 flex items-start gap-3">
-          <span class="text-2xl">🔄</span>
+          <span class="text-2xl"><svg aria-hidden="true" class="mm-icon lucide lucide-refresh-cw" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" /><path d="M21 3v5h-5" /><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" /><path d="M8 16H3v5" /></svg></span>
           <div>
             <h5 class="font-black text-sm text-white">4. كتابة رؤوس الآيات بالمعكوس</h5>
             <p class="text-xs text-purple-200 mt-0.5">كتابة رؤوس الآيات باليمين والشمال والاثنين معاً بالمعكوس قبل النوم.</p>
@@ -776,7 +778,7 @@
 
         <!-- Task 5: تمارين التركيز -->
         <div class="p-4 bg-white/10 backdrop-blur-sm rounded-2xl border border-white/15 flex items-start gap-3">
-          <span class="text-2xl">🎯</span>
+          <span class="text-2xl"><svg aria-hidden="true" class="mm-icon lucide lucide-target" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="12" r="10" /><circle cx="12" cy="12" r="6" /><circle cx="12" cy="12" r="2" /></svg></span>
           <div>
             <h5 class="font-black text-sm text-white">5. أداء تمارين التركيز</h5>
             <p class="text-xs text-purple-200 mt-0.5">القراءة المعكوسة، عد كلمات الأسطر ذهنياً بدون صوت، والعد الرقمي الصامت.</p>
@@ -785,7 +787,7 @@
 
         <!-- Task 6: تمرين الاسترخاء -->
         <div class="p-4 bg-white/10 backdrop-blur-sm rounded-2xl border border-white/15 flex items-start gap-3">
-          <span class="text-2xl">🧘‍♂️</span>
+          <span class="text-2xl"><svg aria-hidden="true" class="mm-icon lucide lucide-person-standing" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 8v6" /><path d="m16 21-.59-1.27A32.6 32.6 0 0 0 12 14a32.6 32.6 0 0 0-3.41 5.73L8 21" /><path d="M5 6s3.5 2 7 2 7-2 7-2" /><circle cx="12" cy="4" r="1" fill="currentColor" /></svg></span>
           <div>
             <h5 class="font-black text-sm text-white">6. أداء تمرين الاسترخاء (5 دقائق)</h5>
             <p class="text-xs text-purple-200 mt-0.5">تطبيق جلسة الاسترخاء وتنفس (4 شهيق - 2 كتم - 8 زفير) لتهدئة الدماغ.</p>
@@ -796,15 +798,15 @@
 
     </section>
 
-    <!-- 6️⃣ اختبار استيعاب المحاضرة الثالثة (5 أسئلة) -->
+    <!-- 6 اختبار استيعاب المحاضرة الثالثة (5 أسئلة) -->
     <section id="quiz-section" class="bg-gradient-to-br from-indigo-50 via-purple-50 to-pink-50 rounded-3xl p-6 sm:p-10 border-2 border-purple-200 shadow-lg space-y-6">
       
       <div class="text-center max-w-xl mx-auto space-y-2">
         <div class="inline-block px-3 py-1 bg-purple-200 text-purple-900 rounded-full text-xs font-black">
-          🎯 التحدي النهائي للمحاضرة الثالثة
+التحدي النهائي للمحاضرة الثالثة
         </div>
         <h3 class="text-2xl sm:text-3xl font-black text-slate-900">
-          اختبر استيعابك للمحاضرة الثالثة! 🏆
+          اختبر استيعابك للمحاضرة الثالثة!
         </h3>
         <p class="text-slate-600 text-xs sm:text-sm font-semibold">
           أجب على الأسئلة الخمسة وتأكد من اكتمال فهمك لمحاور التركيز والاسترخاء
@@ -820,7 +822,7 @@
           </div>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
             <button onclick="checkQuiz(1, 'a', this)" class="q1-btn p-3 rounded-xl border border-slate-200 hover:bg-purple-50 text-xs font-bold text-slate-700 text-center transition" data-correct="true">
-              اضطراب النوم وسوء التغذية وقلة الرياضة 💤
+              اضطراب النوم وسوء التغذية وقلة الرياضة
             </button>
             <button onclick="checkQuiz(1, 'b', this)" class="q1-btn p-3 rounded-xl border border-slate-200 hover:bg-purple-50 text-xs font-bold text-slate-700 text-center transition">
               ارتفاع وانخفاض سطح المكتب والضوضاء
@@ -835,7 +837,7 @@
           </div>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
             <button onclick="checkQuiz(2, 'a', this)" class="q2-btn p-3 rounded-xl border border-slate-200 hover:bg-purple-50 text-xs font-bold text-slate-700 text-center transition" data-correct="true">
-              العد بالعين والذهن فقط، دون صوت ودون إشارة بالإصبع 👀
+              العد بالعين والذهن فقط، دون صوت ودون إشارة بالإصبع
             </button>
             <button onclick="checkQuiz(2, 'b', this)" class="q2-btn p-3 rounded-xl border border-slate-200 hover:bg-purple-50 text-xs font-bold text-slate-700 text-center transition">
               العد بصوت عالٍ والإشارة بالقلم تحت كل كلمة
@@ -850,7 +852,7 @@
           </div>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
             <button onclick="checkQuiz(3, 'a', this)" class="q3-btn p-3 rounded-xl border border-slate-200 hover:bg-purple-50 text-xs font-bold text-slate-700 text-center transition" data-correct="true">
-              شهيق 4 ثوانٍ - كتم النفس 2 ثانية - زفير 8 ثوانٍ 🌬️
+              شهيق 4 ثوانٍ - كتم النفس 2 ثانية - زفير 8 ثوانٍ
             </button>
             <button onclick="checkQuiz(3, 'b', this)" class="q3-btn p-3 rounded-xl border border-slate-200 hover:bg-purple-50 text-xs font-bold text-slate-700 text-center transition">
               شهيق 10 ثوانٍ وزفير سريع في ثانية واحدة
@@ -865,7 +867,7 @@
           </div>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
             <button onclick="checkQuiz(4, 'a', this)" class="q4-btn p-3 rounded-xl border border-slate-200 hover:bg-purple-50 text-xs font-bold text-slate-700 text-center transition" data-correct="true">
-              تثبيت خريطة الصفحة ومواضع الآيات ومنع التداخل والنسيان 🧠
+              تثبيت خريطة الصفحة ومواضع الآيات ومنع التداخل والنسيان
             </button>
             <button onclick="checkQuiz(4, 'b', this)" class="q4-btn p-3 rounded-xl border border-slate-200 hover:bg-purple-50 text-xs font-bold text-slate-700 text-center transition">
               تحسين سرعة الكتابة بالقلم فقط
@@ -880,7 +882,7 @@
           </div>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
             <button onclick="checkQuiz(5, 'a', this)" class="q5-btn p-3 rounded-xl border border-slate-200 hover:bg-purple-50 text-xs font-bold text-slate-700 text-center transition" data-correct="true">
-              5 دقائق يومياً لتنظيم نبضات القلب والهدوء ⏱️
+              5 دقائق يومياً لتنظيم نبضات القلب والهدوء
             </button>
             <button onclick="checkQuiz(5, 'b', this)" class="q5-btn p-3 rounded-xl border border-slate-200 hover:bg-purple-50 text-xs font-bold text-slate-700 text-center transition">
               ساعتان متواصلتان
@@ -891,7 +893,7 @@
       </div>
 
       <div id="quiz-congrats" class="hidden text-center p-6 bg-white rounded-2xl border-2 border-emerald-400 max-w-xl mx-auto shadow-md">
-        <div class="text-4xl animate-bounce">🎉🏆</div>
+        <div class="text-4xl animate-bounce"><svg aria-hidden="true" class="mm-icon lucide lucide-party-popper" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M10 2.015a3 3 0 0 1 .836 3.216" /><path d="M14.53 8.849c0-.798.37-1.596 1.755-1.596 1.126 0 1.855-.515 1.855-1.684C18.153 2.948 20.6 2 22 2" /><path d="M15 2h.01" /><path d="M21 16h.01" /><path d="M22 11.764a3 3 0 0 0-4.246.247" /><path d="M22 7h.01" /><path d="M3.828 15.828 8.13 20.13" /><path d="m5.46 11.462 7.001 7" /><path d="M6 3h.01" /><path d="M6.591 8.465a1 1 0 0 1 1.585-.249l7.595 7.454a1 1 0 0 1-.341 1.646l-12.134 4.68A1 1 0 0 1 2 20.713L6.54 8.579z" /></svg></div>
         <h4 class="text-xl font-black text-emerald-800 mt-2">إنجاز رائع! أتممت المحاضرة الثالثة بدرجة كاملة (5 من 5)</h4>
         <p class="text-slate-600 text-xs mt-1">أنت الآن تمتلك أقوى أسلحة التركيز وطرد التشتت، والواجب العملي بانتظارك!</p>
       </div>
@@ -905,7 +907,7 @@
       </a>
 
       <a href="index.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-purple-50 text-purple-700 font-black hover:bg-purple-100 transition">
-        <span>فهرس الكورس الرئيسي 📚</span>
+        <span>فهرس الكورس الرئيسي</span>
       </a>
 
       <a href="lecture4.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-amber-600 to-indigo-600 text-white font-black text-sm shadow-md hover:from-amber-700 hover:to-indigo-700 hover:scale-105 active:scale-95 transition-all">
@@ -949,9 +951,9 @@
       const item = wordSentences[currentWordIndex];
       document.getElementById('word-sentence-indicator').textContent = `الجملة (${currentWordIndex + 1} من ${wordSentences.length}) - رتب الكلمات ذهنياً:`;
       document.getElementById('word-sentence-display').textContent = item.display;
-      document.getElementById('word-ans-text').textContent = `✅ الجملة الأصلية: "${item.answer}"`;
+      document.getElementById('word-ans-text').textContent = ` الجملة الأصلية: "${item.answer}"`;
       document.getElementById('word-ans-box').classList.add('hidden');
-      document.getElementById('word-ans-btn').textContent = 'اضغط لإظهار المعنى الأصلي الصحيح 👁️';
+      document.getElementById('word-ans-btn').textContent = 'اضغط لإظهار المعنى الأصلي الصحيح ';
 
       // Update button active state
       const btns = document.querySelectorAll('#word-reverse-buttons .word-btn');
@@ -984,10 +986,10 @@
       const btn = document.getElementById('word-ans-btn');
       if (box.classList.contains('hidden')) {
         box.classList.remove('hidden');
-        btn.textContent = 'إخفاء المعنى الأصلي 🙈';
+        btn.textContent = 'إخفاء المعنى الأصلي ';
       } else {
         box.classList.add('hidden');
-        btn.textContent = 'اضغط لإظهار المعنى الأصلي الصحيح 👁️';
+        btn.textContent = 'اضغط لإظهار المعنى الأصلي الصحيح ';
       }
     }
 
@@ -1023,9 +1025,9 @@
       const item = letterSentences[currentLetterIndex];
       document.getElementById('letter-sentence-indicator').textContent = `الجملة (${currentLetterIndex + 1} من ${letterSentences.length}) - اقرأ الحروف واكتشف الكلمات:`;
       document.getElementById('letter-sentence-display').innerHTML = item.display;
-      document.getElementById('letter-ans-text').textContent = `✅ الجملة الأصلية: "${item.answer}"`;
+      document.getElementById('letter-ans-text').textContent = ` الجملة الأصلية: "${item.answer}"`;
       document.getElementById('letter-ans-box').classList.add('hidden');
-      document.getElementById('letter-ans-btn').textContent = 'اضغط لإظهار الجملة الأصلية 👁️';
+      document.getElementById('letter-ans-btn').textContent = 'اضغط لإظهار الجملة الأصلية ';
 
       // Update button active state
       const btns = document.querySelectorAll('#letter-reverse-buttons .letter-btn');
@@ -1058,10 +1060,10 @@
       const btn = document.getElementById('letter-ans-btn');
       if (box.classList.contains('hidden')) {
         box.classList.remove('hidden');
-        btn.textContent = 'إخفاء الجملة الأصلية 🙈';
+        btn.textContent = 'إخفاء الجملة الأصلية ';
       } else {
         box.classList.add('hidden');
-        btn.textContent = 'اضغط لإظهار الجملة الأصلية 👁️';
+        btn.textContent = 'اضغط لإظهار الجملة الأصلية ';
       }
     }
 
@@ -1070,7 +1072,7 @@
     // ==========================================
     const countSamples = [
       {
-        title: '📖 النص الأول (عن طاقات العقل والتركيز):',
+        title: ' النص الأول (عن طاقات العقل والتركيز):',
         lines: 'عدد الأسطر: 5 أسطر',
         html: `إن العقل البشري يمتلك طاقات مذهلة تتجدد بالتدريب اليومي المستمر.<br>
 وعندما يتخلص الطالب من مشتتات الهاتف والضوضاء يتضاعف استيعابه بشكل ملحوظ.<br>
@@ -1080,7 +1082,7 @@
         plainText: `إن العقل البشري يمتلك طاقات مذهلة تتجدد بالتدريب اليومي المستمر وعندما يتخلص الطالب من مشتتات الهاتف والضوضاء يتضاعف استيعابه بشكل ملحوظ والحفظ المتقن يحتاج إلى هدوء تام ونية صادقة واستعانة دائمة بالخالق كما أن تكرار التمارين التراكمية يوقظ الفص الأيمن الإبداعي مع الفص الأيسر فاصبر وواظب على أداء مهامك لتصل إلى قمة الذاكرة الخارقة`
       },
       {
-        title: '📖 النص الثاني (عن أسرار الحفظ قبل النوم):',
+        title: ' النص الثاني (عن أسرار الحفظ قبل النوم):',
         lines: 'عدد الأسطر: 4 أسطر',
         html: `قراءة صفحة الحفظ مرتين بفهم عميق قبل النوم مباشرة تصنع فارقاً هائلاً في التثبيت.<br>
 فالعقل الباطن يظل يعمل طوال ساعات الليل في تنظيم المعلومات وتخزينها في الذاكرة الدائمة.<br>
@@ -1089,7 +1091,7 @@
         plainText: `قراءة صفحة الحفظ مرتين بفهم عميق قبل النوم مباشرة تصنع فارقاً هائلاً في التثبيت فالعقل الباطن يظل يعمل طوال ساعات الليل في تنظيم المعلومات وتخزينها في الذاكرة الدائمة وعند الاستيقاظ مبكراً يجد الحافظ الآيات سهلة الانسياب على لسانه دون تردد وهذه من أعظم هدايا الخالق لدماغ الإنسان الواعي`
       },
       {
-        title: '📖 النص الثالث (عن محاربة حيل الشيطان والتسويف):',
+        title: ' النص الثالث (عن محاربة حيل الشيطان والتسويف):',
         lines: 'عدد الأسطر: 5 أسطر',
         html: `التسويف هو المدخل الأول والأخطر الذي يسرق ساعات الحفظ والمذاكرة الثمينة.<br>
 يوسوس الشيطان للنفس بتأجيل العمل إلى الغد أو بعد الراحة وتناول الطعام.<br>
@@ -1099,7 +1101,7 @@
         plainText: `التسويف هو المدخل الأول والأخطر الذي يسرق ساعات الحفظ والمذاكرة الثمينة يوسوس الشيطان للنفس بتأجيل العمل إلى الغد أو بعد الراحة وتناول الطعام والعلاج الحاسم يبدأ بالاستعاذة الصادقة بالله والنهوض الفوري دون انتظار إذن من النفس فإذا بدأت بالدقيقة الأولى انكسر حاجز الكسل وتدفقت الهمة والعزيمة في عروقك فلا تدع التسويف يضيع عليك أجر ومكانة أهل القرآن`
       },
       {
-        title: '📖 النص الرابع (عن الغذاء الصحي والماء والرياضة):',
+        title: ' النص الرابع (عن الغذاء الصحي والماء والرياضة):',
         lines: 'عدد الأسطر: 4 أسطر',
         html: `يحتاج الدماغ إلى وقود نظيف ليحافظ على يقظته وسرعة استجابته للأوامر العصبية.<br>
 شرب لترين من الماء يومياً وتناول المكسرات والخضروات يمنع التشتت والصداع المفاجئ.<br>
@@ -1108,7 +1110,7 @@
         plainText: `يحتاج الدماغ إلى وقود نظيف ليحافظ على يقظته وسرعة استجابته للأوامر العصبية شرب لترين من الماء يومياً وتناول المكسرات والخضروات يمنع التشتت والصداع المفاجئ كما أن ممارسة المشي الرياضي اليومي يضخ الدماء المحملة بالأكسجين لخلايا المخ فصحتك البدنية هي الحصن الأول لذاكرتك الفولاذية`
       },
       {
-        title: '📖 النص الخامس (عن تنشيط الفصين بالكتابة والرسم):',
+        title: ' النص الخامس (عن تنشيط الفصين بالكتابة والرسم):',
         lines: 'عدد الأسطر: 5 أسطر',
         html: `إن تدريب اليد غير السائدة على الكتابة والرسم يفتح مسارات عصبية جديدة وغير معتادة.<br>
 وعندما تمسك القلم بيدك اليسرى يضطر الفص الأيمن الإبداعي للاستيقاظ بكامل طاقته.<br>
@@ -1170,7 +1172,7 @@
 
       if (userVal === actualCount) {
         feedback.className = "text-xs font-black text-emerald-600";
-        feedback.textContent = `🎯 دقة خارقة 100%! العدد بالضبط هو ${actualCount} كلمة!`;
+        feedback.textContent = ` دقة خارقة 100%! العدد بالضبط هو ${actualCount} كلمة!`;
         if (typeof confetti === 'function') {
           confetti({ particleCount: 50, spread: 60, origin: { y: 0.7 } });
         }
@@ -1206,7 +1208,7 @@
       if (relaxRunning) {
         clearInterval(relaxTimer);
         relaxRunning = false;
-        btn.textContent = 'ابدأ جلسة الاسترخاء (5 دقائق) ⏱️';
+        btn.textContent = 'ابدأ جلسة الاسترخاء (5 دقائق) ';
         circle.style.transform = 'scale(1)';
         title.textContent = 'استعد...';
         counter.textContent = '--';
@@ -1215,27 +1217,27 @@
       }
 
       relaxRunning = true;
-      btn.textContent = 'إيقاف الجلسة ⏸️';
+      btn.textContent = 'إيقاف الجلسة ';
       
       let phase = 0; // 0: inhale (4s), 1: hold (2s), 2: exhale (8s)
       let phaseSec = 0;
 
       function updatePhaseDisplay() {
         if (phase === 0) {
-          title.textContent = 'شهيق عميق من الأنف 👃';
-          icon.textContent = '🌬️';
+          title.textContent = 'شهيق عميق من الأنف ';
+          icon.innerHTML = '<svg aria-hidden="true" class="mm-icon lucide lucide-wind" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M12.8 19.6A2 2 0 1 0 14 16H2" /><path d="M17.5 8a2.5 2.5 0 1 1 2 4H2" /><path d="M9.8 4.4A2 2 0 1 1 11 8H2" /></svg>';
           circle.style.transform = 'scale(1.35)';
           circle.style.backgroundColor = '#10b981';
           statusText.textContent = 'اسحب الهواء النقي ببطء على عدّة 4 ثوانٍ...';
         } else if (phase === 1) {
-          title.textContent = 'كتم النفس بهدوء ⏸️';
-          icon.textContent = '🧘';
+          title.textContent = 'كتم النفس بهدوء ';
+          icon.innerHTML = '<svg aria-hidden="true" class="mm-icon lucide lucide-person-standing" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 8v6" /><path d="m16 21-.59-1.27A32.6 32.6 0 0 0 12 14a32.6 32.6 0 0 0-3.41 5.73L8 21" /><path d="M5 6s3.5 2 7 2 7-2 7-2" /><circle cx="12" cy="4" r="1" fill="currentColor" /></svg>';
           circle.style.transform = 'scale(1.35)';
           circle.style.backgroundColor = '#06b6d4';
           statusText.textContent = 'احبس أنفاسك لـ ثانيتين فقط ودع نبضات قلبك تنتظم...';
         } else {
-          title.textContent = 'زفير هادئ من الفم 👄';
-          icon.textContent = '🍃';
+          title.textContent = 'زفير هادئ من الفم ';
+          icon.innerHTML = '<svg aria-hidden="true" class="mm-icon lucide lucide-leaf" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M11 20a10 10 0 0 0 10-10 25.9 25.9 0 0 0-1.04-7.281 1 1 0 0 0-1.755-.325C15.833 5.5 13 5.5 9.8 6.1A7 7 0 0 0 11 20" /><path d="M2 21a5 5 0 0 1 2.911-4.544C7.613 15.212 8.351 15.24 11 13" /></svg>';
           circle.style.transform = 'scale(0.85)';
           circle.style.backgroundColor = '#6366f1';
           statusText.textContent = 'أخرج الزفير ببطء شديد على عدّة 8 ثوانٍ كاملة... اطرد كل التوتر!';
@@ -1251,8 +1253,8 @@
         if (totalRelaxSeconds <= 0) {
           clearInterval(relaxTimer);
           relaxRunning = false;
-          btn.textContent = 'تمت الجلسة بنجاح! 🎉';
-          title.textContent = 'رائع جداً! 🌟';
+          btn.textContent = 'تمت الجلسة بنجاح! ';
+          title.textContent = 'رائع جداً! ';
           statusText.textContent = 'أتممت 5 دقائق كاملة من الاسترخاء وتجديد خلايا الدماغ!';
           if (typeof confetti === 'function') confetti({ particleCount: 100, spread: 70, origin: { y: 0.6 } });
           return;

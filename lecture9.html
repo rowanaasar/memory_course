@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>المحاضرة التاسعة: المتون العلمية، صفحات الأحكام، طريقة الترميز</title>
   
-  <!-- Google Fonts: Alexandria & Playpen Sans Arabic -->
+  <!-- Google Fonts: Alexandria (headings) & IBM Plex Sans Arabic (body) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700;800;900&family=Playpen+Sans+Arabic:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
   
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -19,9 +19,9 @@
         extend: {
           fontFamily: {
             alexandria: ['Alexandria', 'sans-serif'],
-            playpen: ['Playpen Sans Arabic', 'cursive', 'sans-serif'],
-            cairo: ['Alexandria', 'sans-serif'],
-            amiri: ['Playpen Sans Arabic', 'cursive', 'sans-serif'],
+            playpen: ['Alexandria', 'sans-serif'],
+            cairo: ['IBM Plex Sans Arabic', 'Alexandria', 'sans-serif'],
+            amiri: ['Alexandria', 'sans-serif'],
           },
           colors: {
             brand: {
@@ -44,6 +44,8 @@
   <!-- Canvas Confetti -->
   <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
   <link rel="stylesheet" href="style.css">
+  <script src="theme.js"></script>
+  <script src="auth.js"></script>
 </head>
 <body class="bg-[#F8FAFC] text-slate-800 font-cairo antialiased selection:bg-purple-200 selection:text-purple-900 pb-24">
 
@@ -67,7 +69,7 @@
       <!-- Quick Actions -->
       <div class="flex items-center gap-2 sm:gap-3">
         <a href="#quiz-section" class="px-3.5 py-2 rounded-xl bg-purple-50 text-purple-700 hover:bg-purple-100 text-xs font-black transition flex items-center gap-1.5">
-          <span>🎯 التحدي النهائي</span>
+          <span>التحدي النهائي</span>
         </a>
         <a href="lecture8.html" class="p-2.5 rounded-xl bg-slate-100 text-slate-600 hover:bg-slate-200 transition text-xs font-bold" title="المحاضرة السابقة">
           <span>← المحاضرة 8</span>
@@ -86,7 +88,7 @@
       
       <div class="relative z-10 space-y-4 max-w-3xl">
         <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/20 backdrop-blur-md text-xs font-black">
-          <span>🌟 المحاضرة التاسعة</span>
+          <span>المحاضرة التاسعة</span>
           <span>•</span>
           <span>المحاور الثلاثة الأساسية للمحاضرة</span>
         </div>
@@ -100,13 +102,13 @@
         <!-- 3 Main Pillars Pills -->
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 pt-2">
           <div class="bg-white/15 backdrop-blur-md p-2.5 rounded-2xl border border-white/20 text-center text-xs font-black">
-            <span>📜 1. المتون العلمية (متن الرحبية)</span>
+            <span>1. المتون العلمية (متن الرحبية)</span>
           </div>
           <div class="bg-white/15 backdrop-blur-md p-2.5 rounded-2xl border border-white/20 text-center text-xs font-black">
-            <span>⚖️ 2. صفحات الأحكام (سورة البقرة 36)</span>
+            <span>2. صفحات الأحكام (سورة البقرة 36)</span>
           </div>
           <div class="bg-white/15 backdrop-blur-md p-2.5 rounded-2xl border border-white/20 text-center text-xs font-black">
-            <span>🏷️ 3. طريقة الترميز (سورة التكوير 586)</span>
+            <span>3. طريقة الترميز (سورة التكوير 586)</span>
           </div>
         </div>
       </div>
@@ -118,7 +120,7 @@
         <div class="flex items-center gap-3">
           <span class="w-10 h-10 rounded-2xl bg-purple-100 text-purple-700 flex items-center justify-center text-xl font-black">1</span>
           <div>
-            <h3 class="text-xl font-black text-slate-900 font-playpen">المتون العلمية: حفظ القواعد والشريعة بالشعر المقفّى 📜🎶</h3>
+            <h3 class="text-xl font-black text-slate-900 font-playpen">المتون العلمية: حفظ القواعد والشريعة بالشعر المقفّى</h3>
             <p class="text-xs text-slate-500 font-semibold">ما هو المتن؟ كيف يثبت الشعر في العقل؟ وتطبيق عملي على متن الرحبية في المواريث</p>
           </div>
         </div>
@@ -129,7 +131,7 @@
       <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
         <div class="md:col-span-7 space-y-3.5 text-sm leading-relaxed text-slate-700">
           <h4 class="text-base font-black text-purple-950 flex items-center gap-2">
-            <span>🧠 ما هو المتن ولماذا لجأ إليه العلماء قديماً؟</span>
+            <span>ما هو المتن ولماذا لجأ إليه العلماء قديماً؟</span>
           </h4>
           <p>
             <strong>المتن العلمي</strong> هو شعر ونظم منظوم ببحور شعرية وقوافٍ موزونة، صاغه العلماء خصيصاً لنقل وتلخيص القواعد والأحكام الشرعية والتجويدية والنحوية بدقة متناهية.
@@ -138,7 +140,7 @@
             السر العصبي في المتون أن الدماغ البشري مجبول على حب <strong>الإيقاع، الوزن، والنغم</strong>؛ فالأذن تطرب للقافية، والعقل يلتقط البيت الشعري ويحفظه بسهولة تفوق النثر العادي بمراحل، وتظل الأبيات راسخة في الذاكرة لعشرات السنين.
           </p>
           <div class="p-4 bg-purple-50 rounded-2xl border border-purple-200 text-purple-950 text-xs font-semibold leading-relaxed space-y-1">
-            <strong class="block text-sm text-purple-900">💡 القاعدة الذهبية لحفظ المتون والقرآن:</strong>
+            <strong class="block text-sm text-purple-900">القاعدة الذهبية لحفظ المتون والقرآن:</strong>
             <p>
               <strong>نفهم أولاً ➜ ثم نستمع للنظم ➜ ثم نبدأ الحفظ والتثبيت!</strong> الفهم هو الذي يفك شفرة الكلمات، والاستماع يضبط الوزن، والحفظ يرسخ المعلومة للأبد.
             </p>
@@ -147,14 +149,14 @@
 
         <!-- بطاقة تعريفية بمتن الرحبية -->
         <div class="md:col-span-5 p-5 bg-gradient-to-br from-indigo-50 to-purple-50 rounded-2xl border border-indigo-200 space-y-3">
-          <span class="text-xs font-black text-indigo-900 block">📚 متن الرحبية (بغية الباحث في جمل الموارث):</span>
+          <span class="text-xs font-black text-indigo-900 block">متن الرحبية (بغية الباحث في جمل الموارث):</span>
           <p class="text-xs text-slate-600 leading-relaxed font-medium">
             من أشهر وأعظم المنظومات التعليمية في العالم الإسلامي، نظمه الإمام <em>محمد بن علي الرحبي</em> لتبسيط علم المواريث (علم الفرائض) الذي قال عنه النبي ﷺ: <em>«تعلّموا الفرائض وعلموها فإنه نصف العلم»</em>.
           </p>
           <div class="grid grid-cols-3 gap-1.5 text-center text-[11px] font-bold text-indigo-900 pt-1">
-            <span class="bg-white p-2 rounded-xl border border-indigo-100 shadow-sm">⚖️ موانع الإرث</span>
-            <span class="bg-white p-2 rounded-xl border border-indigo-100 shadow-sm">👩 الوارثات (7)</span>
-            <span class="bg-white p-2 rounded-xl border border-indigo-100 shadow-sm">👨 الوارثون (10)</span>
+            <span class="bg-white p-2 rounded-xl border border-indigo-100 shadow-sm">موانع الإرث</span>
+            <span class="bg-white p-2 rounded-xl border border-indigo-100 shadow-sm">الوارثات (7)</span>
+            <span class="bg-white p-2 rounded-xl border border-indigo-100 shadow-sm">الوارثون (10)</span>
           </div>
         </div>
       </div>
@@ -191,14 +193,14 @@
           <div class="p-4 bg-amber-100/70 rounded-2xl border border-amber-300/80 space-y-3">
             <div class="flex items-center justify-between flex-wrap gap-2">
               <span class="text-xs font-black text-amber-950 flex items-center gap-1.5">
-                <span>🎯 تدريب فوري: هل التقط عقلك موانع الإرث الثلاثة بعد قراءة البيتين؟</span>
+                <span>تدريب فوري: هل التقط عقلك موانع الإرث الثلاثة بعد قراءة البيتين؟</span>
               </span>
               <button onclick="toggleMoane3Check()" id="moane3-btn" class="px-3.5 py-1.5 bg-amber-600 hover:bg-amber-700 text-white font-black text-xs rounded-xl transition shadow">
-                تحقق من حفظك للموانع 👁️
+                تحقق من حفظك للموانع
               </button>
             </div>
             <div id="moane3-content" class="hidden p-3 bg-white rounded-xl border border-amber-200 text-xs font-bold text-amber-950 space-y-1">
-              <span class="text-emerald-700 block font-black">✅ موانع الإرث الثلاثة هي:</span>
+              <span class="text-emerald-700 block font-black">موانع الإرث الثلاثة هي:</span>
               <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 pt-1 text-center">
                 <span class="p-2 bg-amber-50 rounded-lg">1. الرق (العبودية)</span>
                 <span class="p-2 bg-amber-50 rounded-lg">2. القتل (قتل المورث)</span>
@@ -276,37 +278,37 @@
         <div class="space-y-3 pt-2">
           <div class="flex items-center justify-between flex-wrap gap-2">
             <h5 class="text-xs font-black text-slate-900 uppercase tracking-wide flex items-center gap-1.5">
-              <span>🖼️ الألواح الأصلية لأبيات المتن (A - B - C - D) للمطالعة والتحقق:</span>
+              <span>الألواح الأصلية لأبيات المتن (A - B - C - D) للمطالعة والتحقق:</span>
             </h5>
-            <span class="text-xs text-slate-500 font-bold">اضغط على أي صورة لتكبيرها 🔍</span>
+            <span class="text-xs text-slate-500 font-bold">اضغط على أي صورة لتكبيرها</span>
           </div>
 
           <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
             <div class="relative group cursor-pointer rounded-2xl overflow-hidden shadow border border-slate-200 hover:border-purple-400 transition" onclick="openImageModal('a.jpeg')">
               <img src="a.jpeg" alt="لوح متن الرحبية A" class="w-full h-32 object-cover group-hover:scale-105 transition-transform duration-300">
               <div class="absolute inset-0 bg-purple-950/20 group-hover:bg-purple-950/0 transition-colors flex items-end justify-center p-2">
-                <span class="bg-white/95 text-slate-900 text-[11px] font-black px-2.5 py-0.5 rounded-full shadow">لوح A 🔎</span>
+                <span class="bg-white/95 text-slate-900 text-[11px] font-black px-2.5 py-0.5 rounded-full shadow">لوح A</span>
               </div>
             </div>
 
             <div class="relative group cursor-pointer rounded-2xl overflow-hidden shadow border border-slate-200 hover:border-purple-400 transition" onclick="openImageModal('b.jpeg')">
               <img src="b.jpeg" alt="لوح متن الرحبية B" class="w-full h-32 object-cover group-hover:scale-105 transition-transform duration-300">
               <div class="absolute inset-0 bg-purple-950/20 group-hover:bg-purple-950/0 transition-colors flex items-end justify-center p-2">
-                <span class="bg-white/95 text-slate-900 text-[11px] font-black px-2.5 py-0.5 rounded-full shadow">لوح B 🔎</span>
+                <span class="bg-white/95 text-slate-900 text-[11px] font-black px-2.5 py-0.5 rounded-full shadow">لوح B</span>
               </div>
             </div>
 
             <div class="relative group cursor-pointer rounded-2xl overflow-hidden shadow border border-slate-200 hover:border-purple-400 transition" onclick="openImageModal('c.jpeg')">
               <img src="c.jpeg" alt="لوح متن الرحبية C" class="w-full h-32 object-cover group-hover:scale-105 transition-transform duration-300">
               <div class="absolute inset-0 bg-purple-950/20 group-hover:bg-purple-950/0 transition-colors flex items-end justify-center p-2">
-                <span class="bg-white/95 text-slate-900 text-[11px] font-black px-2.5 py-0.5 rounded-full shadow">لوح C 🔎</span>
+                <span class="bg-white/95 text-slate-900 text-[11px] font-black px-2.5 py-0.5 rounded-full shadow">لوح C</span>
               </div>
             </div>
 
             <div class="relative group cursor-pointer rounded-2xl overflow-hidden shadow border border-slate-200 hover:border-purple-400 transition" onclick="openImageModal('d.jpeg')">
               <img src="d.jpeg" alt="لوح متن الرحبية D" class="w-full h-32 object-cover group-hover:scale-105 transition-transform duration-300">
               <div class="absolute inset-0 bg-purple-950/20 group-hover:bg-purple-950/0 transition-colors flex items-end justify-center p-2">
-                <span class="bg-white/95 text-slate-900 text-[11px] font-black px-2.5 py-0.5 rounded-full shadow">لوح D 🔎</span>
+                <span class="bg-white/95 text-slate-900 text-[11px] font-black px-2.5 py-0.5 rounded-full shadow">لوح D</span>
               </div>
             </div>
           </div>
@@ -321,7 +323,7 @@
         <div class="flex items-center gap-3">
           <span class="w-10 h-10 rounded-2xl bg-emerald-100 text-emerald-800 flex items-center justify-center text-xl font-black">2</span>
           <div>
-            <h3 class="text-xl font-black text-slate-900 font-playpen">صفحات الأحكام في القرآن الكريم: صفحة 36 من سورة البقرة ⚖️📖</h3>
+            <h3 class="text-xl font-black text-slate-900 font-playpen">صفحات الأحكام في القرآن الكريم: صفحة 36 من سورة البقرة</h3>
             <p class="text-xs text-slate-500 font-semibold">لماذا تُعد صفحات الأحكام من أصعب الصفحات؟ وكيف نفك شفرتها بالرابط الموضوعي واللفظي معاً؟</p>
           </div>
         </div>
@@ -330,7 +332,7 @@
 
       <!-- مقدمة عن صعوبة صفحات الأحكام ومفتاح حلها -->
       <div class="p-5 bg-gradient-to-r from-emerald-50 to-teal-50 rounded-2xl border border-emerald-200 text-slate-800 text-sm leading-relaxed space-y-2">
-        <h4 class="font-black text-emerald-950 text-base font-playpen">💡 لماذا صفحات الأحكام أصعب من صفحات القصص؟</h4>
+        <h4 class="font-black text-emerald-950 text-base font-playpen">لماذا صفحات الأحكام أصعب من صفحات القصص؟</h4>
         <p>
           صفحات القصص القرآني تسري بسلاسة وسهولة لأن الأحداث تتتابع زمنياً وشعورياً. أما <strong>صفحات الأحكام</strong> ففيها تشريعات، أوامر، استثناءات، وحدود شرعية مكثفة خالية من القصة المباشرة، مما يجعلها من أصعب ما يواجه الحفاظ.
         </p>
@@ -347,7 +349,7 @@
           <div class="relative group cursor-pointer inline-block rounded-2xl overflow-hidden shadow-lg border-2 border-emerald-300 hover:shadow-2xl transition-all" onclick="openImageModal('36.jpeg')">
             <img src="36.jpeg" alt="صفحة 36 سورة البقرة" class="w-full max-w-[340px] mx-auto rounded-2xl group-hover:scale-105 transition-transform duration-300">
             <div class="absolute inset-0 bg-slate-900/20 group-hover:bg-slate-900/0 transition-colors flex items-end justify-center p-3">
-              <span class="bg-white/95 text-slate-900 text-xs font-black px-3 py-1 rounded-full shadow">اضغط لتكبير صفحة 36 🔎</span>
+              <span class="bg-white/95 text-slate-900 text-xs font-black px-3 py-1 rounded-full shadow">اضغط لتكبير صفحة 36</span>
             </div>
           </div>
           <span class="text-xs text-slate-500 font-bold block">سورة البقرة • صفحة 36 (الآيات 225 - 230)</span>
@@ -369,26 +371,26 @@
 
             <div class="space-y-2.5 pr-2">
               <div class="p-3 bg-amber-50/70 rounded-xl border border-amber-200 space-y-1">
-                <strong class="text-amber-950 block text-xs">1️⃣ يمين اللغو (الحلف العفوي غير المقصود):</strong>
+                <strong class="text-amber-950 block text-xs">1 يمين اللغو (الحلف العفوي غير المقصود):</strong>
                 <p class="text-slate-600 leading-relaxed">
                   مثل أن يقول شخص في حديثه: <em>"والله لتشرب شاي!"</em>، فيستعجل الضيف ولا يشرب. هذا لا كفارة فيه، وتوبته بالاستغفار والاستعاذة بالله. ﴿لَّا يُؤَاخِذُكُمُ اللَّهُ بِاللَّغْوِ فِي أَيْمَانِكُمْ وَلَٰكِن يُؤَاخِذُكُم بِمَا كَسَبَتْ قُلُوبُكُمْ﴾ (225).
                 </p>
               </div>
 
               <div class="p-3 bg-amber-50/70 rounded-xl border border-amber-200 space-y-1">
-                <strong class="text-amber-950 block text-xs">2️⃣ اليمين المنعقدة (المقصودة المؤكدة):</strong>
+                <strong class="text-amber-950 block text-xs">2 اليمين المنعقدة (المقصودة المؤكدة):</strong>
                 <p class="text-slate-600 leading-relaxed">
                   كأن يقول لزوجته أو لصاحبه: <em>"والله ما أنتِ نازلة من البيت اليوم!"</em>. فإذا نزلت انكسر اليمين وحنث، ووجب عليه شرعاً <strong>كفارة يمين</strong> (إطعام عشرة مساكين أو كسوتهم أو صيام ثلاثة أيام).
                 </p>
               </div>
 
               <div class="p-3 bg-rose-50 rounded-xl border-2 border-rose-300 space-y-1">
-                <strong class="text-rose-950 block text-xs font-black">⚠️ 3️⃣ اليمين الغموس (الحلف الكاذب العمد - عقوبته النار):</strong>
+                <strong class="text-rose-950 block text-xs font-black">3 اليمين الغموس (الحلف الكاذب العمد - عقوبته النار):</strong>
                 <p class="text-rose-900 leading-relaxed font-bold">
                   كأن يُسأل شخص: <em>"هل رأيت هذا القلم؟"</em> فيحلف كاذباً: <em>"لا والله ما رأيته"</em> وهو يعلم أنه رآه. هذا اليمين يغمس صاحبه في النار، وهو من الكبائر التي لا تكفرها كفارة إلا التوبة النصوح ورد المظالم!
                 </p>
                 <div class="p-2 bg-white rounded-lg text-rose-800 text-[11px] font-black border border-rose-200">
-                  🔥 تنبيه هام جداً: <em>«كثير من الناس قد يصوم ويصلي ويدخل النار لأنه يستهين بالحلف كذباً بلا علم بالأحكام!»</em>
+تنبيه هام جداً: <em>«كثير من الناس قد يصوم ويصلي ويدخل النار لأنه يستهين بالحلف كذباً بلا علم بالأحكام!»</em>
                 </div>
               </div>
             </div>
@@ -432,7 +434,7 @@
             </div>
 
             <div class="p-3 bg-gradient-to-r from-teal-600 to-indigo-600 text-white rounded-xl text-center font-black text-xs">
-              🔗 متسلسلة الطلاق اللفظية: (وَالْمُطَلَّقَاتُ ➜ الطَّلَاقُ ➜ فَإِن طَلَّقَهَا)
+متسلسلة الطلاق اللفظية: (وَالْمُطَلَّقَاتُ ➜ الطَّلَاقُ ➜ فَإِن طَلَّقَهَا)
             </div>
           </div>
 
@@ -447,7 +449,7 @@
         <div class="flex items-center gap-3">
           <span class="w-10 h-10 rounded-2xl bg-indigo-100 text-indigo-700 flex items-center justify-center text-xl font-black">3</span>
           <div>
-            <h3 class="text-xl font-black text-slate-900 font-playpen">طريقة الترميز: تحويل الآيات لصور بصرية متسلسلة 🏷️🖼️</h3>
+            <h3 class="text-xl font-black text-slate-900 font-playpen">طريقة الترميز: تحويل الآيات لصور بصرية متسلسلة</h3>
             <p class="text-xs text-slate-500 font-semibold">التقنية المثالية لحفظ السور والآيات القصيرة ذات الإيقاع السريع (تطبيق سورة التكوير 586)</p>
           </div>
         </div>
@@ -465,10 +467,10 @@
           <div class="flex items-center justify-between flex-wrap gap-2">
             <div>
               <span class="text-xs font-bold text-amber-400 uppercase tracking-widest block">النموذج القرآني التطبيقي للترميز:</span>
-              <h4 class="text-lg font-black font-playpen">سورة التكوير • صفحة 586 (مشاهد يوم القيامة العظمى) ⚡</h4>
+              <h4 class="text-lg font-black font-playpen">سورة التكوير • صفحة 586 (مشاهد يوم القيامة العظمى)</h4>
             </div>
             <button onclick="openImageModal('586.jpeg')" class="px-3 py-1.5 bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-bold rounded-xl border border-slate-700 transition">
-              عرض صفحة 586 كاملة 🔍
+              عرض صفحة 586 كاملة
             </button>
           </div>
 
@@ -477,7 +479,7 @@
             
             <div class="p-3.5 bg-slate-800/90 rounded-2xl border border-slate-700 space-y-1">
               <div class="flex items-center gap-2">
-                <span class="text-2xl">☀️</span>
+                <span class="text-2xl"><svg aria-hidden="true" class="mm-icon lucide lucide-sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="12" r="4" /><path d="M12 2v2" /><path d="M12 20v2" /><path d="m4.93 4.93 1.41 1.41" /><path d="m17.66 17.66 1.41 1.41" /><path d="M2 12h2" /><path d="M20 12h2" /><path d="m6.34 17.66-1.41 1.41" /><path d="m19.07 4.93-1.41 1.41" /></svg></span>
                 <span class="font-black text-amber-300">1. الشمس</span>
               </div>
               <p class="text-slate-300 font-bold">﴿إِذَا الشَّمْسُ كُوِّرَتْ﴾</p>
@@ -486,7 +488,7 @@
 
             <div class="p-3.5 bg-slate-800/90 rounded-2xl border border-slate-700 space-y-1">
               <div class="flex items-center gap-2">
-                <span class="text-2xl">⭐</span>
+                <span class="text-2xl"><svg aria-hidden="true" class="mm-icon lucide lucide-star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg></span>
                 <span class="font-black text-amber-300">2. النجوم</span>
               </div>
               <p class="text-slate-300 font-bold">﴿وَإِذَا النُّجُومُ انكَدَرَتْ﴾</p>
@@ -495,7 +497,7 @@
 
             <div class="p-3.5 bg-slate-800/90 rounded-2xl border border-slate-700 space-y-1">
               <div class="flex items-center gap-2">
-                <span class="text-2xl">⛰️</span>
+                <span class="text-2xl"><svg aria-hidden="true" class="mm-icon lucide lucide-mountain" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="m8 3 4 8 5-5 5 15H2z" /></svg></span>
                 <span class="font-black text-amber-300">3. الجبال</span>
               </div>
               <p class="text-slate-300 font-bold">﴿وَإِذَا الْجِبَالُ سُيِّرَتْ﴾</p>
@@ -504,7 +506,7 @@
 
             <div class="p-3.5 bg-slate-800/90 rounded-2xl border border-slate-700 space-y-1">
               <div class="flex items-center gap-2">
-                <span class="text-2xl">🐪</span>
+                <span class="text-2xl"><svg aria-hidden="true" class="mm-icon lucide lucide-footprints" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0" /><path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0" /><path d="M16 17h4" /><path d="M4 13h4" /></svg></span>
                 <span class="font-black text-amber-300">4. العشار (الجمال)</span>
               </div>
               <p class="text-slate-300 font-bold">﴿وَإِذَا الْعِشَارُ عُطِّلَتْ﴾</p>
@@ -513,7 +515,7 @@
 
             <div class="p-3.5 bg-slate-800/90 rounded-2xl border border-slate-700 space-y-1">
               <div class="flex items-center gap-2">
-                <span class="text-2xl">🐺</span>
+                <span class="text-2xl"><svg aria-hidden="true" class="mm-icon lucide lucide-dog" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M11.25 16.25h1.5L12 17z" /><path d="M16 14v.5" /><path d="M4.42 11.247A13.2 13.2 0 0 0 4 14.556C4 18.728 7.582 21 12 21s8-2.272 8-6.444a11.7 11.7 0 0 0-.493-3.309" /><path d="M8 14v.5" /><path d="M8.5 8.5c-.384 1.05-1.083 2.028-2.344 2.5-1.931.722-3.576-.297-3.656-1-.113-.994 1.177-6.53 4-7 1.923-.321 3.651.845 3.651 2.235A7.5 7.5 0 0 1 14 5.277c0-1.39 1.844-2.598 3.767-2.277 2.823.47 4.113 6.006 4 7-.08.703-1.725 1.722-3.656 1-1.261-.472-1.855-1.45-2.239-2.5" /></svg></span>
                 <span class="font-black text-amber-300">5. الوحوش</span>
               </div>
               <p class="text-slate-300 font-bold">﴿وَإِذَا الْوُحُوشُ حُشِرَتْ﴾</p>
@@ -522,7 +524,7 @@
 
             <div class="p-3.5 bg-slate-800/90 rounded-2xl border border-slate-700 space-y-1">
               <div class="flex items-center gap-2">
-                <span class="text-2xl">🌊🔥</span>
+                <span class="text-2xl"><svg aria-hidden="true" class="mm-icon lucide lucide-waves" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M2 12q2.5 2 5 0t5 0 5 0 5 0" /><path d="M2 19q2.5 2 5 0t5 0 5 0 5 0" /><path d="M2 5q2.5 2 5 0t5 0 5 0 5 0" /></svg></span>
                 <span class="font-black text-amber-300">6. البحار</span>
               </div>
               <p class="text-slate-300 font-bold">﴿وَإِذَا الْبِحَارُ سُجِّرَتْ﴾</p>
@@ -531,7 +533,7 @@
 
             <div class="p-3.5 bg-slate-800/90 rounded-2xl border border-slate-700 space-y-1">
               <div class="flex items-center gap-2">
-                <span class="text-2xl">👥</span>
+                <span class="text-2xl"><svg aria-hidden="true" class="mm-icon lucide lucide-users" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /><path d="M16 3.128a4 4 0 0 1 0 7.744" /><path d="M22 21v-2a4 4 0 0 0-3-3.87" /><circle cx="9" cy="7" r="4" /></svg></span>
                 <span class="font-black text-amber-300">7. النفوس</span>
               </div>
               <p class="text-slate-300 font-bold">﴿وَإِذَا النُّفُوسُ زُوِّجَتْ﴾</p>
@@ -540,7 +542,7 @@
 
             <div class="p-3.5 bg-slate-800/90 rounded-2xl border border-slate-700 space-y-1">
               <div class="flex items-center gap-2">
-                <span class="text-2xl">👶⚰️</span>
+                <span class="text-2xl"><svg aria-hidden="true" class="mm-icon lucide lucide-baby" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5" /><path d="M15 12h.01" /><path d="M19.38 6.813A9 9 0 0 1 20.8 10.2a2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1" /><path d="M9 12h.01" /></svg></span>
                 <span class="font-black text-amber-300">8. الموءودة</span>
               </div>
               <p class="text-slate-300 font-bold">﴿وَإِذَا الْمَوْءُودَةُ سُئِلَتْ * بِأَيِّ ذَنبٍ قُتِلَتْ﴾</p>
@@ -549,7 +551,7 @@
 
             <div class="p-3.5 bg-slate-800/90 rounded-2xl border border-slate-700 space-y-1">
               <div class="flex items-center gap-2">
-                <span class="text-2xl">📜</span>
+                <span class="text-2xl"><svg aria-hidden="true" class="mm-icon lucide lucide-scroll" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M19 17V5a2 2 0 0 0-2-2H4" /><path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3" /></svg></span>
                 <span class="font-black text-amber-300">9. الصحف</span>
               </div>
               <p class="text-slate-300 font-bold">﴿وَإِذَا الصُّحُفُ نُشِرَتْ﴾</p>
@@ -561,14 +563,14 @@
           <!-- قصة الربط الذهنية السردية للرموز -->
           <div class="p-4 bg-slate-800 rounded-2xl border border-amber-400/40 space-y-2">
             <span class="text-xs font-black text-amber-300 flex items-center gap-1.5 font-playpen">
-              <span>🎬 السيناريو القصصي الرابط للرموز (يحفظك من التردد أو نسيان ترتيب الآيات):</span>
+              <span>السيناريو القصصي الرابط للرموز (يحفظك من التردد أو نسيان ترتيب الآيات):</span>
             </span>
             <p class="text-xs text-slate-200 leading-relaxed font-semibold">
               تخيّل المشهد في عقلك كأنه فيلم سينمائي: 
               <em>"انطفأت <strong>الشمس</strong>، فتساقطت <strong>النجوم</strong> من حولها، فاهتزت <strong>الجبال</strong> وسارت كالسحاب، فتركت قوافل <strong>الجمال والعشار</strong> بلا راعٍ، فخرجت <strong>الوحوش</strong> مذهولة تجري نحو <strong>البحار</strong> التي انفجرت نيراناً، فاجتمعت <strong>النفوس</strong> بأشباهها، ووقفت <strong>الموءودة</strong> تسأل عن دمها، ففُتحت <strong>الصحف</strong> للحساب!"</em>
             </p>
             <p class="text-[11px] text-emerald-300 font-black">
-              ✨ بهذا المشهد المتصل، مستحيل أن تقدم آية على آية؛ لأن كل رمز يُسلّمك بصرياً للرمز التالي!
+بهذا المشهد المتصل، مستحيل أن تقدم آية على آية؛ لأن كل رمز يُسلّمك بصرياً للرمز التالي!
             </p>
           </div>
         </div>
@@ -582,7 +584,7 @@
         <div class="flex items-center gap-3">
           <span class="w-10 h-10 rounded-2xl bg-purple-600 text-white flex items-center justify-center text-xl font-black">4</span>
           <div>
-            <h3 class="text-xl font-black text-slate-900 font-playpen">اختبار الاستيعاب السريع (5 أسئلة تفاعلية) 🎯🧠</h3>
+            <h3 class="text-xl font-black text-slate-900 font-playpen">اختبار الاستيعاب السريع (5 أسئلة تفاعلية)</h3>
             <p class="text-xs text-slate-500 font-semibold">تحقق فوراً من إتقانك للمتون العلمية، صفحات الأحكام، وتقنية الترميز</p>
           </div>
         </div>
@@ -594,14 +596,14 @@
         <!-- Question 1 -->
         <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
           <p class="font-bold text-slate-900 text-sm">
-            1️⃣ ما هي موانع الإرث الثلاثة المذكورة في متن الرحبية: «وَيَمْنَعُ الشَّخْصَ مِنَ المِيرَاثِ ... وَاحِدَةٌ مِنْ عِلَلٍ ثَلاَثِ»؟
+            1 ما هي موانع الإرث الثلاثة المذكورة في متن الرحبية: «وَيَمْنَعُ الشَّخْصَ مِنَ المِيرَاثِ... وَاحِدَةٌ مِنْ عِلَلٍ ثَلاَثِ»؟
           </p>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-bold">
             <button onclick="checkQuiz(1, this)" data-correct="false" class="q1-btn p-3 bg-white hover:bg-purple-50 border border-slate-200 rounded-xl text-right transition">
               أ) الفقر، والسن الصغير، والغياب الطويل
             </button>
             <button onclick="checkQuiz(1, this)" data-correct="true" class="q1-btn p-3 bg-white hover:bg-purple-50 border border-slate-200 rounded-xl text-right transition">
-              ب) الرق، والقتل، واختلاف الدين ✨
+              ب) الرق، والقتل، واختلاف الدين
             </button>
             <button onclick="checkQuiz(1, this)" data-correct="false" class="q1-btn p-3 bg-white hover:bg-purple-50 border border-slate-200 rounded-xl text-right transition">
               ج) الدَّين، والوصية، والنسب البعيد
@@ -615,14 +617,14 @@
         <!-- Question 2 -->
         <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
           <p class="font-bold text-slate-900 text-sm">
-            2️⃣ كم عدد الوارثات من النساء وكم عدد الوارثين من الرجال كما حددهم متن الرحبية؟
+            2 كم عدد الوارثات من النساء وكم عدد الوارثين من الرجال كما حددهم متن الرحبية؟
           </p>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-bold">
             <button onclick="checkQuiz(2, this)" data-correct="false" class="q2-btn p-3 bg-white hover:bg-purple-50 border border-slate-200 rounded-xl text-right transition">
               أ) 5 من النساء و 8 من الرجال
             </button>
             <button onclick="checkQuiz(2, this)" data-correct="true" class="q2-btn p-3 bg-white hover:bg-purple-50 border border-slate-200 rounded-xl text-right transition">
-              ب) سبع وارثات من النساء و 10 وارثين من الرجال ✨
+              ب) سبع وارثات من النساء و 10 وارثين من الرجال
             </button>
             <button onclick="checkQuiz(2, this)" data-correct="false" class="q2-btn p-3 bg-white hover:bg-purple-50 border border-slate-200 rounded-xl text-right transition">
               ج) 10 من النساء و 10 من الرجال بالتساوي
@@ -636,14 +638,14 @@
         <!-- Question 3 -->
         <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
           <p class="font-bold text-slate-900 text-sm">
-            3️⃣ في صفحة 36 من سورة البقرة، ما هو الحلف الذي يُعتبر من الكبائر وعقوبته النار ولا كفارة له لكبر إثمه؟
+            3 في صفحة 36 من سورة البقرة، ما هو الحلف الذي يُعتبر من الكبائر وعقوبته النار ولا كفارة له لكبر إثمه؟
           </p>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-bold">
             <button onclick="checkQuiz(3, this)" data-correct="false" class="q3-btn p-3 bg-white hover:bg-purple-50 border border-slate-200 rounded-xl text-right transition">
               أ) يمين اللغو العفوي في الحديث (مثل "والله لتشرب شاي")
             </button>
             <button onclick="checkQuiz(3, this)" data-correct="true" class="q3-btn p-3 bg-white hover:bg-purple-50 border border-slate-200 rounded-xl text-right transition">
-              ب) اليمين الغموس (الحلف بالله كذباً متعمداً) ✨
+              ب) اليمين الغموس (الحلف بالله كذباً متعمداً)
             </button>
             <button onclick="checkQuiz(3, this)" data-correct="false" class="q3-btn p-3 bg-white hover:bg-purple-50 border border-slate-200 rounded-xl text-right transition">
               ج) اليمين المنعقدة التي يكفر عنها بإطعام مساكين
@@ -657,11 +659,11 @@
         <!-- Question 4 -->
         <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
           <p class="font-bold text-slate-900 text-sm">
-            4️⃣ ما هو الرابط اللفظي الصريح المباشر لأوائل آيات الطلاق الثلاث في صفحة 36 من سورة البقرة؟
+            4 ما هو الرابط اللفظي الصريح المباشر لأوائل آيات الطلاق الثلاث في صفحة 36 من سورة البقرة؟
           </p>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-bold">
             <button onclick="checkQuiz(4, this)" data-correct="true" class="q4-btn p-3 bg-white hover:bg-purple-50 border border-slate-200 rounded-xl text-right transition">
-              أ) (وَالْمُطَلَّقَاتُ ➜ الطَّلَاقُ ➜ فَإِن طَلَّقَهَا) ✨
+              أ) (وَالْمُطَلَّقَاتُ ➜ الطَّلَاقُ ➜ فَإِن طَلَّقَهَا)
             </button>
             <button onclick="checkQuiz(4, this)" data-correct="false" class="q4-btn p-3 bg-white hover:bg-purple-50 border border-slate-200 rounded-xl text-right transition">
               ب) (إِذَا طَلَّقْتُمُ ➜ فَعِدَّتُهُنَّ ➜ وَأَحْصُوا)
@@ -678,7 +680,7 @@
         <!-- Question 5 -->
         <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
           <p class="font-bold text-slate-900 text-sm">
-            5️⃣ كيف نحفظ تسلسل الآيات القصيرة في سورة التكوير (الشمس ➜ النجوم ➜ الجبال...) دون تداخل؟
+            5 كيف نحفظ تسلسل الآيات القصيرة في سورة التكوير (الشمس ➜ النجوم ➜ الجبال...) دون تداخل؟
           </p>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-bold">
             <button onclick="checkQuiz(5, this)" data-correct="false" class="q5-btn p-3 bg-white hover:bg-purple-50 border border-slate-200 rounded-xl text-right transition">
@@ -688,7 +690,7 @@
               ب) بحفظ أرقام الآيات فقط
             </button>
             <button onclick="checkQuiz(5, this)" data-correct="true" class="q5-btn p-3 bg-white hover:bg-purple-50 border border-slate-200 rounded-xl text-right transition">
-              ج) بطريقة الترميز البصري وربط الرموز بقصة متخيلة متسلسلة كفيلم سينمائي ✨
+              ج) بطريقة الترميز البصري وربط الرموز بقصة متخيلة متسلسلة كفيلم سينمائي
             </button>
             <button onclick="checkQuiz(5, this)" data-correct="false" class="q5-btn p-3 bg-white hover:bg-purple-50 border border-slate-200 rounded-xl text-right transition">
               د) بكتابة السورة مقلوبة من الأسفل للأعلى
@@ -700,7 +702,7 @@
 
       <!-- Quiz Congrats Banner -->
       <div id="quiz-congrats" class="hidden p-5 rounded-2xl bg-gradient-to-r from-emerald-500 to-teal-600 text-white text-center space-y-2 shadow-lg animate-bounce">
-        <span class="text-3xl">🎉🏆</span>
+        <span class="text-3xl"><svg aria-hidden="true" class="mm-icon lucide lucide-party-popper" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M10 2.015a3 3 0 0 1 .836 3.216" /><path d="M14.53 8.849c0-.798.37-1.596 1.755-1.596 1.126 0 1.855-.515 1.855-1.684C18.153 2.948 20.6 2 22 2" /><path d="M15 2h.01" /><path d="M21 16h.01" /><path d="M22 11.764a3 3 0 0 0-4.246.247" /><path d="M22 7h.01" /><path d="M3.828 15.828 8.13 20.13" /><path d="m5.46 11.462 7.001 7" /><path d="M6 3h.01" /><path d="M6.591 8.465a1 1 0 0 1 1.585-.249l7.595 7.454a1 1 0 0 1-.341 1.646l-12.134 4.68A1 1 0 0 1 2 20.713L6.54 8.579z" /></svg></span>
         <h4 class="font-black text-lg font-playpen">مبارك! لقد استوعبت محاور المحاضرة التاسعة بنسبة 100%</h4>
         <p class="text-xs text-emerald-100 font-semibold">بامتلاكك لأسرار المتون الشعرية وفك شفرات صفحات الأحكام وتقنية الترميز، تصبح أصعب المحطات القرآنية في متناول يدك بسهولة تامة!</p>
       </div>
@@ -712,7 +714,7 @@
         <div class="flex items-center gap-3">
           <span class="w-10 h-10 rounded-2xl bg-indigo-700 text-white flex items-center justify-center text-xl font-black">5</span>
           <div>
-            <h3 class="text-xl font-black text-indigo-950 font-playpen">الواجبات العملية الثلاثة للمحاضرة التاسعة 📝🔥</h3>
+            <h3 class="text-xl font-black text-indigo-950 font-playpen">الواجبات العملية الثلاثة للمحاضرة التاسعة</h3>
             <p class="text-xs text-slate-600 font-semibold">تطبيق ثلاثي عملي على المتن وصفحات الأحكام والترميز</p>
           </div>
         </div>
@@ -731,7 +733,7 @@
             حفظ صفحة أو مقطع من المتون العلمية المذكورة في المحاضرة (مثل أبيات موانع الإرث أو الوارثات أو الوارثين من متن الرحبية).
           </p>
           <span class="p-2 bg-purple-50 text-purple-900 rounded-lg block font-bold text-[11px]">
-            💡 القاعدة: افهم المعنى أولاً ثم استمع للوزن ثم احفظ.
+القاعدة: افهم المعنى أولاً ثم استمع للوزن ثم احفظ.
           </span>
         </div>
 
@@ -745,7 +747,7 @@
             حفظ صفحة أحكام من القرآن الكريم (صفحة 36 من سورة البقرة، أو اختيار صفحة أحكام أخرى إذا كنت تحفظها مسبقاً) بتطبيق الرابطين الموضوعي واللفظي.
           </p>
           <span class="p-2 bg-emerald-50 text-emerald-900 rounded-lg block font-bold text-[11px]">
-            ⏱️ شغّل المؤقت وسجّل زمن الحفظ بالدقيقة والثانية.
+شغّل المؤقت وسجّل زمن الحفظ بالدقيقة والثانية.
           </span>
         </div>
 
@@ -759,7 +761,7 @@
             حفظ سورة أو صفحة من السور القصيرة (مثل سورة التكوير صفحة 586) من خلال تحويل الآيات إلى رموز بصرية ونسج قصة خيالية متصلة بينها.
           </p>
           <span class="p-2 bg-indigo-50 text-indigo-900 rounded-lg block font-bold text-[11px]">
-            🔄 طبق جدول المراجعات الست لتثبيتها في الذاكرة الدائمة.
+طبق جدول المراجعات الست لتثبيتها في الذاكرة الدائمة.
           </span>
         </div>
 
@@ -767,7 +769,7 @@
 
       <!-- بطاقة تشجيعية ختامية -->
       <div class="p-5 rounded-2xl bg-gradient-to-r from-purple-800 via-indigo-800 to-blue-900 text-white text-center space-y-2 shadow-md">
-        <span class="text-2xl">🌟📜⚖️</span>
+        <span class="text-2xl"><svg aria-hidden="true" class="mm-icon lucide lucide-star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg></span>
         <h4 class="font-black text-base font-playpen">أنت الآن تمتلك أقوى أسلحة العقل لاقتحام أصعب النصوص الشرعية والقرآنية!</h4>
         <p class="text-xs text-purple-100 font-medium">حين يجتمع سحر المتن المنظوم، مع وضوح الأحكام الفقهية، وإبداع الترميز البصري.. تتلاشى الصعوبة ويصبح الحفظ متعة لا تُنسى.</p>
       </div>
@@ -781,7 +783,7 @@
       </a>
 
       <a href="index.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-purple-50 text-purple-700 font-black hover:bg-purple-100 transition">
-        <span>فهرس الكورس الرئيسي 📚</span>
+        <span>فهرس الكورس الرئيسي</span>
       </a>
 
       <a href="lecture10.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-purple-600 to-indigo-600 text-white font-black hover:from-purple-700 hover:to-indigo-700 transition shadow-md shadow-purple-500/20">
@@ -827,13 +829,13 @@
 
       if (moane3Visible) {
         content.classList.remove('hidden');
-        btn.textContent = 'إخفاء الموانع 🙈';
+        btn.textContent = 'إخفاء الموانع ';
         if (typeof confetti === 'function') {
           confetti({ particleCount: 50, spread: 60, origin: { y: 0.7 } });
         }
       } else {
         content.classList.add('hidden');
-        btn.textContent = 'تحقق من حفظك للموانع 👁️';
+        btn.textContent = 'تحقق من حفظك للموانع ';
       }
     }
 
